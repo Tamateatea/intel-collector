@@ -1,0 +1,484 @@
+{
+ "run_started": "2026-12-06T19:37:50.364170+00:00",
+ "sources": {
+  "80,000 Hours job board": {
+   "ok": true,
+   "found": 2,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 7.7
+  },
+  "EA Forum all posts (RSS)": {
+   "ok": true,
+   "found": 10,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.5
+  },
+  "EA Forum opportunities to take action": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 6.9
+  },
+  "EA Forum events": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 6.9
+  },
+  "aisafety.com training programmes": {
+   "ok": true,
+   "found": 61,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 8.3
+  },
+  "aisafety.com events": {
+   "ok": true,
+   "found": 22,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 7.3
+  },
+  "Emerging Technology Policy Careers": {
+   "ok": true,
+   "found": 37,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.1
+  },
+  "NTI bio news": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.nti.org/news/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.1
+  },
+  "Johns Hopkins Center for Health Security": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 7.1
+  },
+  "Council on Strategic Risks": {
+   "ok": true,
+   "found": 8,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 1.7
+  },
+  "Centre for Long-Term Resilience": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.longtermresilience.org/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.5
+  },
+  "IBBIS": {
+   "ok": true,
+   "found": 2,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.9
+  },
+  "SecureBio": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.2
+  },
+  "Blueprint Biosecurity": {
+   "ok": true,
+   "found": 7,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.2
+  },
+  "Brown University Pandemic Center": {
+   "ok": true,
+   "found": 1,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.7
+  },
+  "CEPI news": {
+   "ok": true,
+   "found": 4,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 1.0
+  },
+  "RAND Center on AI, Security and Technology": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.rand.org/global-and-emerging-risks/centers/ai-security-and-technology.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H",
+   "seconds": 0.1
+  },
+  "Frontier Model Forum": {
+   "ok": true,
+   "found": 1,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.3
+  },
+  "UNIDIR publications": {
+   "ok": true,
+   "found": 30,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.8
+  },
+  "METR updates": {
+   "ok": true,
+   "found": 32,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.3
+  },
+  "Epoch AI latest": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.1
+  },
+  "GovAI research": {
+   "ok": true,
+   "found": 100,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.2
+  },
+  "Center for AI Safety blog": {
+   "ok": true,
+   "found": 12,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.1
+  },
+  "Pour Demain": {
+   "ok": true,
+   "found": 4,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.6
+  },
+  "1Day Sooner": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.1daysooner.org/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.2
+  },
+  "Bipartisan Commission on Biodefense": {
+   "ok": true,
+   "found": 4,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.1
+  },
+  "Institute for Progress": {
+   "ok": true,
+   "found": 1,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.1
+  },
+  "Federation of American Scientists": {
+   "ok": true,
+   "found": 11,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.2
+  },
+  "CSIS Global Health Policy Center": {
+   "ok": true,
+   "found": 49,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.3
+  },
+  "Asia Centre for Health Security": {
+   "ok": true,
+   "found": 1,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.3
+  },
+  "EBRC": {
+   "ok": true,
+   "found": 8,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.1
+  },
+  "International Gene Synthesis Consortium": {
+   "ok": false,
+   "error": "ConnectError: [Errno -5] No address associated with hostname",
+   "seconds": 0.1
+  },
+  "Coefficient Giving research and news": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 7.0
+  },
+  "Sentinel Bio": {
+   "ok": true,
+   "found": 3,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.5
+  },
+  "The Pandemic Fund news": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 7.9
+  },
+  "Longview Philanthropy": {
+   "ok": true,
+   "found": 1,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.9
+  },
+  "Founders Pledge": {
+   "ok": true,
+   "found": 2,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.3
+  },
+  "Schmidt Sciences": {
+   "ok": true,
+   "found": 6,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 1.2
+  },
+  "Wellcome funding schemes": {
+   "ok": true,
+   "found": 13,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.2
+  },
+  "Effective Altruism Funds": {
+   "ok": true,
+   "found": 5,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.5
+  },
+  "UK AI Security Institute": {
+   "ok": true,
+   "found": 3,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.2
+  },
+  "European Commission HERA": {
+   "ok": true,
+   "found": 14,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.3
+  },
+  "UNODA meetings (BWC)": {
+   "ok": true,
+   "found": 29,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.7
+  },
+  "WHO news": {
+   "ok": true,
+   "found": 40,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 8.4
+  },
+  "ECDC newsroom": {
+   "ok": true,
+   "found": 6,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 1.0
+  },
+  "European AI Office": {
+   "ok": true,
+   "found": 18,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.1
+  },
+  "UNODA biological weapons": {
+   "ok": true,
+   "found": 8,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.3
+  },
+  "NIST CAISSI": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.1
+  },
+  "GOV.UK biological security search": {
+   "ok": true,
+   "found": 30,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 1.3
+  },
+  "Africa CDC news": {
+   "ok": true,
+   "found": 12,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 1.6
+  },
+  "US ASPR": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.aspr.gov/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.3
+  },
+  "Spiez Laboratory": {
+   "ok": true,
+   "found": 8,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 1.0
+  },
+  "The Australia Group": {
+   "ok": false,
+   "error": "ReadTimeout: The read operation timed out",
+   "seconds": 25.4
+  },
+  "Global Health Security Agenda": {
+   "ok": true,
+   "found": 6,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.2
+  },
+  "Anthropic newsroom": {
+   "ok": true,
+   "found": 31,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 7.4
+  },
+  "OpenAI news": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 6.9
+  },
+  "Google DeepMind blog": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 7.3
+  },
+  "Bulletin of the Atomic Scientists biosecurity": {
+   "ok": true,
+   "found": 12,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.8
+  },
+  "Science news": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 7.1
+  },
+  "Nature news": {
+   "ok": true,
+   "found": 43,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 1.4
+  },
+  "POLITICO Europe health care": {
+   "ok": true,
+   "found": 33,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 7.9
+  },
+  "Rapporteur health": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 7.0
+  },
+  "European Policy Centre events": {
+   "ok": true,
+   "found": 4,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.5
+  },
+  "CEPS events": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 7.0
+  },
+  "Friends of Europe events": {
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 1.3
+  },
+  "Europe PMC biosecurity papers": {
+   "ok": false,
+   "error": "ReadTimeout: The read operation timed out",
+   "seconds": 25.7
+  },
+  "arXiv biosecurity papers": {
+   "ok": true,
+   "found": 50,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.2
+  },
+  "Metaculus biosecurity questions": {
+   "ok": true,
+   "found": 30,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 2.2
+  },
+  "Manifold biosecurity markets": {
+   "ok": true,
+   "found": 25,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.5
+  }
+ },
+ "run_finished": "2026-12-06T19:41:07.024989+00:00",
+ "new_items": 0,
+ "failed_sources": [
+  "NTI bio news",
+  "Centre for Long-Term Resilience",
+  "RAND Center on AI, Security and Technology",
+  "1Day Sooner",
+  "International Gene Synthesis Consortium",
+  "US ASPR",
+  "The Australia Group",
+  "Europe PMC biosecurity papers"
+ ]
+}
