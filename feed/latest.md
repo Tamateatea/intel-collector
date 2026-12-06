@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-06 20:25 UTC. Items first seen in the last 72 hours, newest first: 1.
+Generated 2026-12-06 20:57 UTC. Items first seen in the last 72 hours, newest first: 1.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## How the EA community could benefit from adversarial collaboration: pay experts to disagree

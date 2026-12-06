@@ -1,5 +1,5 @@
 {
- "run_started": "2026-12-06T20:25:43.606509+00:00",
+ "run_started": "2026-12-06T20:57:28.606221+00:00",
  "sources": {
   "80,000 Hours job board": {
    "ok": true,
@@ -12,7 +12,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "seconds": 0.5
+   "seconds": 1.7
   },
   "EA Forum opportunities to take action": {
    "ok": true,
@@ -26,7 +26,7 @@
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.9
+   "seconds": 6.8
   },
   "aisafety.com training programmes": {
    "ok": true,
@@ -38,7 +38,7 @@
    "ok": true,
    "found": 22,
    "new": 0,
-   "seconds": 7.2
+   "seconds": 7.1
   },
   "Emerging Technology Policy Careers": {
    "ok": true,
@@ -56,13 +56,13 @@
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.9
+   "seconds": 7.0
   },
   "Council on Strategic Risks": {
    "ok": true,
    "found": 8,
    "new": 0,
-   "seconds": 1.8
+   "seconds": 1.6
   },
   "Centre for Long-Term Resilience": {
    "ok": false,
@@ -74,7 +74,7 @@
    "found": 2,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.9
+   "seconds": 7.8
   },
   "SecureBio": {
    "ok": true,
@@ -94,26 +94,25 @@
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.3
+   "seconds": 8.6
   },
   "CEPI news": {
    "ok": true,
    "found": 4,
    "new": 0,
-   "note": "baseline run, nothing reported",
    "seconds": 1.1
   },
   "RAND Center on AI, Security and Technology": {
    "ok": false,
    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.rand.org/global-and-emerging-risks/centers/ai-security-and-technology.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Frontier Model Forum": {
    "ok": true,
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.3
+   "seconds": 7.4
   },
   "UNIDIR publications": {
    "ok": true,
@@ -125,14 +124,14 @@
    "ok": true,
    "found": 32,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Epoch AI latest": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.1
+   "seconds": 7.2
   },
   "GovAI research": {
    "ok": true,
@@ -150,8 +149,7 @@
    "ok": true,
    "found": 4,
    "new": 0,
-   "note": "baseline run, nothing reported",
-   "seconds": 0.5
+   "seconds": 0.2
   },
   "1Day Sooner": {
    "ok": false,
@@ -162,7 +160,6 @@
    "ok": true,
    "found": 4,
    "new": 0,
-   "note": "baseline run, nothing reported",
    "seconds": 0.2
   },
   "Institute for Progress": {
@@ -170,13 +167,13 @@
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 9.7
+   "seconds": 8.3
   },
   "Federation of American Scientists": {
    "ok": true,
    "found": 11,
    "new": 0,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "CSIS Global Health Policy Center": {
    "ok": true,
@@ -189,13 +186,13 @@
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.6
+   "seconds": 10.0
   },
   "EBRC": {
    "ok": true,
    "found": 8,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "International Gene Synthesis Consortium": {
    "ok": false,
@@ -213,35 +210,33 @@
    "ok": true,
    "found": 3,
    "new": 0,
-   "note": "baseline run, nothing reported",
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "The Pandemic Fund news": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.9
+   "seconds": 6.9
   },
   "Longview Philanthropy": {
    "ok": true,
    "found": 3,
    "new": 0,
-   "note": "baseline run, nothing reported",
-   "seconds": 8.5
+   "seconds": 8.6
   },
   "Founders Pledge": {
    "ok": true,
    "found": 2,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.3
+   "seconds": 8.2
   },
   "Schmidt Sciences": {
    "ok": true,
    "found": 6,
    "new": 0,
-   "seconds": 0.9
+   "seconds": 0.1
   },
   "Wellcome funding schemes": {
    "ok": true,
@@ -259,7 +254,6 @@
    "ok": true,
    "found": 3,
    "new": 0,
-   "note": "baseline run, nothing reported",
    "seconds": 0.4
   },
   "European Commission HERA": {
@@ -272,19 +266,19 @@
    "ok": true,
    "found": 29,
    "new": 0,
-   "seconds": 0.6
+   "seconds": 1.0
   },
   "WHO news": {
    "ok": true,
    "found": 40,
    "new": 0,
-   "seconds": 8.0
+   "seconds": 7.7
   },
   "ECDC newsroom": {
    "ok": true,
    "found": 6,
    "new": 0,
-   "seconds": 0.4
+   "seconds": 0.5
   },
   "European AI Office": {
    "ok": true,
@@ -309,18 +303,18 @@
    "ok": true,
    "found": 30,
    "new": 0,
-   "seconds": 1.3
+   "seconds": 0.6
   },
   "Africa CDC news": {
    "ok": true,
    "found": 12,
    "new": 0,
-   "seconds": 1.7
+   "seconds": 2.0
   },
   "US ASPR": {
    "ok": false,
    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.aspr.gov/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-   "seconds": 0.3
+   "seconds": 0.1
   },
   "Spiez Laboratory": {
    "ok": true,
@@ -331,7 +325,7 @@
   "The Australia Group": {
    "ok": false,
    "error": "ReadTimeout: The read operation timed out",
-   "seconds": 60.1
+   "seconds": 60.2
   },
   "Global Health Security Agenda": {
    "ok": true,
@@ -357,46 +351,45 @@
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.1
+   "seconds": 7.0
   },
   "Bulletin of the Atomic Scientists biosecurity": {
    "ok": true,
    "found": 12,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Science news": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.9
+   "seconds": 6.8
   },
   "Nature news": {
    "ok": true,
    "found": 43,
    "new": 0,
-   "seconds": 1.5
+   "seconds": 2.0
   },
   "POLITICO Europe health care": {
    "ok": true,
    "found": 33,
    "new": 0,
-   "seconds": 7.6
+   "seconds": 7.5
   },
   "Rapporteur health": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.9
+   "seconds": 6.8
   },
   "European Policy Centre events": {
    "ok": true,
    "found": 4,
    "new": 0,
-   "note": "baseline run, nothing reported",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   "CEPS events": {
    "ok": true,
@@ -409,13 +402,13 @@
    "ok": true,
    "found": 13,
    "new": 0,
-   "seconds": 9.9
+   "seconds": 10.3
   },
   "Europe PMC biosecurity papers": {
    "ok": true,
    "found": 46,
    "new": 0,
-   "seconds": 11.2
+   "seconds": 0.9
   },
   "arXiv biosecurity papers": {
    "ok": true,
@@ -433,59 +426,51 @@
    "ok": true,
    "found": 25,
    "new": 0,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   "EU Careers jobs feed": {
    "ok": true,
    "found": 30,
    "new": 0,
-   "note": "baseline run, nothing reported",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   "EPSO open competitions": {
    "ok": true,
-   "found": 1,
+   "found": 3,
    "new": 0,
-   "note": "too few links, baseline postponed",
-   "seconds": 8.2
+   "note": "baseline run, nothing reported",
+   "seconds": 0.7
   },
   "EU Blue Book traineeships": {
    "ok": true,
-   "found": 1,
+   "found": 0,
    "new": 0,
-   "note": "too few links, baseline postponed",
-   "seconds": 8.6
+   "note": "watch baseline recorded",
+   "seconds": 0.8
   },
   "EA Opportunities Board": {
    "ok": true,
-   "found": 2,
+   "found": 1084,
    "new": 0,
-   "note": "too few links, baseline postponed",
-   "seconds": 8.1
-  },
-  "Probably Good job board": {
-   "ok": true,
-   "found": 0,
-   "new": 0,
-   "note": "too few links, baseline postponed",
-   "seconds": 7.0
+   "note": "baseline run, nothing reported",
+   "seconds": 9.4
   },
   "UK AI Security Institute careers": {
    "ok": true,
-   "found": 1,
+   "found": 5,
    "new": 0,
-   "note": "too few links, baseline postponed",
-   "seconds": 7.2
+   "note": "baseline run, nothing reported",
+   "seconds": 0.1
   },
   "CEPI vacancies": {
    "ok": true,
-   "found": 0,
+   "found": 2,
    "new": 0,
-   "note": "too few links, baseline postponed",
-   "seconds": 8.3
+   "note": "baseline run, nothing reported",
+   "seconds": 9.0
   }
  },
- "run_finished": "2026-12-06T20:31:29.064682+00:00",
+ "run_finished": "2026-12-06T21:02:35.159826+00:00",
  "new_items": 0,
  "failed_sources": [
   "NTI bio news",
