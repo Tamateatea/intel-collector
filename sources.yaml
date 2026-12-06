@@ -1,0 +1,327 @@
+# Mirrors the "Core sources" tab of the Google Sheet "20261130-Intel sources" (6 Dec. 2026).
+# kind: rss | json | html. browser: true renders the page with Chromium (JavaScript lists).
+# selector: CSS selector of the list container, when the whole page gives too many links.
+# {FROM} / {TO} in a URL are replaced by dates covering the last 3 days.
+sources:
+  # ---------------- opportunity boards
+  - name: 80,000 Hours job board
+    url: https://jobs.80000hours.org/?refinementList%5Btags_area%5D%5B0%5D=Biosecurity%20%26%20pandemic%20preparedness
+    kind: html
+    browser: true
+    layer: Opportunity board
+    min_title: 15
+  - name: EA Forum all posts (RSS)
+    url: https://forum.effectivealtruism.org/feed.xml?view=community-rss&karmaThreshold=2
+    kind: rss
+    layer: Opportunity board
+  - name: EA Forum opportunities to take action
+    url: https://forum.effectivealtruism.org/topics/opportunities-to-take-action
+    kind: html
+    browser: true
+    layer: Opportunity board
+  - name: EA Forum events
+    url: https://forum.effectivealtruism.org/events
+    kind: html
+    browser: true
+    layer: Opportunity board
+  - name: aisafety.com training programmes
+    url: https://www.aisafety.com/events-and-training
+    kind: html
+    browser: true
+    layer: Opportunity board
+    same_site: false
+  - name: aisafety.com events
+    url: https://aisafety.com/events
+    kind: html
+    browser: true
+    layer: Opportunity board
+    same_site: false
+  - name: Emerging Technology Policy Careers
+    url: https://emergingtechpolicy.org/
+    kind: html
+    layer: Opportunity board
+  # ---------------- organizations
+  - name: NTI bio news
+    url: https://www.nti.org/news/
+    kind: html
+    layer: Organisation
+  - name: Johns Hopkins Center for Health Security
+    url: https://centerforhealthsecurity.org/
+    kind: html
+    browser: true
+    layer: Organisation
+  - name: Council on Strategic Risks
+    url: https://councilonstrategicrisks.org/
+    kind: html
+    layer: Organisation
+  - name: Centre for Long-Term Resilience
+    url: https://www.longtermresilience.org/
+    kind: html
+    layer: Organisation
+  - name: IBBIS
+    url: https://ibbis.bio/
+    kind: html
+    layer: Organisation
+  - name: SecureBio
+    url: https://securebio.org/
+    kind: html
+    layer: Organisation
+  - name: Blueprint Biosecurity
+    url: https://blueprintbiosecurity.org/
+    kind: html
+    layer: Organisation
+  - name: Brown University Pandemic Center
+    url: https://pandemics.sph.brown.edu/
+    kind: html
+    layer: Organisation
+  - name: CEPI news
+    url: https://cepi.net/news
+    kind: html
+    layer: Organisation
+  - name: RAND Center on AI, Security and Technology
+    url: https://www.rand.org/global-and-emerging-risks/centers/ai-security-and-technology.html
+    kind: html
+    layer: Organisation
+  - name: Frontier Model Forum
+    url: https://www.frontiermodelforum.org/
+    kind: html
+    layer: Organisation
+  - name: UNIDIR publications
+    url: https://unidir.org/publication/
+    kind: html
+    layer: Organisation
+  - name: METR updates
+    url: https://metr.org/blog/
+    kind: html
+    layer: Organisation
+  - name: Epoch AI latest
+    url: https://epoch.ai/latest
+    kind: html
+    layer: Organisation
+  - name: GovAI research
+    url: https://www.governance.ai/research
+    kind: html
+    layer: Organisation
+  - name: Center for AI Safety blog
+    url: https://safe.ai/blog
+    kind: html
+    layer: Organisation
+  - name: Pour Demain
+    url: https://www.pourdemain.ngo/en
+    kind: html
+    layer: Organisation
+  - name: 1Day Sooner
+    url: https://www.1daysooner.org/
+    kind: html
+    layer: Organisation
+  - name: Bipartisan Commission on Biodefense
+    url: https://biodefensecommission.org/
+    kind: html
+    layer: Organisation
+  - name: Institute for Progress
+    url: https://ifp.org/
+    kind: html
+    layer: Organisation
+  - name: Federation of American Scientists
+    url: https://fas.org/
+    kind: html
+    layer: Organisation
+  - name: CSIS Global Health Policy Center
+    url: https://www.csis.org/programs/global-health-policy-center
+    kind: html
+    layer: Organisation
+  - name: Asia Centre for Health Security
+    url: https://asia-chs.org/
+    kind: html
+    layer: Organisation
+  - name: EBRC
+    url: https://ebrc.org/
+    kind: html
+    layer: Organisation
+  - name: International Gene Synthesis Consortium
+    url: https://genesynthesisconsortium.org/
+    kind: html
+    layer: Organisation
+  # ---------------- funders
+  - name: Coefficient Giving research and news
+    url: https://coefficientgiving.org/research-and-news/
+    kind: html
+    browser: true
+    layer: Funder
+  - name: Sentinel Bio
+    url: https://sentinelbio.org
+    kind: html
+    layer: Funder
+  - name: The Pandemic Fund news
+    url: https://www.thepandemicfund.org/news
+    kind: html
+    browser: true
+    layer: Funder
+  - name: Longview Philanthropy
+    url: https://www.longview.org/
+    kind: html
+    layer: Funder
+  - name: Founders Pledge
+    url: https://www.founderspledge.com/
+    kind: html
+    layer: Funder
+  - name: Schmidt Sciences
+    url: https://www.schmidtsciences.org/
+    kind: html
+    layer: Funder
+  - name: Wellcome funding schemes
+    url: https://wellcome.org/research-funding/schemes
+    kind: html
+    layer: Funder
+  - name: Effective Altruism Funds
+    url: https://funds.effectivealtruism.org/
+    kind: html
+    layer: Funder
+  # ---------------- government
+  - name: UK AI Security Institute
+    url: https://www.aisi.gov.uk/
+    kind: html
+    layer: Government
+  - name: European Commission HERA
+    url: https://health.ec.europa.eu/health-emergency-preparedness-and-response-hera_en
+    kind: html
+    layer: Government
+  - name: UNODA meetings (BWC)
+    url: https://meetings.unoda.org/
+    kind: html
+    layer: Government
+  - name: WHO news
+    url: https://www.who.int/news
+    kind: html
+    browser: true
+    layer: Government
+  - name: ECDC newsroom
+    url: https://www.ecdc.europa.eu/en/news-events
+    kind: html
+    layer: Government
+  - name: European AI Office
+    url: https://digital-strategy.ec.europa.eu/en/policies/ai-office
+    kind: html
+    layer: Government
+  - name: UNODA biological weapons
+    url: https://disarmament.unoda.org/en/our-work/weapons-mass-destruction/biological-weapons
+    kind: html
+    layer: Government
+  - name: NIST CAISSI
+    url: https://www.nist.gov/caissi
+    kind: html
+    layer: Government
+  - name: GOV.UK biological security search
+    url: https://www.gov.uk/api/search.json?q=%22biological+security%22&order=-public_timestamp&count=30
+    kind: json
+    json_path: [results]
+    json_url: link
+    json_title: title
+    json_date: public_timestamp
+    json_url_template: "https://www.gov.uk{link}"
+    layer: Government
+  - name: Africa CDC news
+    url: https://africacdc.org/news/
+    kind: html
+    layer: Government
+  - name: US ASPR
+    url: https://www.aspr.gov/
+    kind: html
+    layer: Government
+  - name: Spiez Laboratory
+    url: https://www.spiezlab.admin.ch/en
+    kind: html
+    layer: Government
+  - name: The Australia Group
+    url: https://www.dfat.gov.au/publications/minisite/theaustraliagroupnet/site/en/index.html
+    kind: html
+    layer: Government
+  - name: Global Health Security Agenda
+    url: https://globalhealthsecurityagenda.org/
+    kind: html
+    layer: Government
+  # ---------------- AI labs
+  - name: Anthropic newsroom
+    url: https://www.anthropic.com/news
+    kind: html
+    browser: true
+    layer: AI lab
+  - name: OpenAI news
+    url: https://openai.com/news/
+    kind: html
+    browser: true
+    layer: AI lab
+  - name: Google DeepMind blog
+    url: https://deepmind.google/blog/
+    kind: html
+    browser: true
+    layer: AI lab
+  # ---------------- news
+  - name: Bulletin of the Atomic Scientists biosecurity
+    url: https://thebulletin.org/disruptive-technologies/biosecurity/
+    kind: html
+    layer: News
+  - name: Science news
+    url: https://www.science.org/news
+    kind: html
+    browser: true
+    layer: News
+  - name: Nature news
+    url: https://www.nature.com/news
+    kind: html
+    layer: News
+  - name: POLITICO Europe health care
+    url: https://www.politico.eu/section/health-care/
+    kind: html
+    browser: true
+    layer: News
+  - name: Rapporteur health
+    url: https://www.rapporteur.com/sections/health-consumers/
+    kind: html
+    browser: true
+    layer: News
+  # ---------------- events
+  - name: European Policy Centre events
+    url: https://www.epc.eu/events/
+    kind: html
+    layer: Events
+  - name: CEPS events
+    url: https://www.ceps.eu/ceps-events/?filter_state=upcoming
+    kind: html
+    browser: true
+    layer: Events
+  - name: Friends of Europe events
+    url: https://www.friendsofeurope.org/events/
+    kind: html
+    layer: Events
+  # ---------------- paper feeds
+  - name: Europe PMC biosecurity papers
+    url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(biosecurity%20OR%20%22biological%20weapons%22%20OR%20bioweapon%20OR%20%22dual-use%20research%22%20OR%20%22gain-of-function%22%20OR%20%22mirror%20life%22%20OR%20%22synthesis%20screening%22)%20AND%20FIRST_PDATE:[{FROM}%20TO%20{TO}]&format=json&pageSize=100"
+    kind: json
+    json_path: [resultList, result]
+    json_url_template: "https://europepmc.org/article/{source}/{id}"
+    json_title: title
+    json_date: firstPublicationDate
+    json_keep: [journalTitle, pubType, authorString]
+    layer: Paper feed
+  - name: arXiv biosecurity papers
+    url: "https://export.arxiv.org/api/query?search_query=(all:biosecurity+OR+all:bioweapon+OR+all:%22biological+weapons%22+OR+(abs:%22dual-use%22+AND+abs:biolog))&sortBy=submittedDate&sortOrder=descending&max_results=50"
+    kind: rss
+    layer: Paper feed
+  # ---------------- forecasts
+  - name: Metaculus biosecurity questions
+    url: "https://www.metaculus.com/api/posts/?search=biosecurity%20OR%20pandemic%20OR%20bioweapon&order_by=-published_at&limit=30"
+    kind: json
+    json_path: [results]
+    json_url_template: "https://www.metaculus.com/questions/{id}/"
+    json_title: title
+    json_date: published_at
+    layer: Forecast
+  - name: Manifold biosecurity markets
+    url: "https://api.manifold.markets/v0/search-markets?term=biosecurity&sort=newest&limit=30"
+    kind: json
+    json_url: url
+    json_title: question
+    json_date: createdTime
+    json_keep: [probability, volume]
+    layer: Forecast
