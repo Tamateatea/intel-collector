@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-06 22:09 UTC. Items first seen in the last 72 hours, newest first: 2.
+Generated 2026-12-06 22:15 UTC. Items first seen in the last 72 hours, newest first: 2.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Effective Altruism Giving Funds Which Exist (2026)
