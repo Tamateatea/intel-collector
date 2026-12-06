@@ -277,6 +277,10 @@ def main() -> int:
             src_seen = seen["sources"].setdefault(name, {"first_seen": NOW.isoformat(), "urls": []})
             known = set(src_seen["urls"])
             fresh = [f for f in found if clean_url(f["url"]) not in known]
+            if src.get("keep"):
+                # optional title/url/content filter for high-volume feeds (job boards)
+                rx = re.compile(src["keep"], re.I)
+                fresh = [f for f in fresh if rx.search(" ".join(str(f.get(k) or "") for k in ("title", "url", "content")))]
             for f in found:
                 k = clean_url(f["url"])
                 if k not in known:

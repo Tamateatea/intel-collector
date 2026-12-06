@@ -325,3 +325,37 @@ sources:
     json_date: createdTime
     json_keep: [probability, volume]
     layer: Forecast
+  # Job boards (added 6 Dec. 2026)
+  - name: EU Careers jobs feed
+    url: https://eu-careers.europa.eu/node/244/rss_en
+    kind: rss
+    layer: Jobs
+    keep: "HERA|SANTE|CNECT|RTD|JRC|ECDC|EMA|HaDEA|ECHO|EFSA|HOME|JUST|EEAS|policy-officer|scientific|science|research|health|bio|security|preparedness|crisis|emergenc|artificial|-ai-|data-scientist"
+    max_new: 40
+  - name: EPSO open competitions
+    url: https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff
+    kind: html
+    layer: Jobs
+  - name: EU Blue Book traineeships
+    url: https://traineeships.ec.europa.eu/index_en
+    kind: html
+    layer: Jobs
+  - name: EA Opportunities Board
+    url: https://www.effectivealtruism.org/opportunities
+    kind: html
+    browser: true
+    layer: Jobs
+  - name: Probably Good job board
+    url: https://jobs.probablygood.org/
+    kind: html
+    browser: true
+    layer: Jobs
+  - name: UK AI Security Institute careers
+    url: https://www.aisi.gov.uk/careers
+    kind: html
+    layer: Jobs
+  - name: CEPI vacancies
+    url: https://cepi.my.salesforce-sites.com/careers/xcdrecruit__ExternalPositions
+    kind: html
+    browser: true
+    layer: Jobs
