@@ -78,10 +78,8 @@ def parse_date(value) -> str | None:
 def http_get(client: httpx.Client, url: str) -> httpx.Response:
     for attempt in range(3):
         r = client.get(url, follow_redirects=True, timeout=TIMEOUT)
-        # Substack answers 403 to bursts of feed requests from one address;
-        # waiting and asking again, with the same honest identity, usually works.
-        if r.status_code in (429, 503) or (r.status_code == 403 and "substack" in r.url.host) and attempt < 2:
-            time.sleep(15 * (attempt + 1))
+        if r.status_code in (429, 503) and attempt < 2:
+            time.sleep(8 * (attempt + 1))
             continue
         r.raise_for_status()
         return r
