@@ -47,7 +47,7 @@ def clean_url(url: str) -> str:
     try:
         parts = urlsplit(url.strip())
         q = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if k.lower() not in TRACKING]
-        return urlunsplit((parts.scheme, parts.netloc.lower(), parts.path.rstrip("/") or "/", urlencode(q), ""))
+        return urlunsplit((parts.scheme, parts.netloc.lower(), parts.path.rstrip("/") or "/", urlencode(q), parts.fragment if parts.fragment and not parts.fragment.startswith(":~:") else ""))
     except Exception:
         return url.strip()
 
@@ -183,6 +183,65 @@ def extract_html_links(html: str, base_url: str, src: dict) -> list[dict]:
     return out
 
 
+
+# ---------------------------------------------------------------- extra extractors (job boards, 6 Dec. 2026)
+
+def _slug(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:80]
+
+
+def extract_table(html: str, base_url: str, src: dict) -> list[dict]:
+    """Rows of an HTML table without per-row links (EPSO competitions, CEPI vacancies).
+    Each row becomes an item whose URL is the page plus a fragment built from an id column or the title."""
+    soup = BeautifulSoup(html, "lxml")
+    table = soup.select_one(src.get("table_selector", "table"))
+    if table is None:
+        return []
+    headers = [th.get_text(" ", strip=True) for th in table.find_all("th")]
+    out = []
+    for tr in table.find_all("tr"):
+        cells = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
+        if len(cells) < 2:
+            continue
+        title = cells[src.get("title_col", 0)]
+        if len(title) < 4:
+            continue
+        ident = cells[src["id_col"]] if "id_col" in src and src["id_col"] < len(cells) else _slug(title)
+        url = base_url.split("#")[0] + "#" + _slug(ident)
+        pairs = [f"{h}: {c}" for h, c in zip(headers, cells)] if len(headers) == len(cells) else cells
+        content = src["name"] + "\n" + "\n".join(pairs)
+        out.append({"url": url, "title": title[:200], "published": None, "summary": " | ".join(cells)[:600], "content": content, "no_fetch": True})
+    return out
+
+
+def extract_cards(html: str, base_url: str, src: dict) -> list[dict]:
+    """Card lists rendered by JavaScript (EA Opportunities Board): one element per item, carrying an id."""
+    soup = BeautifulSoup(html, "lxml")
+    out = []
+    for card in soup.select(src["item_selector"]):
+        ident = card.get(src.get("id_attr", "id"))
+        if not ident:
+            continue
+        t = card.select_one(src["title_selector"]) if src.get("title_selector") else None
+        title = (t.get_text(" ", strip=True) if t else card.get_text(" ", strip=True))[:200]
+        meta = []
+        for sel in src.get("meta_selectors", []):
+            for el in card.select(sel):
+                v = el.get("title") or el.get_text(" ", strip=True)
+                if v and v not in meta:
+                    meta.append(v)
+        url = src["url_template"].format(id=ident)
+        out.append({"url": url, "title": title, "published": None, "summary": " · ".join(meta)[:600], "content": title + "\n" + "\n".join(meta)})
+    return out
+
+
+def page_text(html: str, selector: str | None) -> str:
+    soup = BeautifulSoup(html, "lxml")
+    for tag in soup(["script", "style", "nav", "footer", "header", "noscript"]):
+        tag.decompose()
+    scope = soup.select_one(selector) if selector else None
+    return (scope or soup.body or soup).get_text("\n", strip=True)
+
 # ---------------------------------------------------------------- full text
 
 def fetch_text(client: httpx.Client, url: str, use_browser: bool) -> tuple[str, str | None, str | None]:
@@ -260,6 +319,28 @@ def main() -> int:
                 found = extract_rss(http_get(client, url).content)
             elif kind == "json":
                 found = extract_json(http_get(client, url).json(), src)
+            elif kind == "table":
+                html = fetch_browser(url) if src.get("browser") else http_get(client, url).text
+                found = extract_table(html, url, src)
+            elif kind == "cards":
+                html = fetch_browser(url) if src.get("browser") else http_get(client, url).text
+                found = extract_cards(html, url, src)
+            elif kind == "watch":
+                # a small page with no list: report when its text changes (for example a traineeship page announcing the next round)
+                html = fetch_browser(url) if src.get("browser") else http_get(client, url).text
+                text = page_text(html, src.get("selector"))
+                digest = hashlib.sha1(text.encode()).hexdigest()[:12]
+                src_seen = seen["sources"].setdefault(name, {"first_seen": NOW.isoformat(), "urls": []})
+                prev = src_seen.get("watch_hash")
+                src_seen["watch_hash"] = digest
+                src_seen["last_ok"] = NOW.isoformat()
+                found = []
+                if prev and prev != digest:
+                    found = [{"url": url.split("#")[0] + "#changed-" + NOW.date().isoformat(), "title": f"{name}: page changed", "published": NOW.date().isoformat(), "summary": text[:600], "content": text[:TEXT_MAX], "no_fetch": True}]
+                if not prev:
+                    status["sources"][name] = {"ok": True, "found": 0, "new": 0, "note": "watch baseline recorded", "seconds": round(time.time() - t0, 1)}
+                    log(f"{name}: watch baseline recorded")
+                    continue
             else:
                 found = []
                 if not src.get("browser"):
@@ -270,7 +351,7 @@ def main() -> int:
                     html = fetch_browser(url)
                     found = extract_html_links(html, url, src)
             baseline = name not in seen["sources"]
-            if baseline and len(found) < 3:
+            if baseline and len(found) < src.get("min_found", 3):
                 status["sources"][name] = {"ok": True, "found": len(found), "new": 0, "note": "too few links, baseline postponed", "seconds": round(time.time() - t0, 1)}
                 log(f"{name}: only {len(found)} links, baseline postponed")
                 continue
@@ -296,8 +377,8 @@ def main() -> int:
                 iid = item_id(f["url"])
                 if iid in seen["items"]:
                     continue
-                if len(f.get("content") or "") >= 1500:
-                    text, date, title = f["content"][:TEXT_MAX], None, None
+                if len(f.get("content") or "") >= 1500 or f.get("no_fetch"):
+                    text, date, title = (f.get("content") or "")[:TEXT_MAX], None, None
                 else:
                     time.sleep(1.5)
                     text, date, title = fetch_text(client, f["url"], bool(src.get("browser")))

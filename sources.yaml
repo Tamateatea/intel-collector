@@ -334,28 +334,38 @@ sources:
     max_new: 40
   - name: EPSO open competitions
     url: https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff
-    kind: html
+    kind: table
+    min_found: 1
     layer: Jobs
   - name: EU Blue Book traineeships
     url: https://traineeships.ec.europa.eu/index_en
-    kind: html
+    kind: watch
+    selector: main
     layer: Jobs
   - name: EA Opportunities Board
     url: https://www.effectivealtruism.org/opportunities
-    kind: html
+    kind: cards
     browser: true
-    layer: Jobs
-  - name: Probably Good job board
-    url: https://jobs.probablygood.org/
-    kind: html
-    browser: true
+    item_selector: 'article[data-component="OpportunityCard"]'
+    id_attr: id
+    url_template: https://www.effectivealtruism.org/opportunities/{id}
+    title_selector: 'div[data-style="body3"]'
+    meta_selectors: ['div[data-style="body1"]', 'div[role="button"][title]']
+    keep: "Biosecurity|pandemic|AI safety|AI policy|Information security|International security|Building effective altruism|Global priorities"
+    max_new: 60
     layer: Jobs
   - name: UK AI Security Institute careers
     url: https://www.aisi.gov.uk/careers
     kind: html
+    same_site: false
+    min_title: 8
+    min_found: 1
     layer: Jobs
   - name: CEPI vacancies
     url: https://cepi.my.salesforce-sites.com/careers/xcdrecruit__ExternalPositions
-    kind: html
+    kind: table
     browser: true
+    table_selector: 'table.list'
+    id_col: 1
+    min_found: 1
     layer: Jobs
