@@ -45,6 +45,7 @@ sources:
     url: https://www.nti.org/news/
     kind: html
     layer: Organisation
+    enabled: false  # blocks automated readers (403); the Intel brief reads it with Vincent's browser
   - name: Johns Hopkins Center for Health Security
     url: https://centerforhealthsecurity.org/
     kind: html
@@ -58,6 +59,7 @@ sources:
     url: https://www.longtermresilience.org/
     kind: html
     layer: Organisation
+    enabled: false  # blocks automated readers (403); the Intel brief reads it with Vincent's browser
   - name: IBBIS
     url: https://ibbis.bio/
     kind: html
@@ -78,10 +80,16 @@ sources:
     url: https://cepi.net/news
     kind: html
     layer: Organisation
-  - name: RAND Center on AI, Security and Technology
-    url: https://www.rand.org/global-and-emerging-risks/centers/ai-security-and-technology.html
-    kind: html
+  - name: RAND new publications (feed)
+    url: https://www.rand.org/pubs/new.xml
+    kind: rss
     layer: Organisation
+    keep: "biosecur|biolog|pandemic|pathogen|bioweapon|CBRN|artificial intelligence|\\bAI\\b|frontier model|synthetic biology|health security"
+  - name: RAND press releases (feed)
+    url: https://www.rand.org/news/press.xml
+    kind: rss
+    layer: Organisation
+    keep: "biosecur|biolog|pandemic|pathogen|bioweapon|CBRN|artificial intelligence|\\bAI\\b|frontier model|synthetic biology|health security"
   - name: Frontier Model Forum
     url: https://www.frontiermodelforum.org/
     kind: html
@@ -114,6 +122,7 @@ sources:
     url: https://www.1daysooner.org/
     kind: html
     layer: Organisation
+    enabled: false  # blocks automated readers (403); the Intel brief reads it with Vincent's browser
   - name: Bipartisan Commission on Biodefense
     url: https://biodefensecommission.org/
     kind: html
@@ -142,6 +151,7 @@ sources:
     url: https://genesynthesisconsortium.org/
     kind: html
     layer: Organisation
+    enabled: false  # blocks automated readers (403); the Intel brief reads it with Vincent's browser
   # ---------------- funders
   - name: Coefficient Giving research and news
     url: https://coefficientgiving.org/research-and-news/
@@ -228,6 +238,7 @@ sources:
     url: https://www.aspr.gov/
     kind: html
     layer: Government
+    enabled: false  # blocks automated readers (403); the Intel brief reads it with Vincent's browser
   - name: Spiez Laboratory
     url: https://www.spiezlab.admin.ch/en
     kind: html
@@ -236,6 +247,7 @@ sources:
     url: https://www.dfat.gov.au/publications/minisite/theaustraliagroupnet/site/en/index.html
     kind: html
     layer: Government
+    enabled: false  # blocks automated readers (403); the Intel brief reads it with Vincent's browser
   - name: Global Health Security Agenda
     url: https://globalhealthsecurityagenda.org/
     kind: html
