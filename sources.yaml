@@ -369,3 +369,22 @@ sources:
     id_col: 1
     min_found: 1
     layer: Jobs
+  # Substack authors not already in Vincent's Gmail (added 6 Dec. 2026)
+  - {name: "Kevin Esvelt (Substack)", url: https://kesvelt.substack.com/feed, kind: rss, layer: Substack}
+  - {name: "Bio-Security Stack (Matt Lubin)", url: https://mattsbiodefense.substack.com/feed, kind: rss, layer: Substack}
+  - {name: "Biosecurity Forecasting Group", url: https://bioforecasting.substack.com/feed, kind: rss, layer: Substack}
+  - {name: "Southeast Asia Biosecurity Newsletter", url: https://seabio.substack.com/feed, kind: rss, layer: Substack}
+  - {name: "Introduction to Biosecurity Course (Substack)", url: https://biosecuritycourse.substack.com/feed, kind: rss, layer: Substack}
+  - {name: "CSET Tech Stack", url: https://cset.substack.com/feed, kind: rss, layer: Substack}
+  - {name: "Import AI (Jack Clark)", url: https://importai.substack.com/feed, kind: rss, layer: Substack}
+  - {name: "Transformer (Shakeel Hashim)", url: https://www.transformernews.ai/feed, kind: rss, layer: Substack}
+  - {name: "Hyperdimensional (Dean Ball)", url: https://www.hyperdimensional.co/feed, kind: rss, layer: Substack}
+  - {name: "Navigating AI Risks", url: https://www.navigatingrisks.ai/feed, kind: rss, layer: Substack}
+  - {name: "AI Policy Perspectives", url: https://www.aipolicyperspectives.com/feed, kind: rss, layer: Substack}
+  - {name: "ChinaTalk", url: https://www.chinatalk.media/feed, kind: rss, layer: Substack}
+  - {name: "Epoch AI (Substack)", url: https://epochai.substack.com/feed, kind: rss, layer: Substack}
+  - {name: "Asterisk magazine", url: https://asteriskmag.substack.com/feed, kind: rss, layer: Substack}
+  - {name: "Obsolete (Garrison Lovely)", url: https://www.obsolete.pub/feed, kind: rss, layer: Substack}
+  - {name: "ML Safety Newsletter", url: https://newsletter.mlsafety.org/feed, kind: rss, layer: Substack}
+  - {name: "Air Street Press", url: https://press.airstreet.com/feed, kind: rss, layer: Substack}
+  - {name: "Exponential View (Azeem Azhar)", url: https://www.exponentialview.co/feed, kind: rss, layer: Substack}
