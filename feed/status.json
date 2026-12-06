@@ -1,25 +1,25 @@
 {
- "run_started": "2026-12-06T20:57:28.606221+00:00",
+ "run_started": "2026-12-06T22:09:58.073141+00:00",
  "sources": {
   "80,000 Hours job board": {
    "ok": true,
    "found": 2,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.5
+   "seconds": 7.8
   },
   "EA Forum all posts (RSS)": {
    "ok": true,
    "found": 10,
-   "new": 0,
-   "seconds": 1.7
+   "new": 1,
+   "seconds": 0.6
   },
   "EA Forum opportunities to take action": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.8
+   "seconds": 6.9
   },
   "EA Forum events": {
    "ok": true,
@@ -32,106 +32,113 @@
    "ok": true,
    "found": 61,
    "new": 0,
-   "seconds": 7.7
+   "seconds": 8.2
   },
   "aisafety.com events": {
    "ok": true,
    "found": 22,
    "new": 0,
-   "seconds": 7.1
+   "seconds": 7.7
   },
   "Emerging Technology Policy Careers": {
    "ok": true,
    "found": 37,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "NTI bio news": {
-   "ok": false,
-   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.nti.org/news/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-   "seconds": 0.1
+   "ok": null,
+   "note": "disabled"
   },
   "Johns Hopkins Center for Health Security": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.0
+   "seconds": 6.9
   },
   "Council on Strategic Risks": {
    "ok": true,
    "found": 8,
    "new": 0,
-   "seconds": 1.6
+   "seconds": 1.5
   },
   "Centre for Long-Term Resilience": {
-   "ok": false,
-   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.longtermresilience.org/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-   "seconds": 0.5
+   "ok": null,
+   "note": "disabled"
   },
   "IBBIS": {
    "ok": true,
    "found": 2,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.8
+   "seconds": 8.2
   },
   "SecureBio": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.2
+   "seconds": 7.5
   },
   "Blueprint Biosecurity": {
    "ok": true,
    "found": 7,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Brown University Pandemic Center": {
    "ok": true,
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.6
+   "seconds": 8.3
   },
   "CEPI news": {
    "ok": true,
    "found": 4,
    "new": 0,
-   "seconds": 1.1
+   "seconds": 0.8
   },
-  "RAND Center on AI, Security and Technology": {
-   "ok": false,
-   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.rand.org/global-and-emerging-risks/centers/ai-security-and-technology.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H",
-   "seconds": 0.1
+  "RAND new publications (feed)": {
+   "ok": true,
+   "found": 20,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.3
+  },
+  "RAND press releases (feed)": {
+   "ok": true,
+   "found": 20,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.0
   },
   "Frontier Model Forum": {
    "ok": true,
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.4
+   "seconds": 7.3
   },
   "UNIDIR publications": {
    "ok": true,
    "found": 30,
    "new": 0,
-   "seconds": 0.9
+   "seconds": 0.6
   },
   "METR updates": {
    "ok": true,
    "found": 32,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Epoch AI latest": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.2
+   "seconds": 7.3
   },
   "GovAI research": {
    "ok": true,
@@ -143,18 +150,17 @@
    "ok": true,
    "found": 12,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Pour Demain": {
    "ok": true,
    "found": 4,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "1Day Sooner": {
-   "ok": false,
-   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.1daysooner.org/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-   "seconds": 0.2
+   "ok": null,
+   "note": "disabled"
   },
   "Bipartisan Commission on Biodefense": {
    "ok": true,
@@ -167,26 +173,26 @@
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.3
+   "seconds": 10.0
   },
   "Federation of American Scientists": {
    "ok": true,
    "found": 11,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "CSIS Global Health Policy Center": {
    "ok": true,
    "found": 49,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "Asia Centre for Health Security": {
    "ok": true,
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 10.0
+   "seconds": 10.5
   },
   "EBRC": {
    "ok": true,
@@ -195,66 +201,65 @@
    "seconds": 0.2
   },
   "International Gene Synthesis Consortium": {
-   "ok": false,
-   "error": "ConnectError: [Errno -5] No address associated with hostname",
-   "seconds": 0.1
+   "ok": null,
+   "note": "disabled"
   },
   "Coefficient Giving research and news": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.8
+   "seconds": 7.0
   },
   "Sentinel Bio": {
    "ok": true,
    "found": 3,
    "new": 0,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   "The Pandemic Fund news": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.9
+   "seconds": 7.7
   },
   "Longview Philanthropy": {
    "ok": true,
    "found": 3,
    "new": 0,
-   "seconds": 8.6
+   "seconds": 8.1
   },
   "Founders Pledge": {
    "ok": true,
    "found": 2,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.2
+   "seconds": 8.3
   },
   "Schmidt Sciences": {
    "ok": true,
    "found": 6,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 1.3
   },
   "Wellcome funding schemes": {
    "ok": true,
    "found": 13,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "Effective Altruism Funds": {
    "ok": true,
    "found": 5,
    "new": 0,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   "UK AI Security Institute": {
    "ok": true,
    "found": 3,
    "new": 0,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   "European Commission HERA": {
    "ok": true,
@@ -266,25 +271,25 @@
    "ok": true,
    "found": 29,
    "new": 0,
-   "seconds": 1.0
+   "seconds": 0.5
   },
   "WHO news": {
    "ok": true,
    "found": 40,
    "new": 0,
-   "seconds": 7.7
+   "seconds": 8.2
   },
   "ECDC newsroom": {
    "ok": true,
    "found": 6,
    "new": 0,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   "European AI Office": {
    "ok": true,
    "found": 18,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "UNODA biological weapons": {
    "ok": true,
@@ -303,41 +308,39 @@
    "ok": true,
    "found": 30,
    "new": 0,
-   "seconds": 0.6
+   "seconds": 0.9
   },
   "Africa CDC news": {
    "ok": true,
    "found": 12,
    "new": 0,
-   "seconds": 2.0
+   "seconds": 1.6
   },
   "US ASPR": {
-   "ok": false,
-   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.aspr.gov/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-   "seconds": 0.1
+   "ok": null,
+   "note": "disabled"
   },
   "Spiez Laboratory": {
    "ok": true,
    "found": 8,
    "new": 0,
-   "seconds": 1.0
+   "seconds": 1.2
   },
   "The Australia Group": {
-   "ok": false,
-   "error": "ReadTimeout: The read operation timed out",
-   "seconds": 60.2
+   "ok": null,
+   "note": "disabled"
   },
   "Global Health Security Agenda": {
    "ok": true,
    "found": 6,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Anthropic newsroom": {
    "ok": true,
    "found": 31,
    "new": 0,
-   "seconds": 7.1
+   "seconds": 7.3
   },
   "OpenAI news": {
    "ok": true,
@@ -351,45 +354,45 @@
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.0
+   "seconds": 7.2
   },
   "Bulletin of the Atomic Scientists biosecurity": {
    "ok": true,
    "found": 12,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Science news": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.8
+   "seconds": 6.9
   },
   "Nature news": {
    "ok": true,
    "found": 43,
    "new": 0,
-   "seconds": 2.0
+   "seconds": 1.2
   },
   "POLITICO Europe health care": {
    "ok": true,
    "found": 33,
    "new": 0,
-   "seconds": 7.5
+   "seconds": 7.3
   },
   "Rapporteur health": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.8
+   "seconds": 6.9
   },
   "European Policy Centre events": {
    "ok": true,
    "found": 4,
    "new": 0,
-   "seconds": 0.6
+   "seconds": 0.4
   },
   "CEPS events": {
    "ok": true,
@@ -402,7 +405,7 @@
    "ok": true,
    "found": 13,
    "new": 0,
-   "seconds": 10.3
+   "seconds": 9.3
   },
   "Europe PMC biosecurity papers": {
    "ok": true,
@@ -420,65 +423,169 @@
    "ok": true,
    "found": 30,
    "new": 0,
-   "seconds": 1.9
+   "seconds": 1.8
   },
   "Manifold biosecurity markets": {
    "ok": true,
    "found": 25,
    "new": 0,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   "EU Careers jobs feed": {
    "ok": true,
    "found": 30,
    "new": 0,
-   "seconds": 0.6
+   "seconds": 0.7
   },
   "EPSO open competitions": {
    "ok": true,
    "found": 3,
    "new": 0,
-   "note": "baseline run, nothing reported",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   "EU Blue Book traineeships": {
    "ok": true,
    "found": 0,
    "new": 0,
-   "note": "watch baseline recorded",
-   "seconds": 0.8
+   "seconds": 0.3
   },
   "EA Opportunities Board": {
    "ok": true,
    "found": 1084,
    "new": 0,
-   "note": "baseline run, nothing reported",
-   "seconds": 9.4
+   "seconds": 8.6
   },
   "UK AI Security Institute careers": {
    "ok": true,
    "found": 5,
    "new": 0,
-   "note": "baseline run, nothing reported",
    "seconds": 0.1
   },
   "CEPI vacancies": {
    "ok": true,
    "found": 2,
    "new": 0,
+   "seconds": 8.4
+  },
+  "Kevin Esvelt (Substack)": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://kesvelt.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.1
+  },
+  "Bio-Security Stack (Matt Lubin)": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://mattsbiodefense.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.0
+  },
+  "Biosecurity Forecasting Group": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://bioforecasting.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.1
+  },
+  "Southeast Asia Biosecurity Newsletter": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://seabio.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.0
+  },
+  "Introduction to Biosecurity Course (Substack)": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://biosecuritycourse.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.1
+  },
+  "CSET Tech Stack": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://cset.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.1
+  },
+  "Import AI (Jack Clark)": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.1
+  },
+  "Transformer (Shakeel Hashim)": {
+   "ok": true,
+   "found": 20,
+   "new": 0,
    "note": "baseline run, nothing reported",
-   "seconds": 9.0
+   "seconds": 0.4
+  },
+  "Hyperdimensional (Dean Ball)": {
+   "ok": true,
+   "found": 20,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.2
+  },
+  "Navigating AI Risks": {
+   "ok": false,
+   "error": "ConnectError: [Errno -2] Name or service not known",
+   "seconds": 0.1
+  },
+  "AI Policy Perspectives": {
+   "ok": true,
+   "found": 20,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.3
+  },
+  "ChinaTalk": {
+   "ok": true,
+   "found": 20,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.7
+  },
+  "Epoch AI (Substack)": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://epochai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.0
+  },
+  "Asterisk magazine": {
+   "ok": false,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://asteriskmag.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 0.0
+  },
+  "Obsolete (Garrison Lovely)": {
+   "ok": true,
+   "found": 20,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.2
+  },
+  "ML Safety Newsletter": {
+   "ok": true,
+   "found": 20,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.5
+  },
+  "Air Street Press": {
+   "ok": true,
+   "found": 20,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.2
+  },
+  "Exponential View (Azeem Azhar)": {
+   "ok": true,
+   "found": 20,
+   "new": 0,
+   "note": "baseline run, nothing reported",
+   "seconds": 0.1
   }
  },
- "run_finished": "2026-12-06T21:02:35.159826+00:00",
- "new_items": 0,
+ "run_finished": "2026-12-06T22:14:08.461778+00:00",
+ "new_items": 1,
  "failed_sources": [
-  "NTI bio news",
-  "Centre for Long-Term Resilience",
-  "RAND Center on AI, Security and Technology",
-  "1Day Sooner",
-  "International Gene Synthesis Consortium",
-  "US ASPR",
-  "The Australia Group"
+  "Kevin Esvelt (Substack)",
+  "Bio-Security Stack (Matt Lubin)",
+  "Biosecurity Forecasting Group",
+  "Southeast Asia Biosecurity Newsletter",
+  "Introduction to Biosecurity Course (Substack)",
+  "CSET Tech Stack",
+  "Import AI (Jack Clark)",
+  "Navigating AI Risks",
+  "Epoch AI (Substack)",
+  "Asterisk magazine"
  ]
 }

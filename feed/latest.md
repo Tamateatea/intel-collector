@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-06 20:57 UTC. Items first seen in the last 72 hours, newest first: 1.
+Generated 2026-12-06 22:09 UTC. Items first seen in the last 72 hours, newest first: 2.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Effective Altruism Giving Funds Which Exist (2026)
+- id: fc39898940e9 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-06 · first seen: 2026-12-06T22:09 UTC
+- url: https://forum.effectivealtruism.org/posts/3RikbK5mXEfCLT2uk/effective-altruism-giving-funds-which-exist-2026
+- excerpt: Published on December 6, 2026 9:46 PM GMT This is a list of every effective altruism giving fund I’m aware of. A “giving fund” is when you donate to a specific grantmaker, and they donate the money as they see fit. Grantmakers specialize in charity evaluation, so they’re more likely to know about new exciting opportunities, to know which charities are unexpectedly poorly or skillfully run, and to be able to assess complex data about which interventions are best. If you know about a fund I don’t know about, please drop a link in the comments. I also appreciate any additional information you hav
 
 ## How the EA community could benefit from adversarial collaboration: pay experts to disagree
 - id: 9e3001940465 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-06 · first seen: 2026-12-06T19:43 UTC
