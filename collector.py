@@ -32,7 +32,8 @@ FEED_WINDOW_HOURS = 72
 TEXT_MAX = 25_000
 EXCERPT = 600
 UA = "intel-collector/1.0 (+https://github.com/Tamateatea/intel-collector; personal research feed)"
-TIMEOUT = 25.0
+TIMEOUT = 60.0
+MAX_AGE_DAYS = 14
 TRACKING = {"utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid", "gclid", "mc_cid", "mc_eid", "ref"}
 
 NOW = datetime.now(timezone.utc)
@@ -260,9 +261,19 @@ def main() -> int:
             elif kind == "json":
                 found = extract_json(http_get(client, url).json(), src)
             else:
-                html = fetch_browser(url) if src.get("browser") else http_get(client, url).text
-                found = extract_html_links(html, url, src)
+                found = []
+                if not src.get("browser"):
+                    html = http_get(client, url).text
+                    found = extract_html_links(html, url, src)
+                if len(found) < 3:
+                    # the list is probably built with JavaScript: render the page with Chromium
+                    html = fetch_browser(url)
+                    found = extract_html_links(html, url, src)
             baseline = name not in seen["sources"]
+            if baseline and len(found) < 3:
+                status["sources"][name] = {"ok": True, "found": len(found), "new": 0, "note": "too few links, baseline postponed", "seconds": round(time.time() - t0, 1)}
+                log(f"{name}: only {len(found)} links, baseline postponed")
+                continue
             src_seen = seen["sources"].setdefault(name, {"first_seen": NOW.isoformat(), "urls": []})
             known = set(src_seen["urls"])
             fresh = [f for f in found if clean_url(f["url"]) not in known]
@@ -286,13 +297,17 @@ def main() -> int:
                 else:
                     time.sleep(1.5)
                     text, date, title = fetch_text(client, f["url"], bool(src.get("browser")))
+                pub = f.get("published") or date
+                if pub and pub < (NOW - timedelta(days=MAX_AGE_DAYS)).date().isoformat():
+                    seen["items"][iid] = {"source": name, "first_seen": NOW.isoformat(), "url": clean_url(f["url"]), "skipped": "too old"}
+                    continue
                 item = {
                     "id": iid,
                     "source": name,
                     "layer": src.get("layer", ""),
                     "url": clean_url(f["url"]),
                     "title": (f["title"] or title or "").strip()[:200],
-                    "published": f.get("published") or date,
+                    "published": pub,
                     "first_seen": NOW.isoformat(),
                     "summary": f.get("summary", "")[:600],
                     "text": text,
