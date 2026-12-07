@@ -1,5 +1,115 @@
 [
  {
+  "id": "c884c97368d7",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/P9xzmZSxxoHqicDFx/trade-offs-hiring-managers-face-in-ai-safety-bc-20",
+  "title": "Trade-offs hiring managers face in AI Safety (BC #20)",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-07T11:29:33.872796+00:00",
+  "summary": "Published on December 7, 2026 10:43 AM GMT TL;DR: Senior professionals entering AI safety can lose out to less experienced candidates who already know the field. Drawing on my own hiring experience, I explain how concerns about onboarding, strategy and management mix with familiarity biases. My advice is to build context, clarify mission alignment, assess culture fit, and openly discuss how you would handle disagreement, responsibility and probation. This is the 3rd post in my \" Context Series \". My job mainly consists of helping senior professionals get high-impact roles. This post is about j",
+  "text_chars": 10471
+ },
+ {
+  "id": "e4ab21c86b50",
+  "source": "aisafety.com events",
+  "layer": "Opportunity board",
+  "url": "https://luma.com/6r1pshdl",
+  "title": "AI Safety Happy Hour (opens in new tab)",
+  "published": "2026-12-01",
+  "first_seen": "2026-12-07T11:29:33.872796+00:00",
+  "summary": "",
+  "text_chars": 693
+ },
+ {
+  "id": "0096de85b198",
+  "source": "aisafety.com events",
+  "layer": "Opportunity board",
+  "url": "https://luma.com/7m9ra89t",
+  "title": "Compute Verification: Café & Coworking Meetup (opens in new tab)",
+  "published": "2026-12-01",
+  "first_seen": "2026-12-07T11:29:33.872796+00:00",
+  "summary": "",
+  "text_chars": 503
+ },
+ {
+  "id": "c425115a91f1",
+  "source": "aisafety.com events",
+  "layer": "Opportunity board",
+  "url": "https://luma.com/aisap-nbuj",
+  "title": "Where is AI in 2026 and Where is it Going? (opens in new tab)",
+  "published": "2026-12-01",
+  "first_seen": "2026-12-07T11:29:33.872796+00:00",
+  "summary": "",
+  "text_chars": 1258
+ },
+ {
+  "id": "38c0dde6075a",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/news/item/07-12-2026-advancing-ai-for-health--from-innovation-to-impact-through-global-collaboration",
+  "title": "7 December 2026 Departmental update Advancing AI for health: from innovation to impact through global collaboration",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-07T11:29:33.872796+00:00",
+  "summary": "",
+  "text_chars": 4860
+ },
+ {
+  "id": "e47962af401b",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-03881-8",
+  "title": "Preprints are surging: how will science deal with the deluge?",
+  "published": "2026-12-02",
+  "first_seen": "2026-12-07T11:29:33.872796+00:00",
+  "summary": "",
+  "text_chars": 12958
+ },
+ {
+  "id": "97cfde450d6f",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-03966-4",
+  "title": "Cancer vaccines: how to achieve access for all",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-07T11:29:33.872796+00:00",
+  "summary": "",
+  "text_chars": 8555
+ },
+ {
+  "id": "a0e4fed29d74",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-03814-5",
+  "title": "Will vibe-coded software help your research?",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-07T11:29:33.872796+00:00",
+  "summary": "",
+  "text_chars": 5171
+ },
+ {
+  "id": "a3409cbd06a6",
+  "source": "EU Careers jobs feed",
+  "layer": "Jobs",
+  "url": "https://eu-careers.europa.eu/jobs/call-expression-interest-policy-officers_en",
+  "title": "DEFIS/COM/2026/2099",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-07T11:29:33.872796+00:00",
+  "summary": "We propose 4 very interesting and challenging positions of Policy Officer – Defence Readiness in Delegation to Ukraine. We look for dynamic, motivated and enthusiastic colleagues with solid knowledge of the European defence technological and industrial basis and proven experience in designing policy measures in support of the competitiveness of the defence industry.",
+  "text_chars": 292
+ },
+ {
+  "id": "c0d2145d7714",
+  "source": "ChinaTalk",
+  "layer": "Substack",
+  "url": "https://www.chinatalk.media/p/decoding-the-taiwanese-election",
+  "title": "Decoding the Taiwanese Election",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-07T11:29:33.872796+00:00",
+  "summary": "While reporting from some Western sources focused on the DPP’s loss in Taipei’s mayoral race, results from across Taiwan suggest that the party is in a much better position than initial reports indicate. Felix Peng reports from Taipei, offering his take on the state of Taiwanese politics and what the results of the recent local elections mean for Taiwan’s presidential and parliamentary races in 2028. Felix Peng is a former Foreign Service Officer with the United States Department of State. A geneticist by training, he has served tours in Beijing, Bogotá, and Washington, D.C. The views and anal",
+  "text_chars": 22489
+ },
+ {
   "id": "fc39898940e9",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
