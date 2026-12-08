@@ -1,6 +1,76 @@
 # Intel collector feed
-Generated 2026-12-08 01:56 UTC. Items first seen in the last 72 hours, newest first: 66.
+Generated 2026-12-08 13:10 UTC. Items first seen in the last 72 hours, newest first: 80.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Where to Donate and Volunteer for Animals and Alt Protein in Africa
+- id: 40490a33ee7f · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
+- url: https://forum.effectivealtruism.org/posts/ttzQpGHSyNeuCaZpA/where-to-donate-and-volunteer-for-animals-and-alt-protein-in
+- excerpt: Published on December 8, 2026 6:04 AM GMT This post brings together organizations working on farmed animal welfare, plant-based foods, alternative proteins and related research across Africa. I hope it will be useful to people researching organizations to support during the end-of-year giving season. The idea was inspired by Vael Gates' recent post, AI safety grassroots work needs funding and volunteers , which has received considerable support and brought attention to the needs of grassroots AI safety organizations. I thought it would be useful to do something similar for organizations workin
+
+## 8 December 2026 News release Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear the greatest burden
+- id: 8a9f89bf9945 · source: WHO news · layer: Government · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
+- url: https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden
+- excerpt: Improvements in water, sanitation and hygiene (WASH) are estimated to have saved 3.8 million lives globally since 2000, including 285 000 in 2023 alone, according to a new report released by the World Health Organization (WHO) today. The new global estimates show that deaths attributable to unsafe WASH nearly halved between 2000 and 2023. "Safe water, toilets and soap have saved millions of lives, and these findings show that this progress came from investment and political choices, not chance," said Dr Tedros Adhanom Ghebreyesus, WHO Director-General. "But progress is slowing, and the people 
+
+## 8 December 2026 Departmental update New independent scientific panel to inform global response to antimicrobial resistance threat
+- id: 53d043fde125 · source: WHO news · layer: Government · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
+- url: https://www.who.int/news/item/08-12-2026-new-independent-scientific-panel-to-inform-global-response-to-antimicrobial-resistance-threat
+- excerpt: Abuja, 7 December 2026 - The new Independent Panel on Evidence for Action against Antimicrobial Resistance (IPEA) was launched today in Abuja, Nigeria, to advance science-based action against antimicrobial resistance (AMR), one of the most urgent global health threats and development challenges. The Food and Agriculture Organization of the United Nations (FAO), the UN Environment Programme (UNEP), the World Health Organization (WHO), and the World Organisation for Animal Health (WOAH) - jointly known as the Quadripartite Organizations – officially introduced the panel at the 5th Global High-Le
+
+## 8 December 2026 Departmental update From global strategy to country action: WHO advances traditional medicine cooperation at European congress
+- id: 13473c19f867 · source: WHO news · layer: Government · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
+- url: https://www.who.int/news/item/08-12-2026-from-global-strategy-to-country-action--who-advances-traditional-medicine-cooperation-at-european-congress
+- excerpt: The WHO Global Traditional Medicine Centre (GTMC) brought its growing program of research, evidence and technical cooperation to the joint 18th European Congress for Integrative Medicine and 4th International Congress on Traditional and Complementary Medicine, held in Antalya, Türkiye, on 3–6 December 2026. Through a policy workshop, keynote and WHO collaborating centres round table, WHO and partners examined how the WHO Global Traditional Medicine Strategy 2025–2034 can inform practical, safe and evidence-based decisions in countries. The discussions also opened avenues for further dialogue w
+
+## 4 December 2026 Departmental update One Health High-Level Expert Panel and Quadripartite organizations discuss One Health priorities for action
+- id: 8279f91d10e4 · source: WHO news · layer: Government · published: 2026-12-04 · first seen: 2026-12-08T13:10 UTC
+- url: https://www.who.int/news/item/04-12-2026-one-health-high-level-expert-panel-and-quadripartite-organizations-discuss-one-health-priorities-for-action
+- excerpt: Following the World One Health Congress in Lisbon, Portugal, leading One Health experts gathered on 8–9 September 2026 for the second meeting of the One Health High-Level Expert Panel (OHHLEP) this year. OHHLEP is the scientific and strategic advisory group to the Quadripartite organizations – the Food and Agriculture Organization of the United Nations (FAO), the United Nations Environment Programme (UNEP), the World Health Organization (WHO) and the World Organisation for Animal Health (WOAH) – in their collaboration on One Health. During the meeting, global One Health experts and the Quadrip
+
+## Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear the greatest burden
+- id: a52662ff71cc · source: WHO news · layer: Government · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
+- url: https://www.who.int/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden
+- excerpt: This page cannot be found The page or file you are trying to access cannot be found. This is because the web address is incorrect or the file has been moved or deleted. Please try the following: - Return to the WHO home page. - Check that the web address is correct. - Search the WHO website using the search box at the top. - If you still encounter problems, please report these by contacting us.
+
+## The vaccine champion who filled a science void left by the US government
+- id: 534f54e1d708 · source: Nature news · layer: News · published: 2026-12-07 · first seen: 2026-12-08T13:10 UTC
+- url: https://www.nature.com/articles/d41586-026-03738-0
+- excerpt: Not long after US President Donald Trump appointed anti-vaccine activist Robert F. Kennedy Jr as health secretary, holes started to emerge where there used to be sound advice on immunization. Michael Osterholm, an epidemiologist at the University of Minnesota in Minneapolis, is one of the scientists who stepped up to fill the void. Last year, he brought together a team of scientists to review the latest research on seasonal vaccines for COVID-19, influenza and respiratory syncytial virus (RSV). Called the Vaccine Integrity Project (VIP), their work has continued and expanded this year. The VIP
+
+## The world is facing a critical shortage of metals — these rock-eating microbes could help
+- id: c72d21cd7f05 · source: Nature news · layer: News · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
+- url: https://www.nature.com/articles/d41586-026-03961-9
+- excerpt: In a shopping centre just west of Denver, Colorado, tanks of sulfuric acid burble away as they grow orange clumps of rock-eating bacteria. “They are fat and happy,” says astrobiologist Liz Dennett, founder of a start-up firm called Endolith in Arvada, Colorado. Microbial miners take on rare-earth metals The company is using customized microorganisms to extract extra copper from existing mines. And it’s one of a growing set of firms and laboratories that are exploring ways to use microbes to break down rocks to recover valuable metals to meet soaring demand. The need for critical metals and min
+
+## How to advance universal health coverage in the poorest countries
+- id: 3e710744b493 · source: Nature news · layer: News · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
+- url: https://www.nature.com/articles/d41586-026-03965-5
+- excerpt: As development-aid budgets contract, difficult decisions need to be made about where to focus global health funding. Over the past few decades, health gains have resulted from a range of disease-focused efforts — combating HIV/AIDS and vaccine-preventable diseases, for example. But progress in a few areas has been at the expense of wider investment in strengthening national health systems and their financing mechanisms, especially in low-income countries (LICs). Some 4.6 billion people around the world still lack access to essential health services such as prenatal care and diabetes control. G
+
+## Accelerating extinction risk for reef-building corals
+- id: 93b532129725 · source: Nature news · layer: News · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
+- url: https://www.nature.com/articles/d41586-026-03618-7
+- excerpt: - NEWS AND VIEWS Accelerating extinction risk for reef-building corals Coral reefs — the tropical shallow marine ecosystems that harbour more than one-quarter of marine species1 — often epitomize high biodiversity. Yet, ocean warming from the global climate crisis and a multitude of local-scale threats are accelerating the extinction risk for reef-building corals. Despite their plant-like appearance, corals are the partnership (symbiosis) between animals and algae that forms the complex carbonate architecture of tropical reefs. Elevated water temperatures as a result of climate change cause co
+
+## Read more about "Policy Voices | Defence innovation at pace and scale: NATO’s drive to adapt, deliver capabilities and apply lessons from Ukraine"
+- id: e1ef39e61622 · source: Friends of Europe events · layer: Events · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
+- url: https://www.friendsofeurope.org/insights/policy-voices-defence-innovation-at-pace-and-scale-natos-drive-to-adapt-deliver-capabilities-and-apply-lessons-from-ukraine
+- excerpt: 
+
+## EEAS/2026/222 HQ (AST)
+- id: e673e533bba0 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
+- url: https://eu-careers.europa.eu/jobs/it-security-assistant-1_en
+- excerpt: Reference number: EEAS/2026/222 HQ (AST) Application deadline: Institution: European External Action Service (EEAS) Location: Brussels, Belgium Domain: Cybersecurity, Information Technology Contract type: Permanent official Grade: AST 1 - AST 9 Unit: Cybersecurity, Digital Policy and Operations Division Directorate-General or Department: Technology, Security and Operations Directorate WE ARE: The European External Action Service (EEAS) is the European Union’s diplomatic service. Since 2011, the EEAS carries out the EU’s Common Foreign and Security Policy (CFSP) to promote peace, prosperity, se
+
+## EAGxSingapore 2027 Organizer
+- id: 4191641a7d7a · source: EA Opportunities Board · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
+- url: https://www.effectivealtruism.org/opportunities/recwJEE6HV4FNj8oj
+- excerpt: EAGxSingapore 2027 Organizer EAGxSingapore Remote (East and Southeast Asia preferred) Building effective altruism Entry-level Junior (1-4 years) Part-time Building effective altruism Entry-level Junior (1-4 years) Part-time Deadline 2026-12-27 Salary $20-38 per hour Routes to impact Skill-building & building career capital Direct/increased engagement with EA Description Part-time contractor openings across conference content, production, admissions, communications, and volunteer coordination for an event in Singapore in mid-2027. - Content: design the programme, recruit speakers, shape session
+
+## The Day After Cyber Pearl Harbor
+- id: 97cb49947280 · source: ChinaTalk · layer: Substack · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
+- url: https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage
+- excerpt: Whither spying? Should the US do industrial espionage? Will AI make the security state go on a post–Pearl Harbor, post-9/11, Cold War–kicking-off-style bender? To discuss, we have on David Cohen , two-time deputy director of the CIA and now senior counsel at WilmerHale. David recently argued in Foreign Affairs that the US should drop its longstanding ban on sharing intelligence with American companies. Chris Miller co-hosts. We discuss: Will AI spark the next intelligence bender? How past shocks remade American spying, and how the CIA was already reorganizing around technology before AI arrive
 
 ## We Don’t Need To Figure Out How To Govern Interstellar Probes
 - id: fd0cf900eff8 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-08T01:56 UTC

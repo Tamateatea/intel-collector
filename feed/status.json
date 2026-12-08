@@ -1,5 +1,5 @@
 {
- "run_started": "2026-12-08T01:56:11.481181+00:00",
+ "run_started": "2026-12-08T13:10:16.442464+00:00",
  "sources": {
   "80,000 Hours job board": {
    "ok": true,
@@ -11,22 +11,22 @@
   "EA Forum all posts (RSS)": {
    "ok": true,
    "found": 10,
-   "new": 10,
-   "seconds": 0.5
+   "new": 1,
+   "seconds": 3.0
   },
   "EA Forum opportunities to take action": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.8
+   "seconds": 6.9
   },
   "EA Forum events": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.8
+   "seconds": 6.9
   },
   "aisafety.com training programmes": {
    "ok": true,
@@ -38,13 +38,13 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "seconds": 7.8
+   "seconds": 7.2
   },
   "Emerging Technology Policy Careers": {
    "ok": true,
    "found": 37,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "NTI bio news": {
    "ok": null,
@@ -55,13 +55,13 @@
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.9
+   "seconds": 7.1
   },
   "Council on Strategic Risks": {
    "ok": true,
    "found": 8,
    "new": 0,
-   "seconds": 1.3
+   "seconds": 1.6
   },
   "Centre for Long-Term Resilience": {
    "ok": null,
@@ -72,39 +72,39 @@
    "found": 2,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.1
+   "seconds": 13.9
   },
   "SecureBio": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 9.0
+   "seconds": 7.6
   },
   "Blueprint Biosecurity": {
    "ok": true,
    "found": 7,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Brown University Pandemic Center": {
    "ok": true,
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.5
+   "seconds": 8.6
   },
   "CEPI news": {
    "ok": true,
    "found": 4,
    "new": 0,
-   "seconds": 0.9
+   "seconds": 0.8
   },
   "RAND new publications (feed)": {
    "ok": true,
    "found": 20,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "RAND press releases (feed)": {
    "ok": true,
@@ -117,38 +117,38 @@
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.2
+   "seconds": 7.5
   },
   "UNIDIR publications": {
    "ok": true,
    "found": 30,
    "new": 0,
-   "seconds": 0.7
+   "seconds": 0.8
   },
   "METR updates": {
    "ok": true,
    "found": 35,
    "new": 0,
-   "seconds": 5.1
+   "seconds": 0.3
   },
   "Epoch AI latest": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.3
+   "seconds": 7.5
   },
   "GovAI research": {
    "ok": true,
    "found": 100,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Center for AI Safety blog": {
    "ok": true,
    "found": 12,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Pour Demain": {
    "ok": true,
@@ -164,39 +164,39 @@
    "ok": true,
    "found": 4,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Institute for Progress": {
    "ok": true,
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.2
+   "seconds": 7.8
   },
   "Federation of American Scientists": {
    "ok": true,
    "found": 11,
-   "new": 1,
-   "seconds": 1.9
+   "new": 0,
+   "seconds": 0.3
   },
   "CSIS Global Health Policy Center": {
    "ok": true,
    "found": 48,
    "new": 0,
-   "seconds": 2.2
+   "seconds": 0.4
   },
   "Asia Centre for Health Security": {
    "ok": true,
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 9.9
+   "seconds": 10.1
   },
   "EBRC": {
    "ok": true,
    "found": 8,
    "new": 0,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "International Gene Synthesis Consortium": {
    "ok": null,
@@ -207,33 +207,33 @@
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.8
+   "seconds": 7.1
   },
   "Sentinel Bio": {
    "ok": true,
    "found": 3,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "The Pandemic Fund news": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.7
+   "seconds": 7.8
   },
   "Longview Philanthropy": {
    "ok": true,
    "found": 3,
    "new": 0,
-   "seconds": 8.0
+   "seconds": 8.3
   },
   "Founders Pledge": {
    "ok": true,
    "found": 2,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.1
+   "seconds": 7.8
   },
   "Schmidt Sciences": {
    "ok": true,
@@ -245,43 +245,42 @@
    "ok": true,
    "found": 13,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "Effective Altruism Funds": {
    "ok": true,
    "found": 5,
    "new": 0,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   "UK AI Security Institute": {
    "ok": true,
    "found": 3,
    "new": 0,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   "European Commission HERA": {
-   "ok": true,
-   "found": 15,
-   "new": 1,
-   "seconds": 2.1
+   "ok": false,
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://health.ec.europa.eu/health-emergency-preparedness-and-response-hera_en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H",
+   "seconds": 26.0
   },
   "UNODA meetings (BWC)": {
    "ok": true,
    "found": 29,
    "new": 0,
-   "seconds": 3.8
+   "seconds": 0.9
   },
   "WHO news": {
    "ok": true,
    "found": 40,
-   "new": 2,
-   "seconds": 12.4
+   "new": 5,
+   "seconds": 23.1
   },
   "ECDC newsroom": {
    "ok": true,
    "found": 6,
    "new": 0,
-   "seconds": 0.5
+   "seconds": 0.3
   },
   "European AI Office": {
    "ok": true,
@@ -293,26 +292,26 @@
    "ok": true,
    "found": 8,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "NIST CAISSI": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.1
+   "seconds": 7.4
   },
   "GOV.UK biological security search": {
    "ok": true,
    "found": 30,
    "new": 0,
-   "seconds": 1.1
+   "seconds": 0.3
   },
   "Africa CDC news": {
    "ok": true,
    "found": 12,
-   "new": 1,
-   "seconds": 3.8
+   "new": 0,
+   "seconds": 1.5
   },
   "US ASPR": {
    "ok": null,
@@ -322,7 +321,7 @@
    "ok": true,
    "found": 8,
    "new": 0,
-   "seconds": 1.3
+   "seconds": 0.7
   },
   "The Australia Group": {
    "ok": null,
@@ -338,102 +337,102 @@
    "ok": true,
    "found": 31,
    "new": 0,
-   "seconds": 7.2
+   "seconds": 7.4
   },
   "OpenAI news": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.8
+   "seconds": 7.0
   },
   "Google DeepMind blog": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.1
+   "seconds": 7.2
   },
   "Bulletin of the Atomic Scientists biosecurity": {
    "ok": true,
    "found": 12,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "Science news": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.8
+   "seconds": 7.1
   },
   "Nature news": {
    "ok": true,
    "found": 46,
-   "new": 13,
-   "seconds": 26.5
+   "new": 4,
+   "seconds": 9.1
   },
   "POLITICO Europe health care": {
    "ok": true,
    "found": 33,
    "new": 0,
-   "seconds": 7.8
+   "seconds": 7.7
   },
   "Rapporteur health": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.8
+   "seconds": 7.0
   },
   "European Policy Centre events": {
    "ok": true,
    "found": 4,
    "new": 0,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   "CEPS events": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 6.9
+   "seconds": 7.0
   },
   "Friends of Europe events": {
    "ok": true,
    "found": 13,
-   "new": 0,
-   "seconds": 9.3
+   "new": 1,
+   "seconds": 12.4
   },
   "Europe PMC biosecurity papers": {
    "ok": true,
    "found": 6,
-   "new": 4,
-   "seconds": 29.3
+   "new": 0,
+   "seconds": 43.9
   },
   "arXiv biosecurity papers": {
    "ok": true,
    "found": 50,
    "new": 0,
-   "seconds": 15.4
+   "seconds": 0.6
   },
   "Metaculus biosecurity questions": {
    "ok": true,
    "found": 30,
    "new": 0,
-   "seconds": 1.4
+   "seconds": 2.2
   },
   "Manifold biosecurity markets": {
    "ok": true,
    "found": 25,
    "new": 0,
-   "seconds": 0.3
+   "seconds": 0.8
   },
   "EU Careers jobs feed": {
    "ok": true,
    "found": 30,
    "new": 1,
-   "seconds": 3.6
+   "seconds": 4.4
   },
   "EPSO open competitions": {
    "ok": true,
@@ -445,25 +444,25 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "seconds": 0.6
+   "seconds": 0.3
   },
   "EA Opportunities Board": {
    "ok": true,
-   "found": 1057,
-   "new": 19,
-   "seconds": 84.2
+   "found": 1060,
+   "new": 1,
+   "seconds": 19.5
   },
   "UK AI Security Institute careers": {
    "ok": true,
    "found": 5,
    "new": 0,
-   "seconds": 0.5
+   "seconds": 0.1
   },
   "CEPI vacancies": {
    "ok": true,
    "found": 2,
    "new": 0,
-   "seconds": 8.5
+   "seconds": 8.7
   },
   "Kevin Esvelt (Substack)": {
    "ok": null,
@@ -496,8 +495,8 @@
   "Transformer (Shakeel Hashim)": {
    "ok": true,
    "found": 20,
-   "new": 1,
-   "seconds": 0.3
+   "new": 0,
+   "seconds": 0.6
   },
   "Hyperdimensional (Dean Ball)": {
    "ok": true,
@@ -513,13 +512,13 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   "ChinaTalk": {
    "ok": true,
    "found": 20,
-   "new": 0,
-   "seconds": 0.3
+   "new": 1,
+   "seconds": 0.5
   },
   "Epoch AI (Substack)": {
    "ok": null,
@@ -533,13 +532,13 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "ML Safety Newsletter": {
    "ok": true,
    "found": 20,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "Air Street Press": {
    "ok": true,
@@ -550,11 +549,13 @@
   "Exponential View (Azeem Azhar)": {
    "ok": true,
    "found": 20,
-   "new": 1,
-   "seconds": 1.7
+   "new": 0,
+   "seconds": 0.2
   }
  },
- "run_finished": "2026-12-08T02:03:06.116501+00:00",
- "new_items": 54,
- "failed_sources": []
+ "run_finished": "2026-12-08T13:16:22.620304+00:00",
+ "new_items": 14,
+ "failed_sources": [
+  "European Commission HERA"
+ ]
 }
