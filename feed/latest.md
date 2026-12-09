@@ -1,6 +1,151 @@
 # Intel collector feed
-Generated 2026-12-09 00:04 UTC. Items first seen in the last 72 hours, newest first: 120.
+Generated 2026-12-09 11:13 UTC. Items first seen in the last 72 hours, newest first: 149.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Applications open: Writing Incubation Program by Worldshapers
+- id: c41d2dc1c67a · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
+- url: https://forum.effectivealtruism.org/posts/NcW6kMpk9tuSPoz7o/applications-open-writing-incubation-program-by-worldshapers
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/NcW6kMpk9tuSPoz7o/applications-o]
+
+## Expert forecasters estimate a 19% chance of deliberate pacing delaying TED-AI by a year or more
+- id: de9124c27d8c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
+- url: https://forum.effectivealtruism.org/posts/6pyYptMHumKDjNiMj/expert-forecasters-estimate-a-19-chance-of-deliberate-pacing
+- excerpt: Published on December 9, 2026 2:30 AM GMT Macroscopic Ventures commissioned a panel of expert forecasters from the Swift Centre to assess the probability of TED-AI [1] being delayed by at least {1, 6, 12, 24} months by US government-mandated pacing, or by any form of deliberate pacing (including voluntary). Results: Here is the full Swift Centre report with each forecaster’s rationale. (While we commissioned this report, all views therein are Swift forecasters’, and not necessarily endorsed by us.) I think we shouldn’t fully defer to these forecasts, but it should be one important input into o
+
+## Preference Model Alignment & Safety Research Fellowship: Winter 2027 (opens in new tab)
+- id: e13801fb7882 · source: aisafety.com training programmes · layer: Opportunity board · published: 2026-12-05 · first seen: 2026-12-09T11:13 UTC
+- url: https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4
+- excerpt: San Francisco Full time On-site Research January 16, 2027 at 1:00 PM UTC - Fellowship RateMonthly rate for all fellows (full time): $15.4K per month Length: 12 weeks minimum. Full-time is preferred; students still in term must commit 20 or more hours a week. Stipend: $15,400 per month (full time); prorated for part-time. Compute: Up to a maximum of $10,000 per month Start dates: Initial cohort from February 2027. Summer cohort from June to September, 2027. Location: Onsite at our San Francisco office. We can work around the time PhD students need on campus. Eligibility: You must be authorized 
+
+## Where is AI in 2026 and Where is it Going? (opens in new tab)
+- id: edc0670c0fea · source: aisafety.com events · layer: Opportunity board · published: 2026-12-01 · first seen: 2026-12-09T11:13 UTC
+- url: https://luma.com/1wia0g9l
+- excerpt: Where is AI in 2026 and Where is it Going? A free, public workshop with no technical background needed For the last several years, AI systems have advanced at a pace that has stunned the public and even surprised leading experts. These systems are reshaping work, the economy, relationships, and even crime extremely quickly. This workshop will explore where AI may be in the next 1-5 years and what that means for daily life for all of us. We’ll tackle urgent and important questions like: Jobs: Could AI lead to mass unemployment or will it help create entirely new kinds of work? Crime: How might 
+
+## Commission supports global efforts to combat antimicrobial resistance with €2.5 million contribution to independent scientific panel
+- id: b4cc27c5333a · source: European Commission HERA · layer: Government · published: 2026-12-08 · first seen: 2026-12-09T11:13 UTC
+- url: https://health.ec.europa.eu/latest-updates/commission-supports-global-efforts-combat-antimicrobial-resistance-eur25-million-contribution-2026-12-08_en
+- excerpt: The European Commission is contributing €2.5 million over the next three years to support the Independent Panel for Evidence for Action (IPEA) against antimicrobial resistance (AMR). The launch of the panel was announced today at the fifth High-Level Ministerial Conference on AMR, hosted by Nigeria in Abuja, bringing together political leaders from around the world. AMR is one of the most pressing global health threats, associated with over 4.7 million deaths globally, and over 35,000 deaths in the EU annually. The growing resistance of pathogens to antibiotics reduces the effectiveness of exi
+
+## 9 December 2026 Departmental update WHO publishes first global mifepristone quality standards.
+- id: 80b4d1b3611c · source: WHO news · layer: Government · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
+- url: https://www.who.int/news/item/09-12-2026-who-publishes-first-global-mifepristone-quality-standards
+- excerpt: For the first time, globally recognized independent quality standards for mifepristone are now available. Published by the World Health Organization, together with the UNDP-UNFPA-UNICEF-WHO-World Bank Special Programme of Research, Development and Research Training in Human Reproduction (HRP), in The International Pharmacopoeia, the new monographs establish clear standards for mifepristone active pharmaceutical ingredient and tablets. They provide an important tool for strengthening medicine quality and expanding access to quality-assured comprehensive abortion care. Why this matters? For many
+
+## 9 December 2026 News release Malaria gains under pressure as disease changes and progress slows
+- id: 1aa7e8fb7e93 · source: WHO news · layer: Government · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
+- url: https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows
+- excerpt: Global progress against malaria has saved lives, but conflicts, extreme weather, biological threats and persistent financing gaps threaten the hard-won gains, according to the World Health Organization (WHO) World malaria report 2026. Since 2000, malaria prevention and control efforts have helped avert an estimated 2.5 billion cases and 15 million deaths. In 2025, an estimated 287 million malaria cases and 634 000 deaths occurred globally, with children under 5 years of age continuing to bear the heaviest toll, accounting for an estimated 464 000 deaths, or 73% of all malaria deaths. “Malaria 
+
+## World malaria report 2026
+- id: dc07b114ce9a · source: WHO news · layer: Government · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
+- url: https://www.who.int/publications/i/item/9789240127111
+- excerpt: World malaria report 2026 Ten years of progress and challenges towards the targets of the global technical strategy Overview Each year, the World malaria report serves as a vital tool to assess global progress and identify gaps in the fight against malaria. This year's report provides a critical snapshot of efforts to control and eliminate malaria across 80 countries, including the epidemiological situation, the funding landscape, the status of malaria interventions and of biological threats such as drug and insecticide resistance. In 2025, there were an estimated 287 million malaria cases and
+
+## Malaria gains under pressure as disease changes and progress slows
+- id: bf90e6ac8dda · source: WHO news · layer: Government · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
+- url: https://www.who.int/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows
+- excerpt: This page cannot be found The page or file you are trying to access cannot be found. This is because the web address is incorrect or the file has been moved or deleted. Please try the following: - Return to the WHO home page. - Check that the web address is correct. - Search the WHO website using the search box at the top. - If you still encounter problems, please report these by contacting us.
+
+## Breakthrough ‘metalens’ tech could transform medicine — and your phone
+- id: bd844e2d1afc · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
+- url: https://www.nature.com/articles/d41586-026-03962-8
+- excerpt: Imagine a phone that seamlessly switches between a conventional 2D display suitable for reading, and a 3D display for watching a film with a friend. This year, researchers reported a prototype of just such a 2D–3D switchable display that’s compact enough to integrate into a phone. When in it’s 3D mode, the images seem to pop out of the screen, appearing about a millimetre or so above its surface. The display, described by researchers from Samsung Research and Pohang University of Science and Technology in South Korea in April1, shows off the potential of metalenses, which steer light using tin
+
+## AI’s water use is colossal — scientists are now revealing just how big
+- id: fffbdb06470a · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
+- url: https://www.nature.com/articles/d41586-026-04017-8
+- excerpt: Giant data centres — racks of computers, housed in warehouses, that are powering the Artificial Intelligence boom — need copious quantities of water. Precisely how much water, where it comes from and the impact its consumption has on communities are not yet clear. But studies are starting to emerge. As the United Nations 3-day Water Conference got underway in Abu Dhabi on Tuesday 8 December, Nature spoke to some of those working to find out. Thirsty AI Data centres use water to cool servers and for everyday operational needs such as sanitation and drinking water for staff. They also require va
+
+## Relationship between body composition and physical fitness in university nutrition students
+- id: 2bb3f4fd6462 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
+- url: https://europepmc.org/article/PMC/PMC13836702
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13836702' For more information check: https:/]
+
+## Global Distribution and Strain Characterization of EHP in Penaeid Shrimp
+- id: bc84e7276f85 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-09T11:13 UTC
+- url: https://europepmc.org/article/PPR/PPR1387514
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1387514' For more information check: https://]
+
+## High-performance time-resolved fluorescence immunochromatography based on monoclonal antibodies for rapid and quantitative surveillance of zoonotic avian influenza A(H5) virus.
+- id: aafb83bca09c · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-09T11:13 UTC
+- url: https://europepmc.org/article/MED/43152414
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43152414' For more information check: https://de]
+
+## Self-Assembly of Nanoparticles Mediated Collaborative Modulation of Critical Genes to Promote Chemoimmunotherapy of Endometrial Cancer.
+- id: 77340be8fea0 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-09T11:13 UTC
+- url: https://europepmc.org/article/MED/43152185
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43152185' For more information check: https://de]
+
+## FGFR3 gain-of-function cellular models reveal cilia and senescence modulation by infigratinib and prostaglandin agonists
+- id: b52d8ac7b101 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-09T11:13 UTC
+- url: https://europepmc.org/article/PPR/PPR1388059
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1388059' For more information check: https://]
+
+## Multiplexed Functional Assessment of CARD11 Variants Reveals Context-Dependent Effects and Informs Clinical Interpretation
+- id: c7724a5e0dca · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-09T11:13 UTC
+- url: https://europepmc.org/article/PPR/PPR1388145
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1388145' For more information check: https://]
+
+## The Golgi-endosomal trafficking protein MON-2 regulates extracellular vesicle release to maintain neuronal morphology
+- id: b65e83dc24fd · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-09T11:13 UTC
+- url: https://europepmc.org/article/PPR/PPR1387908
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1387908' For more information check: https://]
+
+## SANTE/COM/2026/2483
+- id: 7db254ce0990 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
+- url: https://eu-careers.europa.eu/jobs/secretary-38_en
+- excerpt: Reference number: SANTE/COM/2026/2483 Application deadline: Institution: European Commission Location: Grange, Ireland Domain: Support Staff Contract type: Temporary staff Grade: AST-SC 1 - AST-SC 2 Unit: SANTE.F.3 - Plants Directorate-General or Department: SANTE, Health and Food Safety SANTE/COM/2026/2483 Vacancy notice SANTE/COM/2026/2483 application form
+
+## CA FGIV - EEAS HQ - RM.TSO.2 - JOB NO 533240
+- id: a1364ad11cd4 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
+- url: https://eu-careers.europa.eu/jobs/procurement-officer-0_en
+- excerpt: Reference number: CA FGIV - EEAS HQ - RM.TSO.2 - JOB NO 533240 Application deadline: Institution: European External Action Service (EEAS) Location: Brussels, Belgium Domain: External Relations Contract type: Contract staff Grade: FG IV Unit: TSO.2 Directorate-General or Department: RM Procurement Officer - CA FGIV - JOB NO 533240
+
+## Spanish-language lawyer-linguists/legal revisers
+- id: d3c4bbb64370 · source: EPSO open competitions · layer: Jobs · published: not shown · first seen: 2026-12-09T11:13 UTC
+- url: https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff#spanish-language-lawyer-linguists-legal-revisers
+- excerpt: EPSO open competitions Job title: Spanish-language lawyer-linguists/legal revisers Grade: AD 7 Location(s): Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France) Deadline: 20/01/2027 - 12:00
+
+## Finnish-language lawyer-linguists/legal revisers
+- id: 50cab60f14c1 · source: EPSO open competitions · layer: Jobs · published: not shown · first seen: 2026-12-09T11:13 UTC
+- url: https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff#finnish-language-lawyer-linguists-legal-revisers
+- excerpt: EPSO open competitions Job title: Finnish-language lawyer-linguists/legal revisers Grade: AD 7 Location(s): Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France) Deadline: 20/01/2027 - 12:00
+
+## Irish-language lawyer-linguists/legal revisers
+- id: 226db7046427 · source: EPSO open competitions · layer: Jobs · published: not shown · first seen: 2026-12-09T11:13 UTC
+- url: https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff#irish-language-lawyer-linguists-legal-revisers
+- excerpt: EPSO open competitions Job title: Irish-language lawyer-linguists/legal revisers Grade: AD 7 Location(s): Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France) Deadline: 20/01/2027 - 12:00
+
+## Italian-language lawyer-linguists/legal revisers
+- id: c2af2eab48c8 · source: EPSO open competitions · layer: Jobs · published: not shown · first seen: 2026-12-09T11:13 UTC
+- url: https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff#italian-language-lawyer-linguists-legal-revisers
+- excerpt: EPSO open competitions Job title: Italian-language lawyer-linguists/legal revisers Grade: AD 7 Location(s): Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France) Deadline: 20/01/2027 - 12:00
+
+## Latvian-language lawyer-linguists/legal revisers
+- id: b82ce3cf69b7 · source: EPSO open competitions · layer: Jobs · published: not shown · first seen: 2026-12-09T11:13 UTC
+- url: https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff#latvian-language-lawyer-linguists-legal-revisers
+- excerpt: EPSO open competitions Job title: Latvian-language lawyer-linguists/legal revisers Grade: AD 7 Location(s): Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France) Deadline: 20/01/2027 - 12:00
+
+## Maltese-language lawyer-linguists/legal revisers
+- id: 5541f0516faf · source: EPSO open competitions · layer: Jobs · published: not shown · first seen: 2026-12-09T11:13 UTC
+- url: https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff#maltese-language-lawyer-linguists-legal-revisers
+- excerpt: EPSO open competitions Job title: Maltese-language lawyer-linguists/legal revisers Grade: AD 7 Location(s): Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France) Deadline: 20/01/2027 - 12:00
+
+## Portuguese-language lawyer-linguists/legal revisers
+- id: 772d2142f96b · source: EPSO open competitions · layer: Jobs · published: not shown · first seen: 2026-12-09T11:13 UTC
+- url: https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff#portuguese-language-lawyer-linguists-legal-revisers
+- excerpt: EPSO open competitions Job title: Portuguese-language lawyer-linguists/legal revisers Grade: AD 7 Location(s): Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France) Deadline: 20/01/2027 - 12:00
+
+## Swedish-language lawyer-linguists/legal revisers
+- id: 1a729cb09f47 · source: EPSO open competitions · layer: Jobs · published: not shown · first seen: 2026-12-09T11:13 UTC
+- url: https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff#swedish-language-lawyer-linguists-legal-revisers
+- excerpt: EPSO open competitions Job title: Swedish-language lawyer-linguists/legal revisers Grade: AD 7 Location(s): Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France) Deadline: 20/01/2027 - 12:00
+
+## The Rare Earths Industry Has a Grifter Problem
+- id: 65d70b0f9552 · source: ChinaTalk · layer: Substack · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
+- url: https://www.chinatalk.media/p/the-rare-earths-industry-has-a-grifter
+- excerpt: This piece was authored by anonymous contributor “Matteo Clavijero”. Consider Evolution Metals . The company, formed in January 2026, has undertaken a patriotic enterprise: creating rare earth permanent magnets (NdFeB magnets) with an ex-China supply chain. NdFeB magnets and their upstream rare earths are critical for trillions of dollars of downstream economic value. Everything from iPhones to data centers to EVs and wind turbines requires rare earths, and China controls over 90% of each step of the supply chain. As China has flirted with export-controlling its outputs over the past few years
 
 ## Did you know that I kinda suck?
 - id: 5795ee083083 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
