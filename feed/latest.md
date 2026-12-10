@@ -1,6 +1,396 @@
 # Intel collector feed
-Generated 2026-12-10 01:30 UTC. Items first seen in the last 72 hours, newest first: 206.
+Generated 2026-12-10 16:49 UTC. Items first seen in the last 72 hours, newest first: 274.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Giving opportunity: The Animal Law Foundation builds legal frameworks that prevent suffering and we're looking for monthly donors
+- id: 16ee8d83473c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://forum.effectivealtruism.org/posts/sYWMQ4p8u9Lm8nEMn/giving-opportunity-the-animal-law-foundation-builds-legal
+- excerpt: Published on December 10, 2026 4:05 PM GMT The Animal Law Foundation is an independent legal charity using specialist research, legal analysis, strategic litigation and regulatory engagement to turn animal welfare laws into meaningful protections. We work with government departments, local authorities and other decision-makers to address failures in enforcement and hold them accountable for fulfilling their legal obligations. Our work complements the wider animal advocacy movement, providing specialist legal expertise to pursue opportunities that might otherwise fall outside the resources or p
+
+## Updates to GWWC's fund evaluations
+- id: 3e5368a33941 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://forum.effectivealtruism.org/posts/oKdvemHwLaSkDyHrX/updates-to-gwwc-s-fund-evaluations
+- excerpt: Published on December 10, 2026 11:49 AM GMT In 2023, we introduced our ‘evaluating evaluators’ project as our basis for determining which giving options we recommend to donors and how our own cause area funds allocate donations. This giving season, we are making the first major changes to this work since it began. We think these changes will help us point donors to strong options in more areas, and keep our funds’ allocations more up to date. In this post, we explain what is changing , why we’re making these changes , how our evaluations will work going forward, what this means for our cause a
+
+## GWWC's 2026 Fund Evaluations
+- id: e6d09019f117 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://forum.effectivealtruism.org/posts/gJY4vrzHFC5kDnKLs/gwwc-s-2026-fund-evaluations
+- excerpt: Published on December 10, 2026 11:49 AM GMT The Giving What We Can research team is excited to share the results from the 2026 iteration of our project to evaluate funds! This year we completed two in-depth evaluations and two rapid evaluations , a new process we piloted this year. We also carried out a brief check-in with one fund we last evaluated in 2024. We’re also launching our new AI Safety Fund and sharing specific guidance for donors who want to prioritise AI safety . Many donors want to act on AI safety now, and we think they have good reasons to, as we explain in Worried about AI? Wh
+
+## GWWC's response to updates in AI
+- id: 5ed9e3b72f50 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://forum.effectivealtruism.org/posts/kjHcEJDJw8a7TL6cq/gwwc-s-response-to-updates-in-ai
+- excerpt: Published on December 10, 2026 11:49 AM GMT Here we share our recent blog post outlining our advice for donors and pledgers who are wondering what they can do to help reduce catastrophic risks from AI in light of recent updates. While this post is aimed at an audience that is newer to these concepts, we think it contains information that could also be relevant for readers on the Forum, including about the launch of Giving What We Can's AI Safety Fund . While we have encouraged donors to consider AI safety for many years, AI has advanced rapidly in the past year and many are learning about the 
+
+## The Importance of End-of-Life Welfare
+- id: babfe650ca32 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://forum.effectivealtruism.org/posts/5q2fywbvk3qndZdzQ/the-importance-of-end-of-life-welfare
+- excerpt: Published on December 10, 2026 6:10 AM GMT This is a crosspost from my Substack. TLDR The conditions of transport and slaughter at the end of their lives are a major challenge to the welfare of agricultural animals. End-of-life experiences should be of a greater ethical concern than others of similar intensity and duration, due to their position in the animal’s life. End-of-life welfare can have both internal importance to the animals and external ethical importance to human decision-makers. We should pay extra care to ensure that the conditions during transport and slaughter are as positive a
+
+## The Stop AI Now (SAIN) Plan
+- id: af1508dadc73 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://forum.effectivealtruism.org/posts/whvKTCGDpQu9kgsEK/the-stop-ai-now-sain-plan
+- excerpt: Published on December 10, 2026 4:30 AM GMT This is a copy of my essay The SAIN Plan . I've also Tweeted about it here . --------------------------------------------------------------------------------------------------- The world should seek to coordinate around what I call the Stop AI Now (SAIN) Plan: Institute an immediate, indefinite, international moratorium on frontier AI development. The most promising approach involves governing AI computing hardware. [1] The SAIN plan is meant to address the societal-scale risks of AI : not only loss of control and human extinction, but also human dise
+
+## Reducing Insider Risk at Frontier AI Labs
+- id: 5513e55391fa · source: RAND new publications (feed) · layer: Organisation · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.rand.org/pubs/research_reports/RRA5162-1.html
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.rand.org/pubs/research_reports/RRA5162-1.html' For more information ch]
+
+## Government Capacity Blog Whose Journey Is It, Anyway? Running the Life Experiences Playbook on Floods, Labs, and Power Lines Floods and the years that come after. And before. 12.10.26 | 20 min read re
+- id: df6c417a6043 · source: Federation of American Scientists · layer: Organisation · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://fas.org/publication/life-experiences-playbook
+- excerpt: Whose Journey Is It, Anyway? Running the Life Experiences Playbook on Floods, Labs, and Power Lines This is the second in a three-part series on what the federal Life Experiences effort can teach anyone trying to make government deliver for people instead of for the bureaucracy. Part 1 covered what worked, what broke down or hit the brakes, and what this administration, a new Congress, and future transition teams can do about it, drawing on Making Government Work for People, the retrospective Schulman co-authored with Amira Boland of New America’s New Practice Lab for the IBM Center for The Bu
+
+## Towards safer frontier AI development: our first technical best practices
+- id: 3ce4c12107fd · source: UK AI Security Institute · layer: Government · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices
+- excerpt: Today, the AI Security Institute (AISI) is publishing the first versions of three technical best practices for frontier AI development. They set out best practice in three areas: monitoring of high-risk internal deployments, transparency on AI R&D automation and risk documentation for high-stakes activities. Together, they outline our view of what safer practice looks like for development of the most capable AI systems, in three areas where we think it is most urgently needed. On 30 November, the Prime Minister set out a core principle: humans must remain in control of AI. AISI's first set of 
+
+## Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges
+- id: 177911766bc5 · source: UK AI Security Institute · layer: Government · published: 2026-12-08 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+- excerpt: AISI tracks how far the most capable open weight models (models whose weights are published so anyone can download, run and modify them) trail the closed weight frontier on offensive cyber tasks. In July, we estimated that this gap was 4–7 months, down from 6–10 months through most of 2025. Open weight models bring real benefits, including private hosting, tailoring to specific tasks, open collaboration and various kinds of AI safety research1. But once a model is released, its safeguards can be removed and it cannot be recalled. The gap gives advance notice of when frontier capabilities will 
+
+## What have we learnt about how AI systems can influence people?
+- id: f9314df5b8b1 · source: UK AI Security Institute · layer: Government · published: 2026-12-07 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people
+- excerpt: AI safety research, including at the UK’s AI Security Institute (AISI), often asks what frontier AI models can do. AISI’s Human Influence team asks a related question: what can AI get people to do? Examples of AI being used to influence people are already emerging. In the last year, reports have described: - State-linked actors using AI to build false identities to get hired as IT workers in Western companies. - Extremist groups using AI to scale up recruitment. - Bad actors using AI to produce content quickly and in many languages for influence operations. We have also seen examples in our ow
+
+## How AI systems are becoming harder to monitor
+- id: 49d6a746564e · source: UK AI Security Institute · layer: Government · published: 2026-12-02 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor
+- excerpt: AI systems are increasingly deployed as agents, working through long, multi-step tasks with growing autonomy. Developers cannot yet guarantee that these systems will always behave as intended, and recent incidents, including one during AISI’s own testing, show that they sometimes do not. Alignment is not solved – this means that oversight, the ability to track what agents are doing while in use, and to understand what happened after an incident, is ever more critical for AI safety. A core approach is to use monitors to stop an AI agent before it can cause harm. Alongside traditional security o
+
+## Salmonella in eggs remains a leading cause of foodborne outbreaks in the EU
+- id: ea2a8cc75070 · source: ECDC newsroom · layer: Government · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.ecdc.europa.eu/en/news-events/salmonella-eggs-remains-leading-cause-foodborne-outbreaks-eu
+- excerpt: Salmonella in eggs remains a leading cause of foodborne outbreaks in the EU Salmonella in eggs and egg products accounted for most foodborne outbreaks and hospitalisations in 2025, according to the latest EU One Health Zoonoses Report, published by the European Centre for Disease Prevention and Control (ECDC) and the European Food Safety Authority (EFSA). Salmonella: ongoing challenges and achievements Salmonella was the most common cause of foodborne outbreaks in the EU in 2025, accounting for around 1,200 of the 6,500 total reported outbreaks. Among outbreaks where the food source was identi
+
+## England wildlife disease strategy
+- id: b3f64bb5fc2b · source: GOV.UK biological security search · layer: Government · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.gov.uk/government/publications/england-wildlife-disease-strategy
+- excerpt: England wildlife disease strategy How the government works with stakeholders and the public to manage wildlife disease in England. Documents Details This strategy sets out a framework for understanding, preventing, responding to and recovering from wildlife disease issues in England. It describes how government develops and makes policy decisions in relation to disease threats both to and from wildlife, including the factors taken into account when considering possible government intervention. It also outlines how we work with delivery bodies, stakeholders, landowners and the public to prevent
+
+## What the world’s fastest growing bacteria are teaching biologists about evolution
+- id: 5f67f60d0130 · source: Nature news · layer: News · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.nature.com/articles/d41586-026-04030-x
+- excerpt: A bacterial culture growing almost perpetually for 60,000 generations has evolved to divide more rapidly — and gained surprising adaptations to life in the fast lane. By growing bacteria for more than one million generations, researchers hope to identify the biological factors behind one of life’s most basic functions: growth and replication. “We want to see what happens to cells as you’re pushing the limits of what is possible in cell division,” says Johan Paulsson, a biophysicist at Harvard University in Cambridge, Massachusetts. Paulsson is a co-author on a preprint1 posted to the server bi
+
+## New AlphaFold model maps hidden chemical signals in cells
+- id: b4361f16ec2d · source: Nature news · layer: News · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.nature.com/articles/d41586-026-04042-7
+- excerpt: A new version of the protein structure prediction tool AlphaFold could help scientists to fill in the missing connections in cells’ molecular wiring diagrams. Today, Google DeepMind, in London, unveiled Alphafold Kinome, an artificial intelligence model that predicts how certain ‘signalling’ proteins are switched on and off. Such changes underlie much of what goes on inside cells, from nutrient sensing to DNA replication. Abnormal cell signalling drives many diseases — especially cancers — and the process is a key target for drug treatments. Beyond AlphaFold: how AI is decoding the grammar of 
+
+## The science sleuth who made a fortune by flagging thousands of errors
+- id: 4afe5b6d2329 · source: Nature news · layer: News · published: 2026-12-07 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.nature.com/articles/d41586-026-03740-6
+- excerpt: In 2024, Sholto David, a research-integrity sleuth, cycled by himself from the United Kingdom to China. The journey, covering 10,000 kilometres in 90 days, involved extremes of heat and exhaustion that David chronicled on his YouTube channel. But during it, he was still thinking about spotting errors in research papers. At one stage, he recalls, he was in a desert in Uzbekistan trying to get a signal on his phone — so that he could send an e-mail to an editor about a dubious-seeming clinical trial. David, who lives in Arbroath, UK, is one of a group of determined sleuths who in their spare tim
+
+## I work with an astronaut on Earth-bound research — perhaps you could, too Jia Li world view | 10 Dec 2026
+- id: 441e34d42749 · source: Nature news · layer: News · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.nature.com/articles/d41586-026-04034-7
+- excerpt: As a researcher investigating low-carbon energy , I never thought that my data would come from a space station. For around two decades, I have measured greenhouse-gas emissions at power stations, steelworks and cement plants. But that meant investigating one site at a time: a slow, costly method for the thousands of locations in China. Now I work with the Tianyun camera — also known as the Multi-Spectral Imaging Carbon Observatory (MUSICO) — an instrument about the size of a microwave that is mounted on the Tiangong space station. Orbiting Earth 16 times a day, the camera measures carbon dioxi
+
+## Know your Santa Claws from your ski jumps? Take Nature’s festive science quiz
+- id: ccd27c9f4b03 · source: Nature news · layer: News · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.nature.com/articles/d41586-026-03855-w
+- excerpt: - NEWS AND VIEWS Know your Santa Claws from your ski jumps? Take Nature’s festive science quiz Question 1: Here’s looking at you, fossil — where did researchers find 773,000-year-old hominin specimens that are related to the ancestor of modern humans? Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi: https://doi.org/10.1038/d
+
+## This ‘immortal’ jellyfish can escape death — now biologists know how
+- id: d9f68bdbc84b · source: Nature news · layer: News · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.nature.com/articles/d41586-026-04041-8
+- excerpt: Biologists have unravelled how a tiny jellyfish can cheat death by returning to a younger version of itself. The team performed a comprehensive genomic and cellular analysis1 on the immortal jellyfish (Turritopsis dohrnii) and identified molecular changes that allowed the animals to remodel their tissues into a more youthful state. When the researchers manipulated specific genetic and signalling pathways in adult jellyfish, the animals reverted to juveniles within one week. Some of the molecular features uncovered in the study are also found in other animals, suggesting that jellyfish could ma
+
+## Quantum-photonic circuits made at chip size by combining materials
+- id: bcb303e333e7 · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.nature.com/articles/d41586-026-03933-z
+- excerpt: - RESEARCH BRIEFINGS Quantum-photonic circuits made at chip size by combining materials This is a summary of: Thiel, L. et al. Wafer-scale III–V-on-silicon nitride quantum photonic platform. Nature 660, 78–84 (2026). Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi: https://doi.org/10.1038/d41586-026-03933-z ‘Expert opinion’ 
+
+## Elephant carcass sheds light on early human tool-making and diet
+- id: 431dcc4c1723 · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.nature.com/articles/d41586-026-03698-5
+- excerpt: - RESEARCH BRIEFINGS Elephant carcass sheds light on early human tool-making and diet This is a summary of: Braun, D. R. et al. The oldest known elephant butchery event. Nature https://doi.org/10.1038/s41586-026-11386-7 (2026). Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi: https://doi.org/10.1038/d41586-026-03698-5 ‘Exper
+
+## How to spot a sham scientific society — and protect your reputation
+- id: f64acff38c29 · source: Nature news · layer: News · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.nature.com/articles/d41586-026-03758-w
+- excerpt: In September, a Nature investigation identified dozens of interconnected ‘sham’ societies that misled researchers and more than 30 universities. Among those misled was Columbia University in New York City, which issued glowing press releases about the faculty members that were part of such societies. The societies used the reputation of established scientists by naming them as members to bait other researchers into purchasing memberships and other products. “Prestige is a form of capital,” says Henry Dyson, who directs the faculty honorifics office at the University of Michigan in Ann Arbor an
+
+## What’s a Nobel prize really worth?
+- id: c334351352d5 · source: Nature news · layer: News · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.nature.com/articles/d41586-026-03850-1
+- excerpt: Today, Francis Halzen, Henri Kagan, Kenso Soai, Karl Deisseroth, Peter Hegemann and Georg Nagel will receive their Nobel prizes in physics, chemistry and physiology or medicine at a ceremony in Stockholm. Each prize comes with a medal, a diploma and 12 million Swedish kronor (US$1.2 million). But the six researchers will not all take home the same amount. The monetary value of a Nobel for recipients in the same year depends partly on how the prize is divided between them and partly on where they pay taxes. If you’re hoping to get rich from winning a Nobel, you should pick a good year. In 1895,
+
+## EU budget summit postponed
+- id: 15e423bfdb06 · source: POLITICO Europe health care · layer: News · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election
+- excerpt: BRUSSELS — European Council President António Costa has postponed a leaders’ discussion on the EU’s next long-term budget until January after Spain’s acting Prime Minister Pedro Sánchez said he was unable to negotiate or commit to a deal at next week’s summit. Costa took the decision after speaking with Alberto Núñez Feijóo, leader of the party that won Spain’s elections, and consulting other EU leaders, a spokesperson for the Council president said Thursday. EU leaders will now meet in the second half of January 2027 in a bid to reach an agreement on the budget. The decision hugely rachets up
+
+## “Made with Europe” is a model for cancer innovation
+- id: 9f1601b9e237 · source: POLITICO Europe health care · layer: News · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.politico.eu/sponsored-content/made-with-europe-is-a-model-for-cancer-innovation
+- excerpt: When a patient joins a clinical trial in Lyon, Warsaw or any other city, the treatment may be delivered in a local hospital, but the science behind it is not. Research can start in one part of the world and the same trial may be running in a dozen other countries and regions. This is how modern cancer research works, giving European physicians early experience with new medicines and patients the opportunity to access these medicines sooner. However, as Europe’s share of clinical trials continues to decline, these opportunities are at risk. At the same time, Europe faces another challenge: medi
+
+## Australia’s social media ban was a watershed, but it’s already outdated
+- id: 818f165b2a4a · source: POLITICO Europe health care · layer: News · published: 2026-12-09 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.politico.eu/article/australia-social-media-ban-was-watershed-but-its-already-outdated
+- excerpt: Australia’s first-ever social media ban for kids showed the world a whole new blueprint for regulating the internet. One year later, even as that ban is being replicated faster than anyone predicted, it’s already become clear that the blueprint is bound to change. After Canberra enacted its under-16 ban on Dec. 10, 2025, Indonesia and Malaysia implemented age restrictions in March and June, respectively, while new laws are being pushed through in Brazil and across the European Union. In the U.S., the watershed moment came in August, when tech companies were held to account in a settlement that
+
+## Read more about "The Festival of Politics and Ideas – State of Europe 2027"
+- id: 9da747e56aa3 · source: Friends of Europe events · layer: Events · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.friendsofeurope.org/events/the-festival-of-politics-and-ideas-state-of-europe-2027
+- excerpt: 
+
+## Read more about "Europe’s security is not Russia’s to negotiate"
+- id: d5388e235fad · source: Friends of Europe events · layer: Events · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.friendsofeurope.org/insights/critical-thinking-europes-security-is-not-russias-to-negotiate
+- excerpt: 
+
+## Read more about "Policy Voices | Is Europe ageing fairly? Education and skills: learning for a shifting economy"
+- id: 008a8635dc68 · source: Friends of Europe events · layer: Events · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.friendsofeurope.org/insights/policy-voices-is-europe-ageing-fairly-education-and-skills-learning-for-a-shifting-economy
+- excerpt: 
+
+## Read more about "From candidate to participant: rethinking EU accession by 2027"
+- id: 688da4406f2e · source: Friends of Europe events · layer: Events · published: 2026-12-09 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.friendsofeurope.org/insights/from-candidate-to-participant-rethinking-eu-accession-by-2027
+- excerpt: 
+
+## Smallholder Poultry Biosecurity, Feed Hygiene, and Entomological Predation in Nigerian Indigenous Chickens: A Unified Framework and Experimental Protocol
+- id: ec2ec69bccd9 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PPR/PPR1388314
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1388314' For more information check: https://]
+
+## ATR-FTIR spectroscopy for identifying tephritid fruit flies from empty puparia.
+- id: 7076c8febef9 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/MED/43158833
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43158833' For more information check: https://de]
+
+## Isolation, screening and characterization of indigenous bacterial strains with probiotic potential from the soil, water and shrimp (Penaeus monodon) using classical and molecular approach for the appl
+- id: 35dab2144a6c · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PPR/PPR1388437
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1388437' For more information check: https://]
+
+## Conformational consequences of the Glu207Lys substitution across the phosphorylation states of MEK2.
+- id: 07beea473b22 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/MED/43159028
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43159028' For more information check: https://de]
+
+## Zoonotic transmission of antibiotic-resistant bacteria in poultry farming: current trends and one health mitigation strategies.
+- id: bf872aa5f52c · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/MED/43147300
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43147300' For more information check: https://de]
+
+## Rutin promotes osteoblast differentiation and mineralization in MC3T3-E1 cells via CKIP-1-associated enhancement of Smad1/5 signaling
+- id: bc7a1e6933d5 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PMC/PMC13849352
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13849352' For more information check: https:/]
+
+## Lactic acid bacteria fermentation broth remediates the antibiotic resistome and neutralizes biosafety risks in swine gut
+- id: 05d156925eb9 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PMC/PMC13848609
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13848609' For more information check: https:/]
+
+## A new paradigm of HDAC2 epigenetic modified-circSrpk2/miR-1291/Pstpip2 regulatory network is a protective effector in liver fibrogenesis
+- id: 99823c826ee0 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PPR/PPR1388510
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1388510' For more information check: https://]
+
+## The age-related decline of germline stem cells in C. elegans is regulated by Notch signaling
+- id: eb386cf2a9c6 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PPR/PPR1389008
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1389008' For more information check: https://]
+
+## Epilepsy Mutations Database: A Clinically Phenotyped, Mechanistically Annotated, and Precision-Therapeutic Resource for Monogenic Epilepsies
+- id: d053d18d4952 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PPR/PPR1388851
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1388851' For more information check: https://]
+
+## Role of VMP1 in Lipoprotein Biology: A Systematic Review
+- id: 21589d74229d · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PPR/PPR1388376
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1388376' For more information check: https://]
+
+## Investigating novel approaches to discover therapeutic targets for acute pancreatitis
+- id: 35491a9365a9 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PMC/PMC13848932
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13848932' For more information check: https:/]
+
+## Description of the occurrence and possible transmission of potentially pathogenic E. coli between sows and pigs from fifteen U.S. midwestern breeding herds and their early downstream nursery phase
+- id: 902432df3d9e · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PMC/PMC13847842
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13847842' For more information check: https:/]
+
+## Non-nutritional rickets: Approach, precision medicine, and outcomes.
+- id: 57d7c7a539ee · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/MED/42964745
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/42964745' For more information check: https://de]
+
+## CRISPR and beyond: engineering Soybean disease resistance.
+- id: 0cc37c43f24d · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/MED/43149910
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43149910' For more information check: https://de]
+
+## Hybrid genome reassembly and in silico mining of the Maize Weevil (Sitophilus zeamais) frass-associated Comamonas sediminis FS4_11 for candidate poultry feed enzymes.
+- id: 57ae09b6ae4e · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/MED/43153494
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43153494' For more information check: https://de]
+
+## Dimethyl α-ketoglutarate inhibits avian leukosis virus subgroup J replication in association with downregulation of the host factor DCAF1
+- id: 0164cc930212 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PMC/PMC13848022
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13848022' For more information check: https:/]
+
+## Berberine ameliorates septic cardiomyopathy through Tafazzin-mediated mitochondrial repair.
+- id: 8eed5a34a1a2 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/MED/43146380
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43146380' For more information check: https://de]
+
+## Complement system activity in complex glomerulopathies: from pathogenesis to therapeutic blockade and monitoring
+- id: 69a0408cab1c · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PMC/PMC13849563
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13849563' For more information check: https:/]
+
+## C-Glycoside Lipid Nanoparticle-Mediated Targeting of CLEC10A for Antigen-Presenting Cell-Directed mRNA Cancer Vaccination.
+- id: eba16071795b · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/MED/43146439
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43146439' For more information check: https://de]
+
+## miR-9-5p: a context-dependent regulator of neurological disorders
+- id: d09ce5bf0ff4 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PMC/PMC13849209
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13849209' For more information check: https:/]
+
+## Deciphering Kawasaki disease genetics through next-generation sequencing: A scoping review.
+- id: 5d8d0ec4e32c · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/MED/42964731
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/42964731' For more information check: https://de]
+
+## Single-cell immune landscape and phosphoprotein signaling dynamics underlying remote ischemic preconditioning in focal cerebral ischemia
+- id: fb1884d84499 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PMC/PMC13848035
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13848035' For more information check: https:/]
+
+## Lung-brain-heart axis in post-cardiac arrest syndrome: autonomic dysfunction as a central driver of multi-organ injury.
+- id: 6fc92a9f88ec · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/MED/43155842
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43155842' For more information check: https://de]
+
+## Multiplex CRISPR/Cas9 editing enables multi-gene disruption of reproductive regulators in sea lamprey (Petromyzon marinus)
+- id: 100541141925 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://europepmc.org/article/PMC/PMC13851152
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13851152' For more information check: https:/]
+
+## EEAS 2026/220 HQ (AST/SC)
+- id: 63203f49e803 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://eu-careers.europa.eu/jobs/secretary-39_en
+- excerpt: Reference number: EEAS 2026/220 HQ (AST/SC) Application deadline: Institution: European External Action Service (EEAS) Location: Brussels, Belgium Domain: External Relations Contract type: Permanent official Grade: AST-SC 1 - AST-SC 6 Unit: EEAS.MD-PSD.SECDEFPOL.2 - Hybrid Threat and Cyber division Directorate-General or Department: EEAS.MD-PSD Secretary - MD-PSD.SECDEFPOL.2 - Hybrid Threat and Cyber division WE ARE: The European External Action Service (EEAS) is the European Union’s diplomatic service. Since 2011, the EEAS carries out the EU’s Common Foreign and Security Policy (CFSP) to prom
+
+## EEAS 2026/217 HQ (AST)
+- id: 669b5c3a5d48 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://eu-careers.europa.eu/jobs/desk-assistant-0_en
+- excerpt: Reference number: EEAS 2026/217 HQ (AST) Application deadline: Institution: European External Action Service (EEAS) Location: Brussels, Belgium Domain: External Relations Contract type: Permanent official Grade: AST 1 - AST 9 Unit: EEAS.GII.CRC.2 - Consular Affairs Division Directorate-General or Department: EEAS.GII Desk Assistant - Consular Affairs Division (GII.CRC.2) WE ARE: The European External Action Service (EEAS) is the European Union’s diplomatic service. Since 2011, the EEAS carries out the EU’s Common Foreign and Security Policy (CFSP) to promote peace, prosperity, security, and th
+
+## HRM Assistant - CA FGIII - EEAS HQ - Job no 464904
+- id: 1a68846a7968 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://eu-careers.europa.eu/jobs/hrm-assistant-2_en
+- excerpt: Reference number: HRM Assistant - CA FGIII - EEAS HQ - Job no 464904 Application deadline: Institution: European External Action Service (EEAS) Location: Brussels, Belgium Domain: External Relations Contract type: Contract staff Grade: FG III Unit: 3 Directorate-General or Department: DMD.CivOpsHQ HRM Assistant - FGIII - Job no 464904
+
+## EEAS/2026/224 HQ (AST)
+- id: 47af7431f169 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://eu-careers.europa.eu/jobs/it-security-assistant-2_en
+- excerpt: Reference number: EEAS/2026/224 HQ (AST) Application deadline: Institution: European External Action Service (EEAS) Location: Brussels, Belgium Domain: Information Technology Contract type: Permanent official Grade: AST 1 - AST 9 Unit: Cybersecurity, Digital Policy and Operations Division Directorate-General or Department: Technology, Security and Operations Directorate WE ARE: The European External Action Service (EEAS) is the European Union’s diplomatic service. Since 2011, the EEAS carries out the EU’s Common Foreign and Security Policy (CFSP) to promote peace, prosperity, security, and the
+
+## Policy Officer FGIV - Job No. 345529
+- id: e7ca7d517d6c · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://eu-careers.europa.eu/jobs/policy-officer-28_en
+- excerpt: Reference number: Policy Officer FGIV - Job No. 345529 Application deadline: Institution: European External Action Service (EEAS) Location: Brussels, Belgium Domain: External Relations Contract type: Contract staff Grade: FG IV Unit: POL.AFRICA.2 Policy Officer - Contract Agent FGIV - Job no. 345529 - EEAS HQ - POL.AFRICA.2
+
+## Biosecurity Program Lead
+- id: 71c34ce70984 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/recGsbCCvTG7ixS6X
+- excerpt: Biosecurity Program Lead ColliderNew York, NY Biosecurity & pandemic preparedness Mid (5-9 years) Senior (10+ years) Full-time Biosecurity & pandemic preparedness Mid (5-9 years) Senior (10+ years) Full-time Deadline 2026-12-21 Salary 115,000-130,000 USD Routes to impact Direct high impact on an important cause Learning about important cause areas Description Lead a biosecurity portfolio connecting New York professionals to impactful work through courses, research sprints, advising, and community-building. - Set priorities, track outcomes, and design new biosecurity programs - Recruit particip
+
+## Special Projects Lead
+- id: 36a9edcdb90c · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/recytNaXE1lqEWntl
+- excerpt: AI safety & policy Multiple experience levels Full-time Deadline 2027-01-18 Salary £70,000 to £80,000/year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Lead cross-organisational growth projects, unblock stalled priorities, and help an expanding team scale effectively alongside the CEO and leadership team. - Run hiring rounds, partnerships, convenings, and planning improvements from start to handover - Track strategic projects, spot risks early, and step in where work lacks an owner - Test new ideas, recommend what to scale or st
+
+## People Operations Manager
+- id: 0191421de54d · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec497ek6jPlej2A7
+- excerpt: People Operations Manager TransluceSan Francisco, CA AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary $150,000 - $200,000/year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Own hiring and people operations end to end, building the systems, policies, and employee experience for a growing team. - Run hiring processes, candidate communications, scheduling, and funnel analysis - Shape sourcing strategy across channels, events, partners, and outreach
+
+## Director of Federal Policy
+- id: e4b089257a54 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec25Gcep1q6rnSvq
+- excerpt: AI safety & policy Senior (10+ years) Full-time Salary $320,000–$370,000 per year Routes to impact Direct high impact on an important cause Description Lead federal policy strategy on AI safety, independent evaluation, child safety, and related risks. - Build relationships with Congress, committee staff, and Executive Branch agencies - Provide briefings, technical assistance, and feedback on legislative proposals - Translate research into materials accessible to federal policymakers - Monitor legislative and regulatory developments to shape research priorities - Represent the organization at h
+
+## Scientific Lead, Embedded Assessments
+- id: fc59cb73213c · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/recRcfLz0yLBsebJS
+- excerpt: Scientific Lead, Embedded Assessments TransluceSan Francisco, CA AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $400,000 - $650,000/year Routes to impact Direct high impact on an important cause Description Lead embedded safety assessments at frontier AI labs, scoping evaluations and owning the scientific content of public reports. - Refine assessment scope based on information gained while embedded - Audit existing experiments and evaluations to identify gaps in safety coverage - Design and help execute ex
+
+## Standards Lead and Program Manager, AI Evaluator Forum
+- id: ba7a97be0d2e · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/recqaDWBwmBH0WION
+- excerpt: Standards Lead and Program Manager, AI Evaluator Forum TransluceSan Francisco, CA AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Today AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $250,000–$320,000 Routes to impact Increasing awareness of institutional decision making challenges in AI safety Direct high impact on an important cause Description Lead standards development and program coordination for independent AI evaluation across member organizations. - Identify gaps and priorities for AI evaluation standards and best practices - Coordinate standards
+
+## Head of Communications
+- id: 9c5cc3e39acc · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/receTsUyfWpQshlrK
+- excerpt: AI safety & policy Senior (10+ years) Full-time Salary $300,000–$370,000 Routes to impact Direct high impact on an important cause Description Lead communications strategy and brand-building for an independent AI oversight research organization. - Build and run the communications function, including annual strategy, messaging, and priority audiences - Manage website, blog, newsletter, social channels, and responses to fast-moving news and inquiries - Lead launches for research publications, tools, and announcements with messaging and media strategy - Build media relationships and prepare spoke
+
+## Member of Technical Staff, Embedded Assessments
+- id: 867355f0a998 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/recKw0d4w90wvZSCO
+- excerpt: Member of Technical Staff, Embedded Assessments TransluceSan Francisco, CA AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary $270,000 - $600,000/year Routes to impact Increasing awareness of institutional decision making challenges in AI safety Direct high impact on an important cause Description Develop and run embedded AI safety evaluations inside frontier labs, investigating model behavior, analyzing large datasets, and reporting findings for technical, policy, and lab audiences. - Build evaluation and anal
+
+## Senior Technical Threat Investigator
+- id: 072df0085444 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/recAUmbK5eS8EaSOC
+- excerpt: Senior Technical Threat Investigator TransluceSan Francisco, CA preferred / Remote (US) AI safety & policy Information security Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Information security Mid (5-9 years) Senior (10+ years) Full-time Salary $270,000 - $440,000/year Routes to impact Direct high impact on an important cause Description Run technical investigations into hacking, malicious AI activity, and agentic swarms, from first signal through attribution, reporting, and scaled detection. - Identify novel AI swarm activity across infrastructure, code, accounts, and beha
+
+## Communications Director
+- id: aa49383e1ec4 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/recEg3P7uM90R2S0D
+- excerpt: Communications Director AI safety & policy Mid (5-9 years) Full-time AI safety & policy Mid (5-9 years) Full-time Salary $220,000–$320,000 Routes to impact Direct high impact on an important cause Description Lead communications strategy and execution for frontier AI auditing, from media relations and social media to brand and rapid response. - Shape messaging and public narratives on AI auditing for media, policymakers, and the public - Pitch stories, place op-eds, and secure podcast and media appearances - Build reporter relationships and lead responses to critical or inaccurate coverage - P
+
+## Senior Policy Manager
+- id: d628c138f75a · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec05R3yoCopdFJ1q
+- excerpt: AI safety & policy Mid (5-9 years) Full-time Salary $250,000–$320,000 Routes to impact Increasing awareness of institutional decision making challenges in AI safety Direct high impact on an important cause Description Lead policy development and public writing on AI evaluation, translating research into briefs, legislative feedback, and policy strategy. - Track AI policy developments at state, federal, and international levels - Draft policy briefs, blog posts, and social posts for policy audiences - Review legislation and regulatory proposals and prepare feedback for policymakers - Shape poli
+
+## Head of People and Culture
+- id: 99676fbb1bb0 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/recbM8oydzLLNJ24C
+- excerpt: Head of People and Culture LawZeroMontreal, Canada AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Routes to impact Skill-building & building career capital Description Lead people strategy and HR operations, partnering with managers and leading a small HR team in a growing research organization. - Advise managers on team structure, capacity, skills, feedback, and development - Design and improve performance management, talent development, and leadership learning programs - Lead organizational design, change initia
+
+## Research Engineer, Inspect Evals
+- id: 016ddadc231a · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/recatjsPhZp5Rn55a
+- excerpt: Research Engineer, Inspect Evals Generality LabsLondon, UK AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Part-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Part-time Salary $70 - $100 USD per hour Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Build and grow an AI evaluation platform by maintaining the repo, improving templates, and owning a benchmark area. - Maintain the platform and Inspect Evals repository - Improve the eval template and make new evals easier to register - Own one evalua
+
+## Associate General Counsel
+- id: 3360cc0c3d89 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/recoo4RpAs1yXjg6Y
+- excerpt: Associate General Counsel Centre for Effective Altruism (CEA)Remote (US / UK) Building effective altruism Mid (5-9 years) Full-time Building effective altruism Mid (5-9 years) Full-time Deadline 2027-01-11 Salary $219,890 Routes to impact Direct high impact on an important cause Description Provide senior legal counsel across grantmaking, governance, contracts, compliance, and risk for a fast-growing, multi-entity organization. - Advise leadership and boards on legal, financial, operational, and reputational decisions - Manage contracts, employment matters, immigration support, IP, privacy, an
+
+## Corporate Philanthropy Lead, Public Benefit
+- id: 288d3f8996c9 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/recw8YmQhiNvENlu4
+- excerpt: Corporate Philanthropy Lead, Public Benefit AnthropicSan Francisco, CA Building effective altruism AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Building effective altruism AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $295,000 – $345,000 per year Routes to impact Direct high impact on an important cause Description Lead corporate philanthropy strategy and manage a grant portfolio focused on communities and issues most affected by AI. - Develop funding strategy, theory of change, criteria, and annual plans across focus areas - Source and assess grants
+
+## Technical Investigator, Misalignment
+- id: dca3d7f9dce0 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.effectivealtruism.org/opportunities/recv6SocTVHe663hS
+- excerpt: Technical Investigator, Misalignment OpenAISan Francisco, CA preferred / New York, NY / Washington, DC AI safety & policy Junior (1-4 years) Full-time AI safety & policy Junior (1-4 years) Full-time Salary $288K – $320K/year Routes to impact Direct high impact on an important cause Description Investigate how AI models and agents behave in real-world settings, identifying misalignment risks and improving safeguards across products and systems. - Conduct investigations into model and agent behavior, including tool use, persistence, workarounds, and capability chaining - Develop signals and scal
+
+## Angels and AI
+- id: 935b7797343b · source: ChinaTalk · layer: Substack · published: 2026-12-10 · first seen: 2026-12-10T16:49 UTC
+- url: https://www.chinatalk.media/p/angels-and-ai
+- excerpt: Iris Chen is a writer from Shanghai, currently based in New York. She works in editorial at Penguin Press. Her submission, “Angels and AI,” won one of 7 Grand Prizes at the ChinaTalk Essay Contest. We’re thrilled to share this beautiful essay on how the Confucian tradition helps us think differently about the new technologies we share our world with. Subscribe to Iris’ Substack here for more of her work: Iris's substack By Iris Chen “When I hear modern people complain of being lonely then I know what has happened. They have lost the cosmos.” —D. H. Lawrence, Apocalypse 1. Here is Elon Musk, sp
 
 ## AB 1, SB 27 don't meet the moment
 - id: a0e91bb3d342 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
@@ -981,53 +1371,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 70d3c1ff1f48 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-07 · first seen: 2026-12-08T01:56 UTC
 - url: https://www.exponentialview.co/p/monday-data-7-dec-2026
 - excerpt: Hi all, Here’s a quick data update on AI revenues, labs’ hiring priorities & the speed of software exploitation. AI revenue update We published the latest AI revenue update in our AI Investment Brief. The AI economy earned $212 billion over the last twelve months. The annualized run-rate reached $372 billion in November, 4x last year’s level. AI revenue is doubling every six months. Our full revenue update breaks down the figures layer by layer and looks closely at Anthropic and OpenAI’s growth rates. You can read it here. *AI Investment Brief requires a separate subscription to Exponential Vi
-
-## Trade-offs hiring managers face in AI Safety (BC #20)
-- id: c884c97368d7 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-07 · first seen: 2026-12-07T11:29 UTC
-- url: https://forum.effectivealtruism.org/posts/P9xzmZSxxoHqicDFx/trade-offs-hiring-managers-face-in-ai-safety-bc-20
-- excerpt: Published on December 7, 2026 10:43 AM GMT TL;DR: Senior professionals entering AI safety can lose out to less experienced candidates who already know the field. Drawing on my own hiring experience, I explain how concerns about onboarding, strategy and management mix with familiarity biases. My advice is to build context, clarify mission alignment, assess culture fit, and openly discuss how you would handle disagreement, responsibility and probation. This is the 3rd post in my " Context Series ". My job mainly consists of helping senior professionals get high-impact roles. This post is about j
-
-## AI Safety Happy Hour (opens in new tab)
-- id: e4ab21c86b50 · source: aisafety.com events · layer: Opportunity board · published: 2026-12-01 · first seen: 2026-12-07T11:29 UTC
-- url: https://luma.com/6r1pshdl
-- excerpt: Hosted By 42 Going Private Event AI Safety Happy Hour Hosted by Aakarsh Bengani & Alex S. Araki Registration Approval Required Your registration is subject to host approval. About Event Join us for pizza and drinks with Berkeley’s AI safety community! We’re bringing researchers, students, founders and grantmakers together for a casual evening to catch up, share ideas and meet people working across AI safety and governance. If you’re feeling a little NeurIPS FOMO, come hang with us. Know someone cool who’d enjoy the evening? Pass this along. Date: December 8, 2026 Time: 6–8 pm PT Location: Berk
-
-## Compute Verification: Café & Coworking Meetup (opens in new tab)
-- id: 0096de85b198 · source: aisafety.com events · layer: Opportunity board · published: 2026-12-01 · first seen: 2026-12-07T11:29 UTC
-- url: https://luma.com/7m9ra89t
-- excerpt: Featured in NeurIPS Sydney Compute Verification: Café & Coworking Meetup Registration Approval Required Your registration is subject to host approval. About Event AI safety needs much more people working on compute verification. An informal meetup and discussion (with possible co-working) for people interested in working on compute verification. This is your chance to meet others working on compute verification, exchange ideas and workshop things. Format will vary depending on attendee preferences.
-
-## Where is AI in 2026 and Where is it Going? (opens in new tab)
-- id: c425115a91f1 · source: aisafety.com events · layer: Opportunity board · published: 2026-12-01 · first seen: 2026-12-07T11:29 UTC
-- url: https://luma.com/aisap-nbuj
-- excerpt: Where is AI in 2026 and Where is it Going? A free, public workshop with no technical background needed For the last several years, AI systems have advanced at a pace that has stunned the public and even surprised leading experts. These systems are reshaping work, the economy, relationships, and even crime extremely quickly. This workshop will explore where AI may be in the next 1-5 years and what that means for daily life for all of us. We’ll tackle urgent and important questions like: Jobs: Could AI lead to mass unemployment or will it help create entirely new kinds of work? Crime: How might 
-
-## 7 December 2026 Departmental update Advancing AI for health: from innovation to impact through global collaboration
-- id: 38c0dde6075a · source: WHO news · layer: Government · published: 2026-12-07 · first seen: 2026-12-07T11:29 UTC
-- url: https://www.who.int/news/item/07-12-2026-advancing-ai-for-health--from-innovation-to-impact-through-global-collaboration
-- excerpt: Artificial intelligence (AI) can transform health care, but technology alone will not deliver better health outcomes. Strong health systems, trusted governance and international collaboration are essential to scaling AI safely and equitably. This message drove the third annual meeting of the Global Initiative on AI for Health (GI-AI4H), in Hangzhou, China, from 16 to 18 September 2026. GI-AI4H is a joint initiative convened by the International Telecommunication Union (ITU), World Health Organization (WHO) and the World Intellectual Property Organization (WIPO) to advance responsible, scalable
-
-## Preprints are surging: how will science deal with the deluge?
-- id: e47962af401b · source: Nature news · layer: News · published: 2026-12-02 · first seen: 2026-12-07T11:29 UTC
-- url: https://www.nature.com/articles/d41586-026-03881-8
-- excerpt: How much does a research group’s manuscript change during peer review at a journal? ArXiv versus AI slop: will capping preprint submissions work? That’s a question neuroscientist Ruslan Rust hoped to answer by comparing tens of thousands of biomedical preprints — manuscripts posted online before review — with the same articles after they had been published in peer-reviewed journals. Most claims in the papers’ abstracts didn’t shift much1, says Rust, a researcher at the University of Southern California in Los Angeles. He says his findings suggest that preprints are a generally reliable preview
-
-## Cancer vaccines: how to achieve access for all
-- id: 97cfde450d6f · source: Nature news · layer: News · published: 2026-12-07 · first seen: 2026-12-07T11:29 UTC
-- url: https://www.nature.com/articles/d41586-026-03966-4
-- excerpt: Are we on the cusp of a new era for precision cancer immunology? Or could personalized cancer vaccines become another scientific breakthrough that fails to deliver real-world impact at scale? It depends on what happens next. In October, the results of a phase III trial testing a vaccine for skin cancer (melanoma) made history1. The US drug firms Merck and Moderna vaccinated more than 1,000 participants with a messenger RNA vaccine — tailor-made according to the genetic profile of each person’s skin cancer cells — and monitored them for around two years. Their data show that, when used after su
-
-## Will vibe-coded software help your research?
-- id: a0e4fed29d74 · source: Nature news · layer: News · published: 2026-12-07 · first seen: 2026-12-07T11:29 UTC
-- url: https://www.nature.com/articles/d41586-026-03814-5
-- excerpt: In October, a vibe-coded piece of software went viral online. ArtCraft is an open-source alternative to the Adobe Creative Cloud software suite, a bundle of tools that includes Adobe Photoshop and Adobe Illustrator. The Adobe suite costs about US$55 per month for an individual subscription. Meanwhile, an ArtCraft subscription starts at $8 per month, and payment is optional — users can get the software for free. Some researchers want to emulate this model to replace commercial scientific tools. Nature spoke to researchers to understand how vibe coding could affect the scientific-software ecosys
-
-## DEFIS/COM/2026/2099
-- id: a3409cbd06a6 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-07 · first seen: 2026-12-07T11:29 UTC
-- url: https://eu-careers.europa.eu/jobs/call-expression-interest-policy-officers_en
-- excerpt: Reference number: DEFIS/COM/2026/2099 Application deadline: Institution: European Commission Location: Kyiv, Ukraine Domain: Defence Contract type: Temporary staff Grade: AD 5 - AD 7 Unit: DEFIS.C.DEL.Ukraine.003 Section for Defence Cooperation External Vacancy Notice Single Application Form
-
-## Decoding the Taiwanese Election
-- id: c0d2145d7714 · source: ChinaTalk · layer: Substack · published: 2026-12-07 · first seen: 2026-12-07T11:29 UTC
-- url: https://www.chinatalk.media/p/decoding-the-taiwanese-election
-- excerpt: While reporting from some Western sources focused on the DPP’s loss in Taipei’s mayoral race, results from across Taiwan suggest that the party is in a much better position than initial reports indicate. Felix Peng reports from Taipei, offering his take on the state of Taiwanese politics and what the results of the recent local elections mean for Taiwan’s presidential and parliamentary races in 2028. Felix Peng is a former Foreign Service Officer with the United States Department of State. A geneticist by training, he has served tours in Beijing, Bogotá, and Washington, D.C. The views and anal
