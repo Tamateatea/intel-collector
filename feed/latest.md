@@ -1,6 +1,301 @@
 # Intel collector feed
-Generated 2026-12-09 11:13 UTC. Items first seen in the last 72 hours, newest first: 149.
+Generated 2026-12-10 01:30 UTC. Items first seen in the last 72 hours, newest first: 206.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## AB 1, SB 27 don't meet the moment
+- id: a0e91bb3d342 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://forum.effectivealtruism.org/posts/sefhHMvLej2ukidGA/ab-1-sb-27-don-t-meet-the-moment
+- excerpt: Published on December 9, 2026 10:46 PM GMT The two new headline draft AI safety bills in California AB 1 and SB 27 don't meet the moment. Here's why they aren't good enough, as drafted. One, they're too weak. Two they're too complex. Three they're too corporate-friendly. But there's hope, and there's something cleaner, easier, and safer to do. Too weak AB 1 has RSI as a risk to be monitored and regulated it as other risks and fixed compute FLOP counts. SB 27 calls for a compute cap as a percentage of compute budget for AI or R&D. A key risk of AB 1 is that RSI might be coming in 3-12 months. W
+
+## You Should Start a PauseAI Chapter (Or Join the Nearest One)
+- id: 72be1b43a3d4 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://forum.effectivealtruism.org/posts/Javrea6NifZLpokRi/you-should-start-a-pauseai-chapter-or-join-the-nearest-one
+- excerpt: Published on December 9, 2026 9:55 PM GMT The following are the three most common responses I hear when talking to my friends about existential risk from AI: But why can’t we just unplug it? But why would AI want to kill us ? But what can I do? I have very good answers to the first two points. For the last point, I have previously said contact your representatives and “get involved.” Here is a better answer to this question: Political advocacy and grassroots activism can work to lower existential risk from AI; mostly we need politicians to pay attention. One way to get politicians to pay atten
+
+## Deep reflection or comprehensive reflection? Renaming feedback & poll
+- id: c854592f5bfb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://forum.effectivealtruism.org/posts/gAmcZHRnGFX5WwBuD/deep-reflection-or-comprehensive-reflection-renaming
+- excerpt: Published on December 9, 2026 7:51 PM GMT I spent most of last year researching " deep reflection ," which I think is the key end-game move in flourishing futures strategy. I know that, by coincidence, Will MacAskill and Fin Moorhouse also happen to have used the phrase once in the Better Futures series, and Bentham’s Bulldog used the phrase in his essay “ For A Deep Reflection .” While “ long reflection ” and “ coherent extrapolated volition ” are closely related to this, the emphasis here is on the end product; the state in which we have determined the comprehensive strategy necessary for ac
+
+## My first impressions of EA
+- id: 35b21e7b9a34 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://forum.effectivealtruism.org/posts/sm69wJFdpiF7n4XpM/my-first-impressions-of-ea
+- excerpt: Published on December 9, 2026 12:27 PM GMT I have spent five years as an entrepreneur as a healthtech social entrepreneur. What stayed with me from that time was how long change takes, whether it is an innovation reaching people or a policy being adopted. That pushed me towards health futurism, and it coincided with my discovery of longtermism earlier this year. To me, lasting impact seemed to require thinking on long timescales, and that is how I found EA. Ironically this was not to first time I came across EA. 10 years earlier, I came across 80,000 hours when I was a medical student trying t
+
+## Taimaka is hiring a Program Director to scale up its malnutrition treatment program
+- id: 86b01fc6a8e7 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://forum.effectivealtruism.org/posts/NqyyBhYeggi2uy42r/taimaka-is-hiring-a-program-director-to-scale-up-its
+- excerpt: Published on December 9, 2026 12:17 PM GMT Taimaka is a GiveWell-funded nonprofit treating severe acute malnutrition in northern Nigeria, saving an estimated 2–3 children’s lives every day. We plan to 10x our impact over the next few years and are looking for a Program Director to help make this happen. This is likely our single most important hire for the foreseeable future and will directly influence most of our impact. The Program Director will: Run our entire treatment program (several hundred staff across many outpatient sites & inpatient wards) and own its results Build the systems and p
+
+## Climate & Environment Blog Congress, America Can’t Afford for Wildfire To Be Your Unfinished Business Major fires aren’t burning right now, so it’s easy to forget about them as a problem. But if Congr
+- id: d6b5d9211595 · source: Federation of American Scientists · layer: Organisation · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://fas.org/publication/fofa-unfinished-business
+- excerpt: Congress, America Can’t Afford for Wildfire To Be Your Unfinished Business Congress has just weeks left in the lame duck and a pile of unfinished business. The Fix Our Forests Act (FOFA) belongs on top. Years in the making, this bipartisan bill would deliver real progress on our national wildfire crisis – now a problem in all 50 states. Major fires aren’t burning right now, so it’s easy to forget about them as a problem. But if Congress doesn’t pass FOFA now, come summer it’ll wish it had. Wildfire is a natural phenomenon, but the types of fires we’re seeing today are an unnatural crisis. Sinc
+
+## Action Plan on Illegal Imports of Products of Animal Origin
+- id: 8432d3c109ff · source: GOV.UK biological security search · layer: Government · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.gov.uk/government/publications/action-plan-on-illegal-imports-of-products-of-animal-origin
+- excerpt: Action Plan on Illegal Imports of Products of Animal Origin A plan to protect animal health, human health and legitimate trade. Documents Details This action plan sets out how the Department for Environment, Food and Rural Affairs (Defra) plans to tackle illegal imports of products of animal origin, which pose risks to animal health, food safety and legitimate trade.
+
+## The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them
+- id: 39e5b71c769d · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/d41586-026-03997-x
+- excerpt: Astronomers have known for more than a decade that the Milky Way, our home galaxy, owes its structure, in part, to massive ‘superbubbles’ — hollowed-out cavities in space filled with low-density gas, which were blasted into existence by star explosions. The Solar System even resides in one of these, called the Local Bubble. Most detailed Milky Way map yet reveals hidden black holes and host of new planets But few studies have directly measured superbubbles in three dimensions to fully understand their distribution in the Milky Way. Now, researchers have mapped dozens of the structures — the la
+
+## These are the top wild creatures living in people’s homes
+- id: 757732b32ec0 · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/d41586-026-03996-y
+- excerpt: People don’t tend to think of their homes as ecosystems. But an observational study — the largest investigation of indoor biodiversity yet — has identified almost 2,100 species inhabiting houses, offices and other indoor spaces across Canada and the United States. The project involved around 3,000 volunteers who documented the wild insects and other creatures they spotted roaming their living rooms, basements and kitchens. Among the top ten species they found are five types of insect, four types of spider and one species of centipede (see ‘Uninvited guests’). Heading up the list is the Asian l
+
+## Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA
+- id: 98ce11362482 · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/d41586-026-04004-z
+- excerpt: Nearly every cell in an animal’s body contains mitochondria, energy-producing organelles that harbour their own DNA. Most animals inherit their mitochondrial DNA only from their mothers — a lopsided legacy that has long puzzled biologists. Now, researchers have identified a DNA-cutting enzyme that kick-starts the destruction of mitochondrial DNA in the sperm of fruit flies (Drosophila melanogaster), helping to explain why father flies don’t pass this DNA to their offspring. The study1, published in Science on 3 December, shows that the enzyme targets the mitochondrial genome by recognizing its
+
+## China is the global leader in clinical trials — and it’s changing what drugs get made
+- id: 78578970ec81 · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/d41586-026-03918-y
+- excerpt: China has embedded its position as global leader of industry-sponsored clinical trials, according to an industry report. Researchers say this shift is already changing the types of drug that are developed and the populations that benefit from them. China accounted for 22.5% of commercial clinical trials — those funded or conducted by pharmaceutical and biotechnology companies — in 2025, almost tripling their share from 8.3% in 2018. These trials are designed to assess a medicine’s safety and efficacy and to generate evidence that can support regulatory approval and commercialization. North Ame
+
+## Cut marks and a smashed skull reveal evidence of ancient elephant butchery
+- id: d7a81f02cbb2 · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/d41586-026-04029-4
+- excerpt: Download the Nature Podcast 09 December 2026 In this episode: 00:46 Ancient hominins butchered an elephant 2.6 million years ago Research article: Braun et al. 13:01 Research Highlights Nature: A rare runaway pulsar hurtles away from home Nature: ‘Ghost’ ships revealed by microphone-toting seabirds 15:11 How bubbles in the Milky Way might help matter take shape Nature: The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them Never miss an episode. Subscribe to the Nature Podcast on Apple Podcasts, Spotify, YouTube Music or your favourite podcast app. An RSS feed for the Natu
+
+## Superbubble breakout shapes the Milky Way and the Radcliffe Wave Article
+- id: 8484e09f78ca · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/s41586-026-11364-z
+- excerpt: Abstract The large-scale spatial distributions and kinematic properties of stars in spiral galaxies are successfully explained by theories of density waves1,2 and gravitational instabilities3. However, the extent to which stellar feedback— defined as the injection of energy and momentum by massive stars—regulates the structure and kinematics of the interstellar medium on kiloparsec scales remains a fundamental open problem4,5,6. Here we show that the interstellar medium of the Milky Way is fundamentally bubble-dominated, akin to the ‘Phantom Galaxy’ as observed by the James Webb Space Telescop
+
+## Generation and measurement of rarefaction shock waves in dense vapours Article
+- id: 089836d17bea · source: Nature news · layer: News · published: 2026-12-02 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/s41586-026-11310-z
+- excerpt: Abstract Gas dynamics is a mature science, yet some of its questions still remain unanswered. In 1942, Hans Bethe treated the general theory of shock waves1. In 1946, Yakov Zel’dovich independently addressed the same subject2,3. Both highlighted that rarefaction shock waves may form in fluids featuring large heat capacity, in thermodynamic states close to the vapour–liquid critical point. This is impossible for any other fluid, including air or steam. In the 1970s, Philip Thompson refined the theory and initiated the systematic study of nonclassical gas dynamics4,5, but experimental evidence r
+
+## The safety and scalability trade-off over 20 years of autonomous driving
+- id: 11da561ee4ec · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/s41586-026-11374-x
+- excerpt: Abstract Safety and scalability are fundamental requirements for artificial intelligence (AI) systems. Autonomous driving, long regarded as one of the most promising domains for physical AI deployment, has continuously advanced its technical capabilities while refining its guiding principles for achieving these goals since the 2004 DARPA Grand Challenge. Commercial deployments, including Waymo’s robotaxi services and Tesla’s Full Self-Driving (Supervised) in the USA, and Baidu’s robotaxi operations in China, have enabled increasingly low-supervision autonomous driving within constrained region
+
+## Ancient DNA traces the origins of European dog breeds
+- id: ab835a1e484d · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/d41586-026-03619-6
+- excerpt: - NEWS AND VIEWS Ancient DNA traces the origins of European dog breeds Dog breeds display dazzling diversity in their size, physical form (morphology), coat colour and other traits. Most of today’s breeds were developed in the nineteenth and twentieth centuries, with the emergence of kennel clubs, formal breed standards and strong selection for specific traits. But before that process, dogs did not necessarily all look the same: plenty of historical accounts describe dogs that are of different sizes and appearances, or are used for different purposes. For example, different types of dog are me
+
+## Global warming will weaken ocean currents — could this make Europe colder?
+- id: 3c7c46b54a55 · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/d41586-026-03617-8
+- excerpt: - NEWS AND VIEWS Global warming will weaken ocean currents — could this make Europe colder? Much of Europe is at the same latitude as Canada but has a much milder climate. This is partly thanks to a system of ocean currents, called the Atlantic Meridional Overturning Circulation (AMOC), that transport heat towards the North Atlantic. The AMOC is expected to weaken as a result of global warming — this could make parts of Europe chillier, even when carbon dioxide levels increase1. Writing in Nature, Alastrué de Asenjo and Schaumann2 report that, although cooling to pre-industrial temperatures ov
+
+## Breakthrough in self-assembly process could usher in next-generation displays
+- id: b9c119784554 · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/d41586-026-03688-7
+- excerpt: - NEWS AND VIEWS Breakthrough in self-assembly process could usher in next-generation displays In the past few decades, there has been a strong drive to shrink electronic and optical devices to improve performance. For example, microscopic light-emitting diodes (microLEDs) are brighter, have longer lifetimes and can be switched on more quickly than can their larger counterparts1. Moreover, their size (less than 0.1 millimetres in width and length) approaches that of the pixels that will be needed for next-generation high-resolution displays. Writing in Nature, Soydan et al.2 report an advanced
+
+## Why some scientists leave the lab for finance
+- id: 7211e6e13efd · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/d41586-026-03460-x
+- excerpt: When Koloina Randrianarivony left particle physics for a job in the financial sector, he prepared himself for an alien environment and a raft of fresh challenges. As a researcher on the ATLAS Project in Saint-Genis-Pouilly, France, run by Europe’s particle-physics laboratory CERN, he had simulated molecular collisions and the cascades of reactions that followed them. In his new role at a hedge fund in New York, he would be analysing mortgages, interest rates and other real-world data. However, Randrianarivony soon found himself in surprisingly familiar territory. When tasked with predicting th
+
+## Humanoid robots have achieved a surgical first — what comes next?
+- id: ac6f16f527ae · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/d41586-026-03786-6
+- excerpt: Lucas (Zekai) Liang, an engineering PhD student at the University of California, San Diego, is researching how to introduce humanoid, or human-shaped, surgical robots into the operating theatre. Earlier this year, he designed software and hardware that human surgeons operated remotely to successfully remove gallbladders from live pigs. This was the first time that teleoperated humanoid robots had been used to complete surgery, and it helped Liang and his colleagues to evaluate the effectiveness of this potentially cost-saving approach, which they documented in a study published in July1. Liang
+
+## ‘There’s a lot of fear’: inside the AI shake-up of computer-science education
+- id: 189e4ee404da · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.nature.com/articles/d41586-026-03956-6
+- excerpt: As a computer scientist at the University of California, San Diego, Leo Porter has witnessed a rise in anxiety around artificial intelligence and its impact on the field when he attends conferences. “The initial wave was just fear about the fact that these AI models solve our assignments,” says Porter. “Now all you have to do is ask generative AI to do the task for you.” Before the advent of AI, computer-science students had to learn the nuts and bolts of coding at university, using scripts to instruct computers to perform tasks such as generating graphics, building games and designing algorit
+
+## Read more about "Achieving the potential of advanced therapies in Europe: from biotech ambition to health system readiness"
+- id: 39ea5aa40da3 · source: Friends of Europe events · layer: Events · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.friendsofeurope.org/events/achieving-the-potential-of-advanced-therapies-in-europe-from-biotech-ambition-to-health-system-readiness
+- excerpt: 
+
+## Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences.
+- id: 763ddb2bb1e6 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/MED/43153444
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43153444' For more information check: https://de]
+
+## Gain-of-function mutations in the RodZ juxtamembrane domain promote Rod system activity in &lt;i&gt;Escherichia coli&lt;/i&gt;.
+- id: 2e2feb24c726 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/MED/43158646
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43158646' For more information check: https://de]
+
+## Author Correction: Enantiomer-dependent and modification-free DNA matrix as an adjuvant for subunit vaccines against SARS-CoV-2 or pneumococcal infections.
+- id: d8b7ef1321ec · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/MED/43155167
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43155167' For more information check: https://de]
+
+## An Epidermal Growth Factor Receptor-Targeted Three-in-One Nanoplatform for Photothermally Enhanced Cascade Therapy utilizing Mutant p53 Reactivation against Triple-Negative Breast Cancer.
+- id: 1a52a553dd26 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/MED/43154244
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43154244' For more information check: https://de]
+
+## Moderate-intensity aerobic exercise is associated with altered myocardial oxidative stress, mitochondrial regulatory, and apoptotic markers in mice receiving combined anti-PD-1 and cisplatin therapy.
+- id: 4a351e863234 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/MED/43153081
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43153081' For more information check: https://de]
+
+## Therapeutic targets in systemic lupus erythematosus: integrating signaling pathways, gene mutations, and animal models for precision therapy
+- id: 2b6c2902fc16 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/PMC/PMC13845651
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13845651' For more information check: https:/]
+
+## SAC3D1 promotes renal cell carcinoma cell growth and invasion in part through MCM7.
+- id: 2302446e8306 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/MED/43153044
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43153044' For more information check: https://de]
+
+## Inflammatory arthritis in monogenic immune disorders: a systematic review and integrative analysis.
+- id: 4237651e05fe · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/MED/43153747
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43153747' For more information check: https://de]
+
+## A Narrative Review of Pandemic Preparedness for Antimicrobial-Resistant Bacterial Infections: Lessons Learned and Future Directions.
+- id: 2e4d530e67ba · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/MED/43151540
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43151540' For more information check: https://de]
+
+## Antimicrobial resistance surveillance in livestock: a new tool to obtain rapid and disaggregated estimates.
+- id: 5f6fae492457 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/MED/43151677
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43151677' For more information check: https://de]
+
+## Bone-derived factors in systemic metabolic regulation: from endocrine signaling networks to osteoporosis and beyond — a narrative and conceptual review
+- id: 44832d5e711c · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/PMC/PMC13846662
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13846662' For more information check: https:/]
+
+## Targeting olfactory receptors for the treatment of metabolic diseases: opportunities and challenges coexist
+- id: f80818b9549e · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/PMC/PMC13844676
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13844676' For more information check: https:/]
+
+## Autoinflammatory encephalopathy: a proposed conceptual framework for innate immune-mediated brain disorders
+- id: a1c50b310f87 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/PMC/PMC13845699
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13845699' For more information check: https:/]
+
+## Pharmacogenetics of Antiseizure Medications in Neonates with Seizures ‐ a brief scoping review
+- id: 7b6f93bdc88d · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/PMC/PMC13845491
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13845491' For more information check: https:/]
+
+## Profiling potential targets of anlotinib in human synovial sarcoma patients and immunocompetent mouse models.
+- id: 59362b817a25 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/MED/43147801
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43147801' For more information check: https://de]
+
+## Neuroimmune mechanisms and therapeutic opportunities in amyotrophic lateral sclerosis
+- id: 2a005fb92315 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/PMC/PMC13845589
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13845589' For more information check: https:/]
+
+## Synaptogyrins as MARVEL-domain modulators of vesicle trafficking, immune regulation and therapeutic opportunity in human disease
+- id: c00bdd2d962f · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/PMC/PMC13846506
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13846506' For more information check: https:/]
+
+## Phytocannabinoid-mediated inhibition of NLRP3 inflammasome signaling is reliant on the stage of inflammasome activation in immune cells from control and multiple sclerosis cases
+- id: 07628ac3c752 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/PMC/PMC13844500
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13844500' For more information check: https:/]
+
+## Immunometabolic Hub and Self-Healing Hydrogel System for Intervertebral Disc Degeneration.
+- id: bc5cc4f319e7 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-10T01:30 UTC
+- url: https://europepmc.org/article/MED/43151359
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43151359' For more information check: https://de]
+
+## Policy Officer - Job No. 465651
+- id: a493ed522a71 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://eu-careers.europa.eu/jobs/policy-officer-27_en
+- excerpt: Reference number: Policy Officer - Job No. 465651 Application deadline: Institution: European External Action Service (EEAS) Location: Brussels, Belgium Domain: External Relations Contract type: Contract staff Grade: FG IV Policy Officer - Contract Agent FGIV - Job no.465651 - EEAS HQ - GII.GLOBAL.STRAT.4
+
+## eu-LISA/26/TA/AD5/6.1
+- id: aad5df6c794b · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://eu-careers.europa.eu/jobs/security-officer-1_en
+- excerpt: Reference number: eu-LISA/26/TA/AD5/6.1 Application deadline: Institution: European Union Agency for the Operational Management of Large-Scale IT Systems (eu-LISA) Location: Tallinn, Estonia Domain: Information Technology, Cybersecurity Contract type: Temporary staff Grade: AD 5
+
+## Generalist (Programs & Operations)
+- id: 0e940ff39210 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec5xtKhjcoqT3l2d
+- excerpt: Generalist (Programs & Operations) BASE ResearchRemote Building effective altruism AI safety & policy Entry-level Junior (1-4 years) Volunteer Part-time Building effective altruism AI safety & policy Entry-level Junior (1-4 years) Volunteer Part-time Deadline 2026-12-27 Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Operations generalist supporting programme delivery and internal systems, carrying scoped tasks to completion across organisational, programme, and team operations. - Keep day-to-day operations moving, including recu
+
+## Community Manager
+- id: fbde7d217895 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/recTWYZRLW0yVcR5U
+- excerpt: Community Manager BASE ResearchRemote Building effective altruism AI safety & policy Multiple experience levels Volunteer Part-time Building effective altruism AI safety & policy Multiple experience levels Volunteer Part-time Deadline 2026-12-27 Routes to impact Skill-building & building career capital Direct/increased engagement with EA Description Own day-to-day engagement in an online community of practice for people exploring AI safety and related research. - Post relevant papers, articles, talks, and videos across community channels - Respond to members, revive stalled threads, and keep d
+
+## Research Scientist, Multi-Agent Safety and Alignment
+- id: 2eebb6eed1d4 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/recku6iEDT2TOicAJ
+- excerpt: Research Scientist, Multi-Agent Safety and Alignment Google DeepMindLondon, UK AI safety & policy Junior (1-4 years) Full-time AI safety & policy Junior (1-4 years) Full-time Routes to impact Direct high impact on an important cause Description Design and run empirical research on multi-agent safety and alignment, testing how norms, incentives, and infrastructure shape interacting AI agents. - Benchmark failure modes such as collusion, conflict, and miscoordination - Evaluate interventions to improve alignment in multi-agent systems - Build simulation environments and evaluation suites for mul
+
+## Policy Lead
+- id: 073f8b2a8097 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/recmLP7X36UEQLATO
+- excerpt: AI safety & policy Mid (5-9 years) Full-time Salary $200,000 to $450,000 USD/year Routes to impact Increasing awareness of institutional decision making challenges in AI safety Direct high impact on an important cause Description Lead policy and standards work on AI safety and interpretability, including third party assessment frameworks and external stakeholder engagement. - Define positions on AI safety standards and third party assessments - Draft policy solutions and communicate them to senior external stakeholders - Publish thought leadership on assessment policy and standard setting - Bu
+
+## Research Scientist / Research Engineer, AI Monitoring
+- id: d69eca04cae6 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec8jXEyBZtc7HeET
+- excerpt: Research Scientist / Research Engineer, AI Monitoring Apollo ResearchLondon, UK / San Francisco, CA AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $204,000 – $385,000/year Routes to impact Direct high impact on an important cause Description Design and run experiments to evaluate and improve monitoring systems for AI coding agents. - Red-team monitors by designing attacks, control settings, and automated testing pipelines - Build and evaluate monitoring systems, datasets, and control protocols for productio
+
+## Harmful Manipulation Lead
+- id: 2eca03f63801 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec5Aqw5rBA0AzQf2
+- excerpt: Harmful Manipulation Lead Google DeepMindNew York, NY / Mountain View, CA / London, UK AI safety & policy Mid (5-9 years) Full-time AI safety & policy Mid (5-9 years) Full-time Salary $207000 - $300000 per year Routes to impact Direct high impact on an important cause Description Lead Google DeepMind’s harmful manipulation safety work, managing a team to assess risks and develop mitigations for frontier AI models. - Set strategy and roadmap for harmful manipulation risk assessment and mitigation - Manage experts developing evaluations and safeguards for manipulation-related model capabilities 
+
+## Research Strategist
+- id: 27f79fed1467 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/recpZW94mHhzAxtUb
+- excerpt: AI safety & policy Mid (5-9 years) Full-time Deadline 2027-01-11 Salary £84,000 and £104,000 per year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Lead and shape research, policy, and grantmaking strategy on multi-agent AI safety. - Lead or contribute to research projects with external collaborators - Identify impactful research questions, partnerships, and priorities in multi-agent safety - Provide technical input to policy work, including consultation responses and standards submissions - Help shape grant calls, review applica
+
+## Senior Product Engineer
+- id: 3c94f13b7504 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/recMQ4cUvSu3n5JOC
+- excerpt: Senior Product Engineer PerimeterBoston, MA / New York, NY / Washington, DC Biosecurity & pandemic preparedness Mid (5-9 years) Full-time Biosecurity & pandemic preparedness Mid (5-9 years) Full-time Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Own the product end to end by turning customer needs into full-stack software for biosecurity detection and response. - Shape what gets built and deliver reliable, scalable software across the stack - Work with product, data science, and comp bio teams on requirements and functional desig
+
+## Communication Lead, Office of the CEO
+- id: f02daaede342 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/recvuf0oM50wBuGqn
+- excerpt: Communication Lead, Office of the CEO PerimeterBoston, MA Biosecurity & pandemic preparedness Mid (5-9 years) Full-time Biosecurity & pandemic preparedness Mid (5-9 years) Full-time Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Lead external communications for the CEO, shaping speeches, media, campaigns, and brand strategy around biosecurity and AI. - Write op-eds, keynotes, speeches, testimony, and video content for the CEO - Turn scientific deployments and technical milestones into articles, case studies, blogs, and press mater
+
+## Research Engineer / Research Scientist, Pretraining Alignment
+- id: 6d0cbada481c · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/recG1DD2gDvIQUjIn
+- excerpt: Research Engineer / Research Scientist, Pretraining Alignment AnthropicNew York City, NY / San Francisco, CA / Seattle, WA AI safety & policy Mid (5-9 years) Full-time AI safety & policy Mid (5-9 years) Full-time Salary $500,000-$850,000 USD/year Routes to impact Direct high impact on an important cause Description Develop research and engineering methods that improve model alignment during pretraining, from data filtering and datamix design to safety evaluations and safer architectures. - Research pretraining data-filtering, datamix design, and how pretraining affects alignment generalization
+
+## Staff Software Engineer, Safeguards Model Releases
+- id: 6d4ee6f21273 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/recweJ77s3HYQHFso
+- excerpt: Staff Software Engineer, Safeguards Model Releases AnthropicNew York, NY / San Francisco, CA / Seattle, WA AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $405,000 – $485,000 USD/year Routes to impact Direct high impact on an important cause Description Build release and validation systems that safely deploy, verify, and roll back safeguards for frontier model launches. - Design the source of truth for safeguards across models and platforms - Build pipelines for testing, rollout, verification, and rollback o
+
+## Chief of Staff
+- id: 408c23769722 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec8qH9OwyDnIdiDs
+- excerpt: Chief of Staff AugurRemote (US / New Zealand / Australia / Canada / UK) International security & cooperation AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time International security & cooperation AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Deadline 2026-12-30 Salary $100,000-$120,000 per year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Partner with the CEO to build and run a frontier AI research and advisory organization’s strategy, hiring, research distribution, and growth. - Standardize hirin
+
+## Research Strategy and Operations Lead
+- id: df411fc15820 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.effectivealtruism.org/opportunities/reciAV6Edts814v3j
+- excerpt: Research Strategy and Operations Lead AugurRemote (US / New Zealand / Australia / Canada / UK) International security & cooperation AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time International security & cooperation AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Deadline 2026-12-30 Salary $90,000 to $110,000 USD per year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Lead research project delivery and team operations while contributing to frontier AI supply chain research. - Plan research projects
+
+## Congress is on the verge of enabling AI mass surveillance
+- id: 519653b479b1 · source: Transformer (Shakeel Hashim) · layer: Substack · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.transformernews.ai/p/congress-is-on-the-verge-of-enabling-fisa-702
+- excerpt: Credit: Getty/J Studios The lame-duck Congress may be on the verge of enabling large-scale AI-powered domestic surveillance of Americans for at least 18 months — at a time when AI capabilities are advancing rapidly. The measure, reauthorizing Section 702 of the Foreign Intelligence Surveillance Act (FISA), is set to be slipped with little oversight into one of a number of megabills up for a vote as the House and Senate look to agree on a continuing resolution to keep the federal government funded, and to pass the National Defense Authorization Act (NDAA). Privacy advocates fear that the reauth
+
+## 5 Thinkers You Should Know
+- id: d8b8feccb177 · source: AI Policy Perspectives · layer: Substack · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.aipolicyperspectives.com/p/5-thinkers-you-should-know
+- excerpt: As we near the end of 2026—the year that AI agents broke through in ways good and bad—I’ve been rummaging through my memory for brilliant thinkers to help make sense of the year to come. Here are five contemporaries whose insights from philosophy to cognitive science to anthropology have deepened my thinking about AI. Tell us which thinkers you recommend, and what you predict for the year ahead in AI. We’ll read every comment. To a flourishing (and safe) AI 2027! — Matija Franklin 1. Joseph Henrich Who? A Harvard professor of biological anthropology, Henrich worked as an aerospace engineer bef
+
+## 🔮 What would it take for orbital data centers to compete with Earth?
+- id: ef4af9045b72 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-09 · first seen: 2026-12-10T01:30 UTC
+- url: https://www.exponentialview.co/p/orbital-data-centers-deep-dive
+- excerpt: “ The key is to treat the region beyond Earth not as a void but as a culture medium, rich in matter and energy. ” The Colonization of Space , Gerard K. O’Neill, 1974. “ We Earth Men have a talent for ruining big, beautiful things. ” The Martian Chronicles , Ray Bradbury, 1950. Orbital data centers aren’t a crackpot idea. In fact, they can become economically viable, and that might not be good news. They’ll become cost-effective relative to ground-based data centers once a million satellites are in orbit, because that volume rides the learning curve and drives costs down. But volume comes at a 
 
 ## Applications open: Writing Incubation Program by Worldshapers
 - id: c41d2dc1c67a · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
@@ -736,13 +1031,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: c0d2145d7714 · source: ChinaTalk · layer: Substack · published: 2026-12-07 · first seen: 2026-12-07T11:29 UTC
 - url: https://www.chinatalk.media/p/decoding-the-taiwanese-election
 - excerpt: While reporting from some Western sources focused on the DPP’s loss in Taipei’s mayoral race, results from across Taiwan suggest that the party is in a much better position than initial reports indicate. Felix Peng reports from Taipei, offering his take on the state of Taiwanese politics and what the results of the recent local elections mean for Taiwan’s presidential and parliamentary races in 2028. Felix Peng is a former Foreign Service Officer with the United States Department of State. A geneticist by training, he has served tours in Beijing, Bogotá, and Washington, D.C. The views and anal
-
-## Effective Altruism Giving Funds Which Exist (2026)
-- id: fc39898940e9 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-06 · first seen: 2026-12-06T22:09 UTC
-- url: https://forum.effectivealtruism.org/posts/3RikbK5mXEfCLT2uk/effective-altruism-giving-funds-which-exist-2026
-- excerpt: Published on December 6, 2026 9:46 PM GMT This is a list of every effective altruism giving fund I’m aware of. A “giving fund” is when you donate to a specific grantmaker, and they donate the money as they see fit. Grantmakers specialize in charity evaluation, so they’re more likely to know about new exciting opportunities, to know which charities are unexpectedly poorly or skillfully run, and to be able to assess complex data about which interventions are best. If you know about a fund I don’t know about, please drop a link in the comments. I also appreciate any additional information you hav
-
-## How the EA community could benefit from adversarial collaboration: pay experts to disagree
-- id: 9e3001940465 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-06 · first seen: 2026-12-06T19:43 UTC
-- url: https://forum.effectivealtruism.org/posts/PLR5EdesgFSBgresD/how-the-ea-community-could-benefit-from-adversarial
-- excerpt: Published on December 6, 2026 7:38 PM GMT The EA community, at least on the EA Forum, has an unfortunate tendency to treat criticism of EA 2.0 ideas as unethical, or at least as socially transgressive. But it doesn't have to be this way. Instead, the community could see criticism, disagreement, and debate as an opportunity to test and strengthen its ideas. Some steps have gone in that direction, but so many more steps have gone the opposite way. How could this problem be addressed? Head-on debates are not the only format, or necessarily the most helpful one. There may be far more useful ways t
