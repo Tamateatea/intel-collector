@@ -1,6 +1,316 @@
 # Intel collector feed
-Generated 2026-12-11 08:32 UTC. Items first seen in the last 72 hours, newest first: 238.
+Generated 2026-12-12 02:26 UTC. Items first seen in the last 72 hours, newest first: 246.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## A new Task Y: 7 ways to help with AI risk without changing jobs
+- id: 06cfbb8e3301 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://forum.effectivealtruism.org/posts/8YjBBJtwomJ4xnyT6/a-new-task-y-7-ways-to-help-with-ai-risk-without-changing
+- excerpt: Published on December 11, 2026 11:55 PM GMT In 2019, Alex Lawsen wrote a Forum post called Can the EA community copy Teach for America? (Looking for Task Y) . "Task Y" was his name for something that lots of people interested in EA could do to help, without moving into an EA career. Previous options have included veg*nism and earning to give. Now, we also have advocacy against building unaligned ASI. Groups like PauseAI UK and Humans in Control are looking for people to attend their protests, or better yet to help organise protests and start local chapters. Here’s a cross-post of a piece by Ro
+
+## Leghold traps don't belong in the 21st century
+- id: d3e721022038 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://forum.effectivealtruism.org/posts/WdEgmh3geSsTR7GSi/leghold-traps-don-t-belong-in-the-21st-century
+- excerpt: Published on December 11, 2026 9:03 PM GMT WARNING: this article describes intense suffering and may be distressful for some people. Summary : here I present a description of leghold traps and the suffering they cause, estimate their scale, discuss the tractability of campaigns to end their use, and present an argument for funding such campaigns based on shifting the Overton window, rather than raw numbers. Leghold [1] traps look like this: Or if padded, like this: And capture an animal like this: They clamp down on the animal's leg, breaking bone and flesh, so that the animal cannot escape. T
+
+## The Nuclear Freeze movement offers an invaluable blueprint for AI safety
+- id: 4fc11eec0d41 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://forum.effectivealtruism.org/posts/2wXNk4Qjm5GzSvJ2N/the-nuclear-freeze-movement-offers-an-invaluable-blueprint
+- excerpt: Published on December 11, 2026 6:12 PM GMT Everyone working to protect the world from AI should know about the Nuclear Freeze movement. But in my experience, few people have even heard of it. If you're inspired to take action, you can join Irreplaceable's new campaign for a freeze , which includes a petition and resources on how to bring a freeze resolution to your local or state governments. This article is adapted from my book Obsolete: The AI Industry’s Trillion-Dollar Race to Replace Us—and How to Stop It and originally appeared in The Nation . It is reprinted here with permission, with so
+
+## General advice: I want to donate a kidney to a stranger in need
+- id: ad630dac96bb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://forum.effectivealtruism.org/posts/C6ia9CgWeRxRrmtFo/general-advice-i-want-to-donate-a-kidney-to-a-stranger-in
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/C6ia9CgWeRxRrmtFo/general-advice]
+
+## Thomas Nagel Claims Most Philosophers Are “Being Completely Idiotic”
+- id: cf3a0925ad3c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://forum.effectivealtruism.org/posts/YnWJft6f6qaL9vx9M/thomas-nagel-claims-most-philosophers-are-being-completely
+- excerpt: Published on December 11, 2026 2:29 PM GMT This is a crosspost from my Substack. What caused Thomas Nagel to go off the rails? Last week, I published an essay criticizing the decision to award the Berggruen Prize for Philosophy and Culture to Thomas Nagel, given his well-known advocacy for intelligent design and his unscholarly refusal to read the relevant literature on topics he deems himself fit to opine about, which has fortunately led to his fall from grace in much of the philosophy profession. In the wake of being awarded the prize, Nagel, perhaps with a newfound sense of vindication for 
+
+## Addiction is a neglected global health problem, and the bottleneck is medicines
+- id: 6b28607e1629 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://forum.effectivealtruism.org/posts/Lpme9dXfFGt4s9KEA/addiction-is-a-neglected-global-health-problem-and-the
+- excerpt: Published on December 11, 2026 11:36 AM GMT Summary Counting tobacco, addiction is one of the largest causes of death and disability in the world. Very few new addiction medicines are being developed. Addiction has had only 3 novel FDA approved medicines in 25 years, and venture investment is 270x less than for cancer. The constraint is funding in the drug development pipeline , because industry incentives are misaligned. Industry doesn't fund this work, so philanthropy has to. CASPR is raising the Addiction Frontier Fund, a venture philanthropy fund that moves addiction medicines from discove
+
+## EAF 2027: Our plan for a thriving EA Forum
+- id: ddaa08fd75b9 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://forum.effectivealtruism.org/posts/DpqeGGFhotFf9MzhN/eaf-2027-our-plan-for-a-thriving-ea-forum
+- excerpt: Published on December 11, 2026 11:01 AM GMT TL;DR This post sets out a new theory of change and strategy for the EA Forum. In short: we'll help Engaged EAs [1] change their minds on important questions, leading to impactful decisions such as career switches, new organisations or strategic shifts. We remain cause-neutral and won't be pushing minds in any particular direction. Where we are: the Forum still gets a lot of attention (November had the most returning readers since mid-2024), but a smaller share of upvoted posts get comments, and comments are shorter. This is partly due to the movemen
+
+## Traditional university AIS group strategy is looking worse. Consider starting a short-timelines initiative.
+- id: 8fa6ebd2ee2c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-12T02:26 UTC
+- url: https://forum.effectivealtruism.org/posts/XrKKwQACapDiKhBZZ/traditional-university-ais-group-strategy-is-looking-worse
+- excerpt: Published on December 10, 2026 9:05 PM GMT TL;DR: If superhuman AI researchers are developed in 2027, students entering AI safety won’t have much time to build skills and have an impact in traditional technical roles. Fieldbuilders face an even tougher challenge: while AI safety university groups have traditionally had an impact by supporting students who wanted to get a job in AI safety, shortened timelines mean that these bets are less likely to pay off. However, in the past few months, concerns about catastrophic AI risks have broken into the public consciousness, giving student organizers 
+
+## CSR in the News: November 2026
+- id: a29c1fc23ebf · source: Council on Strategic Risks · layer: Organisation · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://councilonstrategicrisks.org/2026/12/11/csr-in-the-news-november-2026
+- excerpt: In November 2026, CSR experts made 6 external media appearances, hosting events and sharing perspectives on a range of topics including global food security, AI capabilities and governance, and the transition to renewable energy. Highlights In November, the Converging Risks Lab (CRL) kicked off the second round of its AI and National Security Convergence Fellowship with fifteen exceptional mid-career public servants, technologists, and national security leaders. The fellowship began with a half-day scenario exercise to generate thoughts on the challenges facing the concrete generation of meani
+
+## The Chinese Space Weapon Test and the Cost of Bluster
+- id: 57301cd73bbe · source: Council on Strategic Risks · layer: Organisation · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://councilonstrategicrisks.org/2026/12/11/the-chinese-space-weapon-test-and-the-cost-of-bluster
+- excerpt: For decades, the idea of shooting down a missile from orbit lived mostly in Cold War-era briefing slides and in the warnings of its critics. That changed, at least partly, on December 4, when Reuters reported that China had fired a projectile from an orbiting satellite at a missile launched from Earth in late October. While it was the first publicly known attempt of its kind, its success remains an open question. That it was attempted at all should prompt a harder look at how Washington talks about its own ambitions in space. What we know The Chinese test reportedly centered on Shiyan-33, a mo
+
+## Glycol Vapors Blogs 2026 Blueprint-Funded Cleveland VA Study Finds a TEG Formulation Reduced Viral Contamination During Simulated Patient Care
+- id: f0d33bc221a8 · source: Blueprint Biosecurity · layer: Organisation · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://blueprintbiosecurity.org/resource/blueprint-funded-study-at-the-cleveland-va-finds-that-a-formulation-containing-triethylene-glycol-reduced-viral-contamination-during-simulated-patient-care
+- excerpt: - Blogs 12/11/26 The years following the COVID-19 pandemic have highlighted how underprepared society could be for another airborne pandemic. The need to identify new technologies and approaches that could be scaled during another emergency inspired bioaerosol science researchers, public health officials, and other key stakeholders interested in pandemic preparedness to partner on the GlycolISER program. In early 2026, Blueprint announced the program’s first research awards to evaluate the safety, efficacy, and potential uses of specific glycol vapors, including propylene glycol, dipropylene g
+
+## Climate & Environment Blog Big Bets: Anchoring a Next-Era Climate Agenda If the only thing we do between now and the next administration is prepare to run the same plays harder and faster, we will los
+- id: 1acfc1d20aaa · source: Federation of American Scientists · layer: Organisation · published: 2026-11-30 · first seen: 2026-12-12T02:26 UTC
+- url: https://fas.org/publication/big-bets-anchoring-a-next-era-climate-agenda
+- excerpt: Big Bets: Anchoring a Next-Era Climate Agenda In the 2024 presidential election, voters pushed back against a growing sense of government ineffectiveness; in the 2026 midterms, they pushed back even more strongly against a reckless government unconcerned with the safety, stability, and economic security of its populace. Americans want neither sclerosis nor sabotage. They want a government that sees the world as it is, that understands the concerns of the governed, and that charts a bold, coherent strategy to respond. For climate, the 2026 midterms mean that we don’t have to wait until 2029 to 
+
+## Climate & Environment Blog What Does A New Class of Governors Mean for Climate and Health Policy? We are optimistic that this new class of governors have plans that will reduce health burdens and stre
+- id: 74b710c42d87 · source: Federation of American Scientists · layer: Organisation · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://fas.org/publication/new-class-of-governors-climate-and-health
+- excerpt: What Does A New Class of Governors Mean for Climate and Health Policy? Twenty-one states will swear in new governors in January. Reading through their platforms, we were struck by how much they share. Almost all of them ran on health care reform of some kind, from Medicaid expansion in Georgia, Kansas, Texas and Wisconsin to cost transparency reforms in Michigan, Florida, and Ohio. The stakes are high. New governors will inherit sweeping federal Medicaid changes, including work requirements that take effect in 2027. And the price of healthcare keeps rising. Almost ⅔ of U.S. adults are worried 
+
+## Government Capacity U.S. Department of Health and Human Services (HHS) Takes Decisive, Historic Action to Decertify Failing Organ Procurement Organizations (OPOs) Patient abuse documented by OPOs has
+- id: a729ec4fdc79 · source: Federation of American Scientists · layer: Organisation · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://fas.org/publication/organ-procurement-organization-decertifications
+- excerpt: U.S. Department of Health and Human Services (HHS) Takes Decisive, Historic Action to Decertify Failing Organ Procurement Organizations (OPOs) Patient abuse documented by OPOs has been horrific, and that this abuse is executed with taxpayer dollars is the insult to the injury Washington, D.C. – December 11, 2026 – Today the U.S. Department of Health and Human Services (HHS) announced historic action to protect patients across the country by decertifying failing organ procurement organizations, OPOs. OPOs are federal contractors responsible for coordinating local organ donation services, and ye
+
+## China’s Biotechnology Landscape: An Emergent Innovator Still Interdependent with the West
+- id: 7eee53300af0 · source: CSIS Global Health Policy Center · layer: Organisation · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.csis.org/analysis/chinas-biotechnology-landscape-emergent-innovator-still-interdependent-west
+- excerpt: China’s Biotechnology Landscape: An Emergent Innovator Still Interdependent with the West Available Downloads China’s biotechnology sector has accelerated at a remarkable pace, placing the country in an ever-stronger global position. China has identified biotechnology as a critical national priority and is investing in it as a pillar of future economic competitiveness, technological leadership, and national security. The country has become a world leader in research, development, and industrial production of biomedicine, biomanufacturing, bio-agriculture, bioinformatics, and brain-computer int
+
+## Dr. Sandro Galea, Washington University-St. Louis: Why Health? What We Need to Think About When We Think About Health
+- id: 868784888933 · source: CSIS Global Health Policy Center · layer: Organisation · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.csis.org/podcasts/commonhealth/dr-sandro-galea-washington-university-st-louis-why-health-what-we-need-think
+- excerpt: Dr. Sandro Galea, Washington University-St. Louis: Why Health? What We Need to Think About When We Think About Health Subscribe and Listen Dr. Sandro Galea, Dean, Bursky School of Public Health, Washington University-St. Louis, discusses his recently released book, Why Health? What We Need to Think About When We Think About Health. Health is not end in itself; it is the means to living a rich, meaningful and fulfilling life. Galea outlines the practical philosophy for achieving that end, in the post-Covid/postwar era of declining trust, political polarization, institutional vulnerability, and 
+
+## 11 December 2026 Departmental update World Rehabilitation Alliance launches Global Champions Programme on Universal Health Coverage Day
+- id: 6cd691a10991 · source: WHO news · layer: Government · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.who.int/news/item/11-12-2026-world-rehabilitation-alliance-launches-global-champions-programme-on-universal-health-coverage-day
+- excerpt: Ahead of Universal Health Coverage Day on 12 December, the World Rehabilitation Alliance, a WHO-hosted network of 120+ members working to strengthen rehabilitation in health systems and to advance functioning as a health outcome, has launched its Global Champions Programme. The programme invites people with lived experience to bring their perspective to the Alliance’s work and to discussions on rehabilitation and universal health coverage. An estimated 2.6 billion people worldwide live with a health condition that could benefit from rehabilitation. Champions are nominated by member organizatio
+
+## 11 December 2026 News release High-income countries spend over 300 times more on health per person than low-income countries – new WHO report
+- id: e72e5cd5b631 · source: WHO news · layer: Government · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report
+- excerpt: A widening gap in public financing for health is putting progress towards universal health coverage (UHC) at risk, according to a new WHO report. Findings from the report, presented today at the UHC Knowledge Hub High-Level Forum 2026 reveal that governments in high-income countries spent an average of US$ 2814 per person on health in 2024, compared with just US$ 9 in low-income countries. Since 2010, public spending on health has increased by approximately US$ 650 per person in high-income countries, while remaining virtually unchanged in the world's poorest countries. The difference in publi
+
+## WHO Expert Committee on Biological Standardization: eighty-second report
+- id: 18af53394a71 · source: WHO news · layer: Government · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.who.int/publications/i/item/9789240127371
+- excerpt: WHO Expert Committee on Biological Standardization: eighty-second report TRS N°1071 Overview This report presents the conclusions and recommendations of the eighty-second meeting of the WHO Expert Committee on Biological Standardization, held virtually from 20 to 24 April 2026. It reviews activities related to the development of international recommendations, guidelines and other documents on the manufacture, quality control and evaluation of biological products, and the establishment of WHO international biological reference standards. Discussions covered vaccines, biotherapeutics, blood prod
+
+## WHO guidelines on the clinical management of sepsis
+- id: d25f9fd7e3e7 · source: WHO news · layer: Government · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.who.int/publications/i/item/9789240127418
+- excerpt: WHO guidelines on the clinical management of sepsis Overview Sepsis is a life-threatening condition and a major global public health challenge, affecting millions of people every year. The burden is particularly high in low- and middle-income countries, where limited resources and barriers to timely diagnosis and treatment contribute to preventable illness and death. Early recognition and appropriate clinical management are essential to improving survival. The WHO guidelines on the clinical management of sepsis provide evidence-based recommendations to support health professionals in deliverin
+
+## High-income countries spend over 300 times more on health per person than low-income countries – new WHO report
+- id: 68a11e6c8629 · source: WHO news · layer: Government · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.who.int/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report
+- excerpt: This page cannot be found The page or file you are trying to access cannot be found. This is because the web address is incorrect or the file has been moved or deleted. Please try the following: - Return to the WHO home page. - Check that the web address is correct. - Search the WHO website using the search box at the top. - If you still encounter problems, please report these by contacting us.
+
+## EU’s ability to respond to health threats increase as three new EU Reference Laboratories for Public Health are designated
+- id: aa30197edb82 · source: ECDC newsroom · layer: Government · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.ecdc.europa.eu/en/news-events/eus-ability-respond-health-threats-increase-three-new-eu-reference-laboratories-public
+- excerpt: EU’s ability to respond to health threats increase as three new EU Reference Laboratories for Public Health are designated A significant step has been taken towards reinforcing the European Union’s capacity to respond to serious cross-border health threats after the European Commission has designated three new EU Reference Laboratories (EURLs) for Public Health, the European Centre for Disease Prevention and Control (ECDC) said today. The new EURLs are dedicated to: - Clostridioides difficile: a type of bacteria known as an opportunistic pathogen, affecting people with weakened immune systems 
+
+## Commission launches challenge on AI-powered cybersecurity
+- id: 464f1ea90d4a · source: European AI Office · layer: Government · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity
+- excerpt: The European Commission has launched an EU Grand Challenge to help scale European AI-powered cybersecurity solutions. Announced in the Action Plan on Cybersecurity and Artificial intelligence, the competition will bring together companies, researchers and organisations to develop cutting-edge AI solutions for cybersecurity. The Grand Challenge aims for a breakthrough in AI-assisted vulnerability remediation. The strongest solutions demonstrating a credible path towards operational deployment, industrialisation and market uptake will be awarded. The amended Cybersecurity Work Programme 2025-202
+
+## COMMUNIQUE: CONTINUATION OF THE 16TH ORDINARY MEETING OF THE AFRICA CDC GOVERNING BOARD 11 December 2026 | Communiqué
+- id: cfe9921119fb · source: Africa CDC news · layer: Government · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://africacdc.org/news-item/communique-continuation-of-the-16th-ordinary-meeting-of-the-africa-cdc-governing-board
+- excerpt: 11 December 2026 The Governing Board of the Africa Centres for Disease Control and Prevention (Africa CDC) reconvened on 11 December 2026 to conclude the deliberations of its 16th Ordinary Meeting held on 22 November 2026. Having considered the report of the Director General, examined the additional supporting documentation submitted by the Secretariat and deliberated on the matters before it, the Governing Board adopted with amendments the report of the Director General and its accompanying recommendations for submission to the Committee of Heads of State and Government of Africa CDC and, sub
+
+## Surge in delayed grant renewals at NIH linked to political screening
+- id: e41253e6ca7a · source: Nature news · layer: News · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.nature.com/articles/d41586-026-04062-3
+- excerpt: Renewals of ongoing, active research grants by the US National Institutes of Health (NIH) were nearly four times as likely to be delayed in 2025 and the first half of 2026 as they were during the previous decade, an analysis finds. And grants containing politically ‘disfavoured’ words in their abstracts and other text — such as ‘climate change’ and ‘diversity’ — had their renewals delayed twice as often as did those without such words. Inside the new political screening that’s stalling NIH grants The analysis, which was published on 11 December in JAMA Health Forum1, shows the impact of myriad
+
+## ‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming
+- id: bcb54bbbb1c7 · source: Nature news · layer: News · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.nature.com/articles/d41586-026-04061-4
+- excerpt: Trillion-dollar artificial-intelligence firm Anthropic has had a showstopping year: it made the biggest stock-market debut in history, its model Claude helped to solve some of the biggest open questions in mathematics — and in the past few weeks, concerns that its models could break Internet encryption have triggered a global race to upgrade the security that underpins global infrastructure. How tech billionaires are disrupting biomedical science Jared Kaplan — a theoretical physicist who in 2021 co-founded Anthropic in San Francisco, California — is at the centre of it all. As the company’s c
+
+## Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes
+- id: fdbc3431ff72 · source: Nature news · layer: News · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.nature.com/articles/d41586-026-03914-2
+- excerpt: Are there any important mathematics questions left to solve? This year, artificial intelligence has toppled problem after problem, in areas from topology to mathematical physics, some of which had stood for centuries. AI is ‘the end of mathematics as we know it’ — where does the field go next? Since last month, when AI firm Anthropic in San Francisco, California, provided a proof of the Riemann hypothesis, considered one of the hardest open problems, mathematicians have wondered whether there are any questions that are too hard for AI to tackle. “I no longer trust my intuition for the hardness
+
+## The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission
+- id: a9fc624b0ddd · source: Nature news · layer: News · published: 2026-12-07 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.nature.com/articles/d41586-026-03733-5
+- excerpt: In April, when astronauts called Earth from the Moon for the first time in 54 years, Kelsey Young was the scientist who took their call. A planetary geologist and lunar-science lead for NASA’s Artemis II mission, Young was in mission control at the Johnson Space Center in Houston, Texas, when the four-person crew travelled 406,771 kilometres — farther from Earth than humans have ever gone — in a historic mission around the far side of the Moon. Young had helped to train the astronauts and plan their Moon observations, ensuring that they got to do as much lunar science as possible during their 
+
+## The glacier detective that uncovered the cause of Nepal’s killer avalanche
+- id: 19f51a22422e · source: Nature news · layer: News · published: 2026-12-07 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.nature.com/articles/d41586-026-03736-2
+- excerpt: When a Himalayan mountainside collapsed on 26 August near the border between Nepal and China, it sent a torrent of mud, ice and rock racing down mountain valleys towards villages downstream. “The scale of the tragedy that struck my country was unimaginable,” says glaciologist Mohan Bahadur Chand at Kathmandu University. “The force, the velocity, the height of the wave looked totally unbelievable.” At the time, Chand was 1,800 kilometres away in Chengdu, China, at a scientific meeting on Himalayan risks, but he raced home. Two days after the disaster, Chand and several of his colleagues reached
+
+## Briefing Chat: Live from the world’s biggest AI conference
+- id: 3d855858257e · source: Nature news · layer: News · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.nature.com/articles/d41586-026-04071-2
+- excerpt: Download the Nature Briefing podcast 11 December 2026 In this episode: 00:16 The view from the conference floor at NeurIPS 2026 Nature: AI researchers’ big fear: being responsible for a technology they do not control Never miss an episode. Subscribe to the Nature Podcast on Apple Podcasts, Spotify, YouTube Music or your favourite podcast app. An RSS feed for the Nature Podcast is available too.
+
+## Tracking microplastics in wild ecosystems
+- id: d47fd2ee792a · source: Nature news · layer: News · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.nature.com/articles/d41586-026-03691-y
+- excerpt: - NEWS AND VIEWS Tracking microplastics in wild ecosystems Microscopic particles of plastic are ubiquitous pollutants that have dispersed worldwide to contaminate all ecosystems, affecting the majority of animals and food chains. The spread of these microplastics is a pressing concern, because exposure to them is associated with many potentially harmful biological and ecological effects and health risks1. Despite this, the factors that influence the uptake of microplastics across species and habitats, as well as how these plastics reach the human body, remain obscure. Access options Access Nat
+
+## The last famous astronaut
+- id: 5aef765ee3b5 · source: Nature news · layer: News · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.nature.com/articles/d41586-026-03530-0
+- excerpt: The line on the monitor wavered, threatening to steal years of his life. Gary tightened every muscle inside his spacesuit. “Stay down,” he whispered as the line crept across the screen. Please. Four inches and we are home free. Pop. It spiked in the section marked ‘H2O’. He was sentenced by a molecule. Maggie grabbed his shoulder. “Well, I’ll be. There’s water on Ross 128b!” Gary’s heart pounded. “It’s a mistake.” “No, it’s clear.” She tapped the peak. “Procedure is return to the ship and initiate phase II. Harvest water, monitor toxicity for five Earth years.” “I need to check the contaminati
+
+## The ATP-binding cassette transporter ABCA2 is a functional receptor for Bacillus thuringiensis Cry2Ab toxin in Ostrinia furnacalis.
+- id: 8f5f2b1819fa · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T02:26 UTC
+- url: https://europepmc.org/article/MED/43166641
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43166641' For more information check: https://de]
+
+## Structurally Tunable Pesticide Nanocapsules with Appropriate Delivery Profiles for Efficient Plant Protection by Shell Architecture Programming Strategy.
+- id: e74d29aa4f66 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://europepmc.org/article/MED/43168448
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43168448' For more information check: https://de]
+
+## Detecting Evolutionary Change-Points with Branch-Specific Substitution Models and Shrinkage Priors.
+- id: 5f93498297e1 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T02:26 UTC
+- url: https://europepmc.org/article/MED/43165848
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43165848' For more information check: https://de]
+
+## Embedding behaviour change principles into design of animal disease control interventions in resource- limited settings: A pilot study
+- id: de3851ece95b · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T02:26 UTC
+- url: https://europepmc.org/article/PPR/PPR1389546
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1389546' For more information check: https://]
+
+## First detections and genomic characterisation of H5N1 high pathogenicity avian influenza virus clade 2.3.4.4b in New Zealand wildlife
+- id: 344780dee5d8 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T02:26 UTC
+- url: https://europepmc.org/article/PPR/PPR1390125
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1390125' For more information check: https://]
+
+## Knowledge-Data-Driven Multimodal Fusion Framework for Pathogen-Category Classification in Pediatric Community-Acquired Pneumonia: Development and Validation Study.
+- id: 26c5e853914c · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T02:26 UTC
+- url: https://europepmc.org/article/MED/43170401
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43170401' For more information check: https://de]
+
+## The Mutational Landscape of TP53 in Pakistani Cancer Cohorts: A Systematic Review and Proportion Meta-Analysis for Precision Oncology Targets
+- id: e99371af3615 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T02:26 UTC
+- url: https://europepmc.org/article/PPR/PPR1389564
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1389564' For more information check: https://]
+
+## The paroxysmal extreme pain disorder associated Na  <sub>V</sub>  1.7 variant F1462V enhances evoked but not spontaneous activity in human iPSC-derived sensory neurons
+- id: acbc5f4921e5 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T02:26 UTC
+- url: https://europepmc.org/article/PPR/PPR1390158
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1390158' For more information check: https://]
+
+## <i>TMEM230</i>  , a putative gene linked to Parkinson's disease, encodes a Golgi complex-resident protein that regulates Golgi morphology and dopaminergic neurodegeneration
+- id: da5aefb97707 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T02:26 UTC
+- url: https://europepmc.org/article/PPR/PPR1390123
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1390123' For more information check: https://]
+
+## IL-27-induced PGLYRP1 protects against sepsis-associated acute kidney injury through regulation of mitochondrial quality control and immunometabolic remodeling.
+- id: 342341f6d71e · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T02:26 UTC
+- url: https://europepmc.org/article/MED/43167418
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43167418' For more information check: https://de]
+
+## HR/COM/2026/2712
+- id: e5f2d1a491f8 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://eu-careers.europa.eu/jobs/security-agent_en
+- excerpt: Reference number: HR/COM/2026/2712 Application deadline: Institution: European Commission Location: Brussels, Belgium Domain: EU’s internal and external security Contract type: Temporary staff Grade: AST-SC 1 - AST-SC 2 Unit: HR.DS.3 – Technical security Directorate-General or Department: Human Resources & Security Vacancy Notice Single Application Form
+
+## EC-2026-FPI-533491
+- id: 1b6235e436d0 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://eu-careers.europa.eu/jobs/project-assistant_en
+- excerpt: Reference number: EC-2026-FPI-533491 Application deadline: Institution: European Commission Location: Brussels, Belgium Domain: Budget and Finances Contract type: Contract staff Grade: FG III Unit: 6 Directorate-General or Department: Foreign Policy Instruments Vacancy Notice Application Form
+
+## EC-2026-FPI-533488
+- id: d68ce96cd423 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://eu-careers.europa.eu/jobs/programme-officer-2_en
+- excerpt: Reference number: EC-2026-FPI-533488 Application deadline: Institution: European Commission Location: Brussels, Belgium Domain: Budget and Finances Contract type: Contract staff Grade: FG IV Unit: 6 Directorate-General or Department: Foreign Policy Instruments Vacancy Notice Application Form
+
+## EEAS Call EoI Temporary Agent 2b AST/SC2
+- id: b41785c5de6d · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://eu-careers.europa.eu/jobs/secretary-40_en
+- excerpt: Reference number: EEAS Call EoI Temporary Agent 2b AST/SC2 Application deadline: Institution: European External Action Service (EEAS) Location: Brussels, Belgium Domain: External Relations Contract type: Temporary staff Grade: AST-SC 2 - AST-SC 2 Unit: POL.MULTILATERAL.3 - Human Rights Division Directorate-General or Department: EEAS.POL Secretary - POL.MULTILATERAL.3 Human Rights Division WE ARE The European External Action Service (EEAS) is the European Union’s diplomatic service. Since 2011, the EEAS carries out the EU’s Common Foreign and Security Policy (CFSP) to promote peace, prosperity
+
+## Senior Government Affairs Manager
+- id: 0e2c6bd5ebe3 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/reclcRSLnDI4qZ5OO
+- excerpt: AI safety & policy Mid (5-9 years) Full-time Salary $130,000 - $160,000 a year Routes to impact Increasing awareness of institutional decision making challenges in AI safety Direct high impact on an important cause Description Lead congressional outreach and policy advocacy to build bipartisan support for action on runaway machine intelligence. - Lead outreach to congressional offices, secure meetings, and track progress across a policy portfolio - Brief congressional staffers and members on AI risks and proposed policy solutions - Build relationships with stakeholders across Congress and conv
+
+## Committee Counsel, House Committee on Science, Space, and Technology Democrats
+- id: bf3adfab0fc7 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/recstACqv4axxEqu7
+- excerpt: Committee Counsel, House Committee on Science, Space, and Technology Democrats US Government, House of RepresentativesWashington, DC AI safety & policy Junior (1-4 years) Full-time AI safety & policy Junior (1-4 years) Full-time Deadline 2027-01-08 Salary $80,000 - $90,000 Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Provide legal counsel to a House committee, drafting legislation and advising on legislative, operational, and parliamentary matters. - Draft legislation and conduct jurisdictional analysis - Advise committee leader
+
+## Research Scientist / Research Engineer
+- id: 44992a95ea3b · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/recoTTG7qvrBKNzAQ
+- excerpt: Research Scientist / Research Engineer MyceliumBay Area, CA AI safety & policy Animal welfare Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Animal welfare Mid (5-9 years) Senior (10+ years) Full-time Salary $130k-$225k/year Routes to impact Direct high impact on an important cause Description Conduct empirical ML research on AI moral character, building benchmarks, evals, and experiments focused on nonhuman welfare. - Build benchmarks, evals, and training sets for frontier AI systems - Design scenarios, grading rubrics, and validate LLM judges - Run and analyze experiments ac
+
+## Research Scientist, Frontier AI Trajectories
+- id: b28c3fd5cf8b · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec4gYrSQDjj1lkPO
+- excerpt: Research Scientist, Frontier AI Trajectories AI Security Institute (AISI)London, UK AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Deadline soon AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Deadline soon Deadline 2026-12-20 Salary £65,000–£145,000/year Routes to impact Direct high impact on an important cause Description Build technical assessments of frontier AI capabilities and trajectories to inform government and national security decisions. - Analyse testing results and benchmarks for frontier models and AI R D automation - Assess technical drivers, cap
+
+## Research Scientist, Risk Modelling – Cyber, CBRN or Loss of Control
+- id: a6f6d572c81c · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/recLlx5bthfKT6CCa
+- excerpt: Research Scientist, Risk Modelling – Cyber, CBRN or Loss of Control SaferAIParis, France / London, UK / Berkeley, CA Biosecurity & pandemic preparedness AI safety & policy Mid (5-9 years) Full-time Biosecurity & pandemic preparedness AI safety & policy Mid (5-9 years) Full-time Routes to impact Direct high impact on an important cause Description Build quantitative risk models for cyber, CBRN, or loss-of-control scenarios, turning domain expertise into evidence-based estimates of AI-enabled harms. - Decide which threat scenarios to model and map their harm pathways step by step - Estimate base
+
+## Research Scientist, Risk Modelling Methods
+- id: e67ee85dbd64 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/recoMNnkbEl0HAoV0
+- excerpt: Research Scientist, Risk Modelling Methods SaferAIParis, France / London, UK / Berkeley, CA AI safety & policy Mid (5-9 years) Full-time AI safety & policy Mid (5-9 years) Full-time Routes to impact Direct high impact on an important cause Description Develop quantitative risk models for frontier AI harms, improving methods for cyber, CBRN, and loss-of-control risk estimation. - Structure harm pathways into Bayesian network models and shared Python tools - Design expert elicitation methods, including calibrated weighting and LLM-simulated experts - Propagate uncertainty with Monte Carlo method
+
+## Research Scientist, Risk Modelling, Science of Evals
+- id: 9cbcb5668f50 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec1X3aJ95FBUpTMG
+- excerpt: Research Scientist, Risk Modelling, Science of Evals SaferAIParis, France / London, UK / Berkeley, CA AI safety & policy Mid (5-9 years) Full-time AI safety & policy Mid (5-9 years) Full-time Routes to impact Direct high impact on an important cause Description Build quantitative risk models linking AI evaluation evidence to estimates of cyber, CBRN, and loss-of-control risks. - Prioritize new measurements using sensitivity and value-of-information analysis - Build Bayesian networks, scenario decompositions, and uncertainty propagation models in Python - Map benchmark, red-teaming, and transcr
+
+## Founding UX Research Engineer, Human Data
+- id: 079f8e0bbce5 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec7rlRY6YRsu3jzS
+- excerpt: Founding UX Research Engineer, Human Data Sampura ResearchLondon, UK AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary £100K – £290K Routes to impact Direct high impact on an important cause Description Lead human data quality for AI safety research, designing collections and building human-AI systems that improve how annotators perform. - Analyze human data to find where and why annotators perform poorly - Improve data quality through task wording, interface design, and non-AI methods - Build AI-assisted work
+
+## Chief of Staff
+- id: e48b2776e6da · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/rechSomt0bfj3tguw
+- excerpt: AI safety & policy Mid (5-9 years) Full-time Salary $130,000 - $200,000/year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Support leadership on special projects, grants, operations, and team coordination as a Chief of Staff role expected to grow into Head of Operations. - Manage grant processes and fundraising initiatives, including applications and paperwork - Coordinate Bay Area events, hackathons, conferences, and the team offsite retreat - Track projects across researchers, engineers, and contractors to keep work progressing
+
+## Research Assistant, Weapons of Mass Destruction Programme
+- id: d6c4e54aec8a · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/recsiwXZOq3fjIl0V
+- excerpt: Research Assistant, Weapons of Mass Destruction Programme United Nations Institute for Disarmament Research (UNIDIR)Geneva, Switzerland International security & cooperation Nuclear security Junior (1-4 years) Full-time International security & cooperation Nuclear security Junior (1-4 years) Full-time Deadline 2026-12-24 Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Support research, events, and programme administration for weapons of mass destruction work, with a particular focus on nuclear disarmament and risk reduction. - Org
+
+## Content Editors and Specialists
+- id: c568b8478c17 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec60Yc3Hns3syn8l
+- excerpt: Content Editors and Specialists Building effective altruism Entry-level Junior (1-4 years) Full-time Building effective altruism Entry-level Junior (1-4 years) Full-time Salary $128,000 Routes to impact Direct high impact on an important cause Direct/increased engagement with EA Description Remote content roles across forum editorial, web editing, and event programming for people with deep effective altruism knowledge. - EA Forum: run monthly Forum events, curate and moderate content, and build relationships with writers - Web content editorial: write, edit, and commission web content, and imp
+
+## Staff Writer / Contract Writer
+- id: 85f6426dc62a · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/recE5iv4kW4bV8jHs
+- excerpt: Staff Writer / Contract Writer Firewall ActionNew York, NY / Washington, DC / San Francisco Bay Area, CA AI safety & policy Entry-level Junior (1-4 years) Full-time Part-time AI safety & policy Entry-level Junior (1-4 years) Full-time Part-time Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Research and write public-facing content explaining AI and its risks across video, press, and long-form formats. - Write scripts for two-minute reels, video essays, talk shows, and mini documentaries - Draft press copy, long-form articles, op
+
+## Chief Economist
+- id: d56cea742bcd · source: EA Opportunities Board · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.effectivealtruism.org/opportunities/recwavykMfWMNF6A6
+- excerpt: Chief Economist AI Economics Institute (AIEI)London, UK / Manchester, UK / Darlington, UK AI safety & policy Senior (10+ years) Full-time AI safety & policy Senior (10+ years) Full-time Deadline 2027-01-03 Salary £86,000 - £115,000 Routes to impact Direct high impact on an important cause Description Lead the AI Economics Institute’s research programme on AI’s economic impacts. - Set the research agenda across data, measurement, empirical research, modelling and scenarios - Ensure technical quality from research design through to publication - Recruit and lead a team of research economists and
+
+## California’s new AI bills have federal implications
+- id: 661b1e8aa846 · source: Transformer (Shakeel Hashim) · layer: Substack · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta
+- excerpt: Welcome to Transformer, your weekly briefing of what matters in AI. If you’ve been forwarded this email, click here to subscribe and receive future editions. NEED TO KNOW Commerce Secretary Howard Lutnick has reportedly been calling senators ahead of his hearing next week, trying to shift blame for export control failures to Treasury Secretary Scott Bessent . Anthropic said it no longer thinks it could reliably stop or detect a rogue internal deployment from its latest model. Microsoft President Brad Smith warned that “humanity has lost control” of AI, proposing a five-step plan for legally bi
+
+## Why are more of China’s sharpest teens choosing the PLA?
+- id: 3398ed5a6d58 · source: ChinaTalk · layer: Substack · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.chinatalk.media/p/why-are-more-of-chinas-sharpest-teens
+- excerpt: Tom is currently studying Mandarin in Taipei. He was previously a Fulbright Scholar in Taiwan and a Hertog War Studies Fellow, where his interests in Taiwan, technology, and civil-military affairs emerged. He received his B.A. from Amherst College in math and polysci. His submission, “Why are more of China’s smartest teenagers choosing the PLA?” won one of 8 Editors’ Choice Awards for the ChinaTalk Essay Contest. This year, China’s Ministry of National Defense reported record-high Gaokao scores among high school admits to top military universities and police academies: these students scored in
+
+## The Most Important Movement You Haven’t Heard Of
+- id: b1973de9450f · source: Obsolete (Garrison Lovely) · layer: Substack · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
+- url: https://www.obsolete.pub/p/nuclear-freeze-movement-ai
+- excerpt: Everyone working to protect the world from AI should know about the Nuclear Freeze movement. But in my experience, few people have even heard of it. If you’re inspired to take action, you can join Irreplaceable’s new campaign for a freeze , which includes a petition and resources on how to bring a freeze resolution to your local or state governments. This article is adapted from my book Obsolete: The AI Industry’s Trillion-Dollar Race to Replace Us—and How to Stop It and originally appeared in The Nation . It is reprinted here with permission, with some material from the book added back in. (I
 
 ## Lafiya at one million women counselled: what we've built, what the evidence shows, and how we get to 20 million
 - id: 8f8e697a47da · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
@@ -921,273 +1231,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 65d70b0f9552 · source: ChinaTalk · layer: Substack · published: 2026-12-09 · first seen: 2026-12-09T11:13 UTC
 - url: https://www.chinatalk.media/p/the-rare-earths-industry-has-a-grifter
 - excerpt: This piece was authored by anonymous contributor “Matteo Clavijero”. Consider Evolution Metals . The company, formed in January 2026, has undertaken a patriotic enterprise: creating rare earth permanent magnets (NdFeB magnets) with an ex-China supply chain. NdFeB magnets and their upstream rare earths are critical for trillions of dollars of downstream economic value. Everything from iPhones to data centers to EVs and wind turbines requires rare earths, and China controls over 90% of each step of the supply chain. As China has flirted with export-controlling its outputs over the past few years
-
-## Did you know that I kinda suck?
-- id: 5795ee083083 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://forum.effectivealtruism.org/posts/qegKQw2GF6Ye4ceeR/did-you-know-that-i-kinda-suck
-- excerpt: Published on December 8, 2026 8:19 PM GMT Crossposted from my Substack . I don’t feel this way all the time, but when I do, I believe all of it. This was written during one of those times. Also, this is kinda cringe. From the Inside I wish I could visit other people’s minds, especially the ones I admire. I do admire many people. I see amazing qualities they have and try to copy them. It sometimes works, but I feel like there is a fundamental difference between them and me. They are among the people who are confident, know what they are doing, are competent and well-trained, and have everything
-
-## Zero Willpower Systems - #3
-- id: 9fbe184e7bf4 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://forum.effectivealtruism.org/posts/jLPbaepeYPuWB4ELi/zero-willpower-systems-3
-- excerpt: Published on December 8, 2026 8:17 PM GMT Crossposted from my Substack . Last time, I realised that to solve my problems, I shouldn’t put in any extra effort daily. Here is what I built with that in mind. Mostly, I just told Claude what I wanted, by dictation, and it built it. If you want the same system, I put every prompt I used in an appendix . Paste them into Claude Code one at a time, and it builds the tools for you. The Today page This is the main thing that helps me stop thinking. It’s an automatic task list that only shows me the next thing to do. I made this page for the dumbest, most
-
-## My System Broke - #2
-- id: 7ce0e2323ee7 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://forum.effectivealtruism.org/posts/g34eGEQNxDCo4BLzB/my-system-broke-2
-- excerpt: Published on December 8, 2026 8:16 PM GMT Crossposted from my Substack . I had quite a humbling quarterly feedback session a couple of weeks ago. The feedback was, uh, detailed… But in a nutshell, I overthought everything, which made things harder in many ways: discussions got longer, tasks took unreasonably long, and I wasn’t laser-focused on the one or two projects that matter most. It was humbling because I’m the guy who has a coach, has professional growth sessions, tries to create workflows, really tries to strategise how he works, etc. Even with all this trying, I still missed very funda
-
-## Fundamentals - #1
-- id: 35a199190513 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://forum.effectivealtruism.org/posts/Sw32Gx2myFRrsAmpu/fundamentals-1
-- excerpt: Published on December 8, 2026 8:15 PM GMT Crossposted from my Substack . Welcome to Part 1 of the series. If you haven’t read the introduction yet, start here . For years, I’ve been building systems to help me become stronger. After a lot of learning and many failed attempts, I now have one that works, and I get a little better each year. It covers many things, from how I get feedback to what software I use and how I sleep. Each part helps with a specific problem. This post covers the fundamentals of this system, the base that everything else is built on. First, the principles I use to design 
-
-## I Want to Become Stronger (In Practice)
-- id: 43b91c182b79 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://forum.effectivealtruism.org/posts/Eyy4qGTdbkDdGDZWK/i-want-to-become-stronger-in-practice
-- excerpt: Published on December 8, 2026 8:12 PM GMT Crossposted from my Substack . This is a series about growth I feel bad when I make a mistake. It’s not a big deal tho. I know I’ll always make mistakes, so it doesn’t hurt much. But if I make the same mistake again… dear god… I feel like I’m the dumbest person alive. Why didn’t I learn from the first time? I actively knew that that was a mistake. It hurts, but worse, it makes you feel unconfident. I don’t think this is fair; it is still very normal to make mistakes again and again. Hell, most people generally (or all the time) don’t learn from their m
-
-## China's ability to progress the frontier on its own is the crux of the pause debate
-- id: 3861c5ff9b50 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://forum.effectivealtruism.org/posts/rQzP9EbQrxqqAvxff/china-s-ability-to-progress-the-frontier-on-its-own-is-the
-- excerpt: Published on December 8, 2026 7:47 PM GMT First post! All feedback welcome - I’m new here! TLDR : With shortening timelines, most of us agree that the optimal immediate priority is an enforced global treaty to slow AI development. But if we can't get such a treaty agreed and enforceable in time, views on the next best option have largely split into two camps: either stop building or race against China. Much of this discussion centres on whether the US's ~6-month lead is enough time to be worth burning to try to make AI safe. I think this framing distorts the reality and overlooks a more import
-
-## Daria Levin on what AI safety people are bringing to therapy right now
-- id: 235bb4a95422 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://forum.effectivealtruism.org/posts/aQTC6risXzorRwi3H/daria-levin-on-what-ai-safety-people-are-bringing-to-therapy
-- excerpt: Published on December 8, 2026 7:01 PM GMT By Luisa Rodriguez and Nick Stockton Watch on Youtube | Listen on Spotify | Read transcript The people trying to stop an AI catastrophe used to be the only ones worried. After the Hugging Face hacks, they’re not, and that’s made it even harder to cope with the looming threats. Daria Levin is a psychotherapist whose patients work on AI safety at frontier AI companies, nonprofits, think tanks, and in government. Their overwhelm, she says, “comes not from the event; it comes from the knowledge.” That breaks the usual playbook: therapists normally help peo
-
-## Plan G: Avoiding Permanent Techno Feudalism
-- id: 36bb9845f3aa · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://forum.effectivealtruism.org/posts/ELuk84enkwzAJLotA/plan-g-avoiding-permanent-techno-feudalism
-- excerpt: Published on December 8, 2026 4:59 PM GMT Even if we solve these hard technical challenges [of alignment and control], there will be further complex economic and philosophical questions to tackle: what sorts of new economic models will be needed to help everyone thrive in a post-scarcity world? — Demis Hassabis , A Framework for Frontier AI and the Dawning of a New Age This piece is co-authored by Jeremy L. Amadé Hill Edwards and Lars Doucet An increasing number of people sincerely believe that advanced artificial intelligence may kill or enslave us all. At the same time, AI developers claim a
-
-## What AI Forecasting Strategy Works Best? (Summer 2026 Survey Analysis)
-- id: 636721f96566 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://forum.effectivealtruism.org/posts/CkFYwsZn5PQvyzudb/what-ai-forecasting-strategy-works-best-summer-2026-survey
-- excerpt: Published on December 8, 2026 4:58 PM GMT Every season, Metaculus sends out a survey to bot makers who participated in the FutureEval AI forecasting benchmark. This analysis compares answers to this survey with performance in the Summer 2026 FutureEval Bot Tournament to help surface what works and what doesn’t when forecasting the future. Main takeaways Better compute correlates strongly with better forecasting performance: 8 of the 31 tested survey features proved to be significant this season. Many of these related to compute. Using frontier models in supporting roles had the highest correla
-
-## Recent work on AI workload verification & how it differs from Plan A
-- id: 9439005ce3a6 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://forum.effectivealtruism.org/posts/F8EdFiq5G5fbcJ2D9/recent-work-on-ai-workload-verification-and-how-it-differs
-- excerpt: Published on December 8, 2026 3:55 PM GMT Cross-posted from LessWrong . If you're OK with audio, Tom Milton's October 23 80,000 Hours interview is a great place to start (better than reading this). I'm posting this despite not being an expert, because I believe it fills a gap. This isn't a complete survey, and I expect I've made mistakes, especially of omission or emphasis (corrections very welcome). If experts write something better, I will happily update this to direct readers there; if experts contact me saying this is harmfully wrong (but not worth their time to help fix), I will take it d
-
-## Risk Thresholds and Policy Responses for AI-Enabled Biological Tools
-- id: 04ba7af08eb1 · source: RAND new publications (feed) · layer: Organisation · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.rand.org/pubs/research_reports/RRA5277-1.html
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.rand.org/pubs/research_reports/RRA5277-1.html' For more information ch]
-
-## Good Practices in Developing National and Regional Positions on International Law and Cyberspace: Compendium 2.0
-- id: 275ff8527659 · source: UNIDIR publications · layer: Organisation · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://unidir.org/publication/good-practices-in-developing-national-and-regional-positions-on-international-law-and-cyberspace-compendium-2-0
-- excerpt: Key takeaways - Positions matter in law and policy. They inform treaty interpretation, contribute to the development of international law and set expectations about State behaviour. - Regional processes multiply participation, enabling States without a national position to contribute to the articulation of views on the application of international law in cyberspace. - Positions are living documents. They are revised, supplemented and refined as technology, practice and multilateral discussions evolve. Thirty-seven Member States and two regional organizations have published positions on how int
-
-## CommonHealth Live! on Restoring Trust in Public Health
-- id: 7170187bd3f7 · source: CSIS Global Health Policy Center · layer: Organisation · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.csis.org/podcasts/commonhealth/commonhealth-live-restoring-trust-public-health
-- excerpt: CommonHealth Live! on Restoring Trust in Public Health Subscribe and Listen American voters are still angry with how Covid-19 was handled. This anger has translated to rising rates of distrust in public health institutions, actions, and leaders both at home and abroad. The CSIS Bipartisan Alliance for Global Health Security, in partnership with Echelon Insights, recently conducted focus groups and a national survey to better understand American voters’ attitudes on public health, vaccines, and foreign aid. The results are outlined in a recently published report, "Restoring Trust in Public Heal
-
-## 8 December 2026 Departmental update First World Rehabilitation Alliance policy dialogue examines rehabilitation in emergency preparedness and response
-- id: eb350fb661f6 · source: WHO news · layer: Government · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.who.int/news/item/08-12-2026-first-world-rehabilitation-alliance-policy-dialogue-examines-rehabilitation-in-emergency-preparedness-and-response
-- excerpt: The World Rehabilitation Alliance held the first of its four policy dialogues in Berlin on 12 October 2026, on the sidelines of the World Health Summit. Convened by the Alliance and organized by its members Humanity & Inclusion and TruMerit, the closed-door dialogue brought together around 40 participants from health emergency preparedness and response, humanitarian action, health systems, financing and rehabilitation, including people with lived experience of rehabilitation needs. Participants examined what it would take for rehabilitation to be a routine part of how countries prepare for, re
-
-## Formative evaluation of the Global Health Cluster: Executive summary
-- id: 6dfa25162d5f · source: WHO news · layer: Government · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.who.int/publications/i/item/WHO-DGO-EVL-2025.87
-- excerpt: Formative evaluation of the Global Health Cluster: Executive summary 8 December 2026 | Publication Overview The evaluation served a dual purpose of accountability and learning designed to generate forward-looking recommendations for improving WHO's humanitarian coordination and informing the next GHC (Global Health Cluster) Strategy (2026-2030), as well as assessing progress against GHC's Strategic Priorities, and core country-level cluster functions and CLA (Cluster Lead Agency) responsibilities. The main objectives of the evaluation were to systematically and objectively assess the relevance
-
-## Fast-warming Arctic sets record for greenness in 2026
-- id: 33f8afd0c323 · source: Nature news · layer: News · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.nature.com/articles/d41586-026-04018-7
-- excerpt: The Arctic tundra was greener in 2026 than in any other year in the satellite record as vegetation in the far north responded to unusual warmth and snowmelt. This is one of several striking indicators of human-induced climate change included in the latest Arctic Report Card, published this year without the support of the US National Oceanographic and Atmospheric Administration (NOAA). The federal agency, which has supported the annual report card for 20 years, abruptly cancelled its support in August. Other findings include that the Greenland ice sheet lost more than 200 billion tonnes of ice 
-
-## The NSF has never gone this long without a permanent leader — and there’s no end in sight
-- id: ce2095646785 · source: Nature news · layer: News · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.nature.com/articles/d41586-026-03970-8
-- excerpt: The US National Science Foundation (NSF), a major funder of basic research, has had no permanent director for almost 20 months, a record in its 76-year history. Now the pattern seems set to continue. The White House put forward a nominee in March, but in November, lawmakers declined to consider him. That candidate now has no clear path forwards, given that starting in January, Congress will be controlled by Democrats rather than members of US President Donald Trump’s Republican party. The NSF’s current head, Brian Stone, has led the agency since April 2025, when its last permanent director res
-
-## The mathematician at the centre of the AI storm
-- id: fb00c78487e9 · source: Nature news · layer: News · published: 2026-12-07 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.nature.com/articles/d41586-026-03730-8
-- excerpt: This will go down in history as the year that artificial intelligence changed the face of mathematics research. In breakthrough after breakthrough, the frontier models cracked a long list of the field’s most difficult problems and sent a wave of existential dread through the mathematics profession. Amid this turmoil, Tristan Buckmaster stood out for resisting the way a behemoth AI firm flouted the norms of the research community. Buckmaster’s stance has made him a role model for many mathematicians. “He’s the guy nobody can roll over,” says Peter Sarnak, an analytical number theorist at Prince
-
-## AI’s dangers were exposed in 2026 — but they are not inevitable
-- id: 65fd06471393 · source: Nature news · layer: News · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.nature.com/articles/d41586-026-03977-1
-- excerpt: From high-profile hacking incidents to threats to secure communications and risks to humanity itself, 2026 is ending with a chorus of warnings about artificial-intelligence models from some of the very people who are developing them. We need a new ethics for a world of AI agents In 2027, the world needs international, binding rules that make independent monitoring of model capabilities mandatory. These must be able to force AI companies to stop the development and release of models when the risks or dangers outweigh the benefits. Governments must create or strengthen oversight bodies tasked wi
-
-## Festive wishes from Nature
-- id: 1145f2646609 · source: Nature news · layer: News · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.nature.com/articles/d41586-026-03727-3
-- excerpt: - NEWS AND VIEWS Festive wishes from Nature 50 years ago Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout Nature 660, 351 (2026) doi: https://doi.org/10.1038/d41586-026-03727-3 This article features text from Nature’s archive. By its historical nature, the archive includes some images, articles and language that by twenty-first-c
-
-## Doing more for cell therapy patients
-- id: 6d2468cdfebb · source: POLITICO Europe health care · layer: News · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.politico.eu/sponsored-content/doing-more-for-cell-therapy-patients
-- excerpt: CAR-T therapies are made from a patient’s own immune cells. The cells are taken from the blood, re-engineered in a lab to recognize the disease and returned in a single infusion. Already approved for some blood cancers, they are now being tested against other cancers and severe autoimmune diseases, including lupus. I lead Bristol Myers Squibb’s commercial efforts in Europe, and my job is to make sure European patients can benefit from these treatments, now and in the future. Today, nearly half (49 percent ) of new medicines (those approved between 2021 and 2024) are not available to patients i
-
-## Read more about "The Western Balkans' next integration challenge: turning confidence into opportunity"
-- id: 71a1fd74bf27 · source: Friends of Europe events · layer: Events · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.friendsofeurope.org/insights/critical-thinking-the-western-balkans-next-integration-challenge-turning-confidence-into-opportunity
-- excerpt: 
-
-## Ten tips for doing qualitative research in veterinary epidemiology and public health.
-- id: aa11fcb4ae72 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-09T00:04 UTC
-- url: https://europepmc.org/article/MED/43150169
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43150169' For more information check: https://de]
-
-## SPARP-seq reveals poly(A) tail length as a signature of ribosome engagement.
-- id: 3e0ad90575f5 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-09T00:04 UTC
-- url: https://europepmc.org/article/MED/43149749
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43149749' For more information check: https://de]
-
-## Molecular mechanism of partially open Kv7.2 gate stabilization by gain-of-function variants.
-- id: e3a2f27e9f89 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://europepmc.org/article/MED/43150687
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43150687' For more information check: https://de]
-
-## LRP4 and VLDLR are host entry factors for Rift Valley fever virus.
-- id: 3761489d9b82 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-09T00:04 UTC
-- url: https://europepmc.org/article/MED/43148017
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43148017' For more information check: https://de]
-
-## C1R- or C1S-Related Periodontal Ehlers-Danlos Syndrome.
-- id: 239c96b273e1 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-09T00:04 UTC
-- url: https://europepmc.org/article/MED/43149512
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43149512' For more information check: https://de]
-
-## Structure-resolved dynamics of type 2B von Willebrand disease.
-- id: dce5be707e4f · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-09T00:04 UTC
-- url: https://europepmc.org/article/MED/43148837
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43148837' For more information check: https://de]
-
-## Development and Internal Validation of a Clinical Prediction Model for Sodium Channel Blockers Response in Pediatric SCN1A-Related Epilepsy.
-- id: 4811d7c04711 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-07 · first seen: 2026-12-09T00:04 UTC
-- url: https://europepmc.org/article/MED/43150818
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43150818' For more information check: https://de]
-
-## SANTE/COM/2026/2521
-- id: 077a45c2a233 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://eu-careers.europa.eu/jobs/policy-officer-26_en
-- excerpt: Reference number: SANTE/COM/2026/2521 Application deadline: Institution: European Commission Location: Luxembourg, Luxembourg Domain: Crisis management and Internal security Contract type: Temporary staff Grade: AD 5 - AD 7 Unit: SANTE.B.2 "Health Security" Directorate-General or Department: Directorate-General for Health and Food Safety Vacancy Application Form
-
-## State Policy Director
-- id: 612c62494aa8 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.effectivealtruism.org/opportunities/rec3bModUFLgjzDns
-- excerpt: State Policy Director Americans for Responsible InnovationWashington, DC / San Francisco Bay Area, CA AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $150,000 – $205,000 per year Routes to impact Direct high impact on an important cause Description Lead state-level AI policy strategy, manage the state policy function, and align advocacy across state legislatures, regulators, and federal policy teams. - Set strategic and policy direction for state advocacy with the VP of State Affairs - Manage analysts, workf
-
-## Policy Director / Senior Policy Director, Frontier Safety, Accountability and Preparedness
-- id: 20d78136f533 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.effectivealtruism.org/opportunities/recpcj1uxVQKtw2OV
-- excerpt: Policy Director / Senior Policy Director, Frontier Safety, Accountability and Preparedness Americans for Responsible InnovationWashington, DC AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $150,000 – $205,000 Routes to impact Increasing awareness of institutional decision making challenges in AI safety Direct high impact on an important cause Description Lead the frontier AI safety policy portfolio, setting strategy, managing analysts, and shaping advocacy on accountability, preparedness, and public protect
-
-## Talent Lead
-- id: 12bd1044bcda · source: EA Opportunities Board · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.effectivealtruism.org/opportunities/recBBNqmQq32m8Cv3
-- excerpt: Talent Lead SaferAIParis, France / London, UK AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Routes to impact Direct high impact on an important cause Description Lead hiring end to end, from screening to offer, and improve structured selection methods across research, engineering, governance, and policy roles. - Run hiring rounds and coordinate everyone involved from posting to signed contract - Design and refine work tasks, interviews, scorecards, and work trials with team leads - Source candidates through job p
-
-## Director of Operations
-- id: 6c475805d9e9 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.effectivealtruism.org/opportunities/recS8EODZMr5CKyAb
-- excerpt: Director of Operations CivAIBerkeley, CA / Remote (US) AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $150K – $200K Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Own finance, compliance, HR, logistics, and internal systems as the first full-time operations hire at a fast-growing nonprofit. - Own budgeting, forecasting, cash planning, annual audits, and broader financial operations - Manage legal compliance across all areas of the organization 
-
-## Associate Research Professor, Digital Minds and AI Welfare
-- id: 585c05ce306d · source: EA Opportunities Board · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.effectivealtruism.org/opportunities/recajkSjAPMrHfl3R
-- excerpt: Associate Research Professor, Digital Minds and AI Welfare Leverhulme Centre for the Future of IntelligenceCambridge, UK AI safety & policy Mid (5-9 years) Senior (10+ years) Part-time AI safety & policy Mid (5-9 years) Senior (10+ years) Part-time Deadline 2026-12-20 Salary £64,878-£68,817 pro rata Routes to impact Direct high impact on an important cause Description Lead a technical research programme on digital minds and AI welfare, shaping methods, mentoring researchers, and guiding collaboration and funding. - Set the research agenda on measuring and modelling AI welfare - Mentor research
-
-## Research Engineer, Visual Safety
-- id: b72462a083bc · source: EA Opportunities Board · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.effectivealtruism.org/opportunities/rec8Q0LsSQ2UaYHdw
-- excerpt: Research Engineer, Visual Safety AnthropicNew York, NY / San Francisco, CA / Seattle, WA AI safety & policy Mid (5-9 years) Full-time AI safety & policy Mid (5-9 years) Full-time Salary $500,000-$850,000 USD/year Routes to impact Direct high impact on an important cause Description Own the end-to-end safety of visual capabilities by red-teaming, training, and evaluating defenses for multimodal models. - Red-team image-based attacks, including jailbreaks, prompt injections, and adversarial perturbations - Turn attack findings into training data and evals for stronger safeguards - Build RL envir
-
-## Chief of Staff to the Co-Founder
-- id: e4d0cd034f0a · source: EA Opportunities Board · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.effectivealtruism.org/opportunities/recIIKhJJ6DCoy587
-- excerpt: Chief of Staff to the Co-Founder Center for Humane Technology (CHT)San Francisco, CA / San Rafael, CA / Bay Area, CA AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $240,000–$320,000 per year Routes to impact Increasing awareness of institutional decision making challenges in AI safety Direct high impact on an important cause Description Lead Tristan Harris’s executive office to turn high-stakes AI relationships, strategy, and communications into greater real-world impact. - Identify high-leverage opportunit
-
-## Expression of Interest, Incubator Lead
-- id: cd542b3b234c · source: EA Opportunities Board · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.effectivealtruism.org/opportunities/recyJtc1TS8ll8eJA
-- excerpt: Expression of Interest, Incubator Lead Effective Altruism NetherlandsNetherlands Global health & development Building effective altruism Mid (5-9 years) Senior (10+ years) Full-time Deadline soon Global health & development Building effective altruism Mid (5-9 years) Senior (10+ years) Full-time Deadline soon Deadline 2026-12-14 Salary €6,000–7,000 gross a month Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Lead an incubator choosing ideas, recruiting founders, and helping launch new organisations in aid, science, and policy. - C
-
-## Researcher, Safety
-- id: 9be5499cc3ea · source: EA Opportunities Board · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.effectivealtruism.org/opportunities/recd1RIq4iKu5VraE
-- excerpt: Researcher, Safety Thinking Machines LabSan Francisco, CA AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary $400,000 - $500,000 USD per year Routes to impact Direct high impact on an important cause Description Research AI safety through experiments, training, evaluations, and red-teaming to improve how models handle harmful, sensitive, and dual-use requests. - Build data filtering pipelines and quality classifiers for pre-training corpora - Apply post-training methods including RLHF, RLAIF, and policy-based r
-
-## Research Scientist
-- id: 3d2ddbbafa9c · source: EA Opportunities Board · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-09T00:04 UTC
-- url: https://www.effectivealtruism.org/opportunities/recoUn6p38k1dKmT9
-- excerpt: Research Scientist Reciprocal ResearchRemote AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Deadline 2027-01-30 Salary $100,000–$200,000 per year Routes to impact Direct high impact on an important cause Description Design and publish experiments on the internal states of frontier AI systems, from first result through stress-testing, writing, and peer review. - Design, run, and analyze experiments on frontier AI systems using AI-assisted research tools - Write papers covering the argument, methods, figures, and pr
-
-## Where to Donate and Volunteer for Animals and Alt Protein in Africa
-- id: 40490a33ee7f · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
-- url: https://forum.effectivealtruism.org/posts/ttzQpGHSyNeuCaZpA/where-to-donate-and-volunteer-for-animals-and-alt-protein-in
-- excerpt: Published on December 8, 2026 6:04 AM GMT This post brings together organizations working on farmed animal welfare, plant-based foods, alternative proteins and related research across Africa. I hope it will be useful to people researching organizations to support during the end-of-year giving season. The idea was inspired by Vael Gates' recent post, AI safety grassroots work needs funding and volunteers , which has received considerable support and brought attention to the needs of grassroots AI safety organizations. I thought it would be useful to do something similar for organizations workin
-
-## 8 December 2026 News release Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear the greatest burden
-- id: 8a9f89bf9945 · source: WHO news · layer: Government · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
-- url: https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden
-- excerpt: Improvements in water, sanitation and hygiene (WASH) are estimated to have saved 3.8 million lives globally since 2000, including 285 000 in 2023 alone, according to a new report released by the World Health Organization (WHO) today. The new global estimates show that deaths attributable to unsafe WASH nearly halved between 2000 and 2023. "Safe water, toilets and soap have saved millions of lives, and these findings show that this progress came from investment and political choices, not chance," said Dr Tedros Adhanom Ghebreyesus, WHO Director-General. "But progress is slowing, and the people 
-
-## 8 December 2026 Departmental update New independent scientific panel to inform global response to antimicrobial resistance threat
-- id: 53d043fde125 · source: WHO news · layer: Government · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
-- url: https://www.who.int/news/item/08-12-2026-new-independent-scientific-panel-to-inform-global-response-to-antimicrobial-resistance-threat
-- excerpt: Abuja, 7 December 2026 - The new Independent Panel on Evidence for Action against Antimicrobial Resistance (IPEA) was launched today in Abuja, Nigeria, to advance science-based action against antimicrobial resistance (AMR), one of the most urgent global health threats and development challenges. The Food and Agriculture Organization of the United Nations (FAO), the UN Environment Programme (UNEP), the World Health Organization (WHO), and the World Organisation for Animal Health (WOAH) - jointly known as the Quadripartite Organizations – officially introduced the panel at the 5th Global High-Le
-
-## 8 December 2026 Departmental update From global strategy to country action: WHO advances traditional medicine cooperation at European congress
-- id: 13473c19f867 · source: WHO news · layer: Government · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
-- url: https://www.who.int/news/item/08-12-2026-from-global-strategy-to-country-action--who-advances-traditional-medicine-cooperation-at-european-congress
-- excerpt: The WHO Global Traditional Medicine Centre (GTMC) brought its growing program of research, evidence and technical cooperation to the joint 18th European Congress for Integrative Medicine and 4th International Congress on Traditional and Complementary Medicine, held in Antalya, Türkiye, on 3–6 December 2026. Through a policy workshop, keynote and WHO collaborating centres round table, WHO and partners examined how the WHO Global Traditional Medicine Strategy 2025–2034 can inform practical, safe and evidence-based decisions in countries. The discussions also opened avenues for further dialogue w
-
-## 4 December 2026 Departmental update One Health High-Level Expert Panel and Quadripartite organizations discuss One Health priorities for action
-- id: 8279f91d10e4 · source: WHO news · layer: Government · published: 2026-12-04 · first seen: 2026-12-08T13:10 UTC
-- url: https://www.who.int/news/item/04-12-2026-one-health-high-level-expert-panel-and-quadripartite-organizations-discuss-one-health-priorities-for-action
-- excerpt: Following the World One Health Congress in Lisbon, Portugal, leading One Health experts gathered on 8–9 September 2026 for the second meeting of the One Health High-Level Expert Panel (OHHLEP) this year. OHHLEP is the scientific and strategic advisory group to the Quadripartite organizations – the Food and Agriculture Organization of the United Nations (FAO), the United Nations Environment Programme (UNEP), the World Health Organization (WHO) and the World Organisation for Animal Health (WOAH) – in their collaboration on One Health. During the meeting, global One Health experts and the Quadrip
-
-## Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear the greatest burden
-- id: a52662ff71cc · source: WHO news · layer: Government · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
-- url: https://www.who.int/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden
-- excerpt: This page cannot be found The page or file you are trying to access cannot be found. This is because the web address is incorrect or the file has been moved or deleted. Please try the following: - Return to the WHO home page. - Check that the web address is correct. - Search the WHO website using the search box at the top. - If you still encounter problems, please report these by contacting us.
-
-## The vaccine champion who filled a science void left by the US government
-- id: 534f54e1d708 · source: Nature news · layer: News · published: 2026-12-07 · first seen: 2026-12-08T13:10 UTC
-- url: https://www.nature.com/articles/d41586-026-03738-0
-- excerpt: Not long after US President Donald Trump appointed anti-vaccine activist Robert F. Kennedy Jr as health secretary, holes started to emerge where there used to be sound advice on immunization. Michael Osterholm, an epidemiologist at the University of Minnesota in Minneapolis, is one of the scientists who stepped up to fill the void. Last year, he brought together a team of scientists to review the latest research on seasonal vaccines for COVID-19, influenza and respiratory syncytial virus (RSV). Called the Vaccine Integrity Project (VIP), their work has continued and expanded this year. The VIP
-
-## The world is facing a critical shortage of metals — these rock-eating microbes could help
-- id: c72d21cd7f05 · source: Nature news · layer: News · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
-- url: https://www.nature.com/articles/d41586-026-03961-9
-- excerpt: In a shopping centre just west of Denver, Colorado, tanks of sulfuric acid burble away as they grow orange clumps of rock-eating bacteria. “They are fat and happy,” says astrobiologist Liz Dennett, founder of a start-up firm called Endolith in Arvada, Colorado. Microbial miners take on rare-earth metals The company is using customized microorganisms to extract extra copper from existing mines. And it’s one of a growing set of firms and laboratories that are exploring ways to use microbes to break down rocks to recover valuable metals to meet soaring demand. The need for critical metals and min
-
-## How to advance universal health coverage in the poorest countries
-- id: 3e710744b493 · source: Nature news · layer: News · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
-- url: https://www.nature.com/articles/d41586-026-03965-5
-- excerpt: As development-aid budgets contract, difficult decisions need to be made about where to focus global health funding. Over the past few decades, health gains have resulted from a range of disease-focused efforts — combating HIV/AIDS and vaccine-preventable diseases, for example. But progress in a few areas has been at the expense of wider investment in strengthening national health systems and their financing mechanisms, especially in low-income countries (LICs). Some 4.6 billion people around the world still lack access to essential health services such as prenatal care and diabetes control. G
-
-## Accelerating extinction risk for reef-building corals
-- id: 93b532129725 · source: Nature news · layer: News · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
-- url: https://www.nature.com/articles/d41586-026-03618-7
-- excerpt: - NEWS AND VIEWS Accelerating extinction risk for reef-building corals Coral reefs — the tropical shallow marine ecosystems that harbour more than one-quarter of marine species1 — often epitomize high biodiversity. Yet, ocean warming from the global climate crisis and a multitude of local-scale threats are accelerating the extinction risk for reef-building corals. Despite their plant-like appearance, corals are the partnership (symbiosis) between animals and algae that forms the complex carbonate architecture of tropical reefs. Elevated water temperatures as a result of climate change cause co
-
-## Read more about "Policy Voices | Defence innovation at pace and scale: NATO’s drive to adapt, deliver capabilities and apply lessons from Ukraine"
-- id: e1ef39e61622 · source: Friends of Europe events · layer: Events · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
-- url: https://www.friendsofeurope.org/insights/policy-voices-defence-innovation-at-pace-and-scale-natos-drive-to-adapt-deliver-capabilities-and-apply-lessons-from-ukraine
-- excerpt: 
-
-## EEAS/2026/222 HQ (AST)
-- id: e673e533bba0 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
-- url: https://eu-careers.europa.eu/jobs/it-security-assistant-1_en
-- excerpt: Reference number: EEAS/2026/222 HQ (AST) Application deadline: Institution: European External Action Service (EEAS) Location: Brussels, Belgium Domain: Cybersecurity, Information Technology Contract type: Permanent official Grade: AST 1 - AST 9 Unit: Cybersecurity, Digital Policy and Operations Division Directorate-General or Department: Technology, Security and Operations Directorate WE ARE: The European External Action Service (EEAS) is the European Union’s diplomatic service. Since 2011, the EEAS carries out the EU’s Common Foreign and Security Policy (CFSP) to promote peace, prosperity, se
-
-## EAGxSingapore 2027 Organizer
-- id: 4191641a7d7a · source: EA Opportunities Board · layer: Jobs · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
-- url: https://www.effectivealtruism.org/opportunities/recwJEE6HV4FNj8oj
-- excerpt: EAGxSingapore 2027 Organizer EAGxSingapore Remote (East and Southeast Asia preferred) Building effective altruism Entry-level Junior (1-4 years) Part-time Building effective altruism Entry-level Junior (1-4 years) Part-time Deadline 2026-12-27 Salary $20-38 per hour Routes to impact Skill-building & building career capital Direct/increased engagement with EA Description Part-time contractor openings across conference content, production, admissions, communications, and volunteer coordination for an event in Singapore in mid-2027. - Content: design the programme, recruit speakers, shape session
-
-## The Day After Cyber Pearl Harbor
-- id: 97cb49947280 · source: ChinaTalk · layer: Substack · published: 2026-12-08 · first seen: 2026-12-08T13:10 UTC
-- url: https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage
-- excerpt: Whither spying? Should the US do industrial espionage? Will AI make the security state go on a post–Pearl Harbor, post-9/11, Cold War–kicking-off-style bender? To discuss, we have on David Cohen , two-time deputy director of the CIA and now senior counsel at WilmerHale. David recently argued in Foreign Affairs that the US should drop its longstanding ban on sharing intelligence with American companies. Chris Miller co-hosts. We discuss: Will AI spark the next intelligence bender? How past shocks remade American spying, and how the CIA was already reorganizing around technology before AI arrive
