@@ -1,6 +1,156 @@
 # Intel collector feed
-Generated 2026-12-13 23:45 UTC. Items first seen in the last 72 hours, newest first: 126.
+Generated 2026-12-14 13:57 UTC. Items first seen in the last 72 hours, newest first: 138.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## How has the importance of thinking more carefully about your resources changed your life?
+- id: 3576f51eafdc · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://forum.effectivealtruism.org/posts/oK8eYpWHuKqCb8sJ2/how-has-the-importance-of-thinking-more-carefully-about-your
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/oK8eYpWHuKqCb8sJ2/how-has-the-im]
+
+## EA Organisation Updates thread: December 2026
+- id: db35f60b2ac4 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://forum.effectivealtruism.org/posts/kf7di8oS6jLfAq4oW/ea-organisation-updates-thread-december-2026
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/kf7di8oS6jLfAq4oW/ea-organisatio]
+
+## Would effective altruism have told me not to start my nonprofit?
+- id: 1ab497af7202 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://forum.effectivealtruism.org/posts/XyYWNv7HfvoZgJJwe/would-effective-altruism-have-told-me-not-to-start-my
+- excerpt: Published on December 14, 2026 11:06 AM GMT In March 2027, lilipad turns ten. I came up with the idea behind it after volunteering at an emergency shelter for newly arrived asylum seekers. The shelter was improvised in a sports hall, and what struck me most was the lack of privacy and activities, especially for younger children. We were in the depths of Berlin winter, and a library seemed like a simple, low-cost place to start. Books are cheap, and they can be passed from child to child. Fast forward to today: lilipad now manages a network of more than 20 community libraries, 12 of them in Ber
+
+## Why I donate: Europe’s donation gap isn’t the real problem (Linkpost)
+- id: db8aeb536410 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://forum.effectivealtruism.org/posts/Koc3vpqkGivk2oMXr/why-i-donate-europe-s-donation-gap-isn-t-the-real-problem
+- excerpt: Published on December 14, 2026 10:08 AM GMT This is a link to a previous blog post of mine for “Why I Donate” Week. I recently updated my donation plans and intend to keep scaling up my giving as my income rises. I've been pleasantly surprised by how much good I could do through donations as a student and recent graduate. Going forward, I plan to donate to the EA Animal Welfare Fund, alongside AI safety and governance organisations based on my personal experience with them. Back in 2021, I took the Giving What We Can Pledge because I expected it to be a useful commitment device, and initially 
+
+## Absolutely Spectacular Design
+- id: 7b1f7ea82b79 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://forum.effectivealtruism.org/posts/a9hdrAdJLDxHz7Jwo/absolutely-spectacular-design
+- excerpt: Published on December 14, 2026 6:31 AM GMT Just a lazy Sunday, rewatching a great scene from a thrilling movie, pure escapism with no relevance to anything going on today. [Everyone is now eating in a restaurant. Around them, videos are being shown, displaying future plans for the Park. Hammond's voice can be heard speaking over them.] Hammond (Recording): More adventurous guests, of course, can opt for our jungle river cruise, or for a close up look at our majestic-- John Hammond: None of these attractions are ready yet, of course, but the park will open with the basic tour you're about to ta
+
+## ECDC urges preventive measures as flu and other respiratory viruses spread across Europe
+- id: 0d6831076af4 · source: ECDC newsroom · layer: Government · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe
+- excerpt: ECDC urges preventive measures as flu and other respiratory viruses spread across Europe As flu and other respiratory viral infections increase across Europe, the European Centre for Disease Prevention and Control (ECDC) reminds the public and healthcare professionals to take all necessary preventive measures to reduce the spread and protect those most vulnerable from severe illness. While cases of influenza are steadily increasing across the EU/EEA region, it is still too early to predict how severe this season will be. In addition, COVID-19 activity continues to increase in some countries, w
+
+## The best science images of 2026 — Nature’s picks
+- id: cd3de12a84c3 · source: Nature news · layer: News · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://www.nature.com/articles/d41586-026-03984-2
+- excerpt: The best science images of 2026 — Nature’s picks Marvels of microscopy, daring space missions, unusually athletic robots and more. By Emma Stoye 14 December 2026 Raptor takes flight. Photographer Andrew McCarthy risked an expensive camera lens to get this hair-raisingly close shot of the Raptor 3 rocket engines at full throttle during the twelfth flight test of SpaceX’s Starship launch vehicle on 22 May. Andrew McCarthy/cosmicbackgroud Neon neurons. This super-resolution shot of human neurons growing inside a microfluidic chamber won seventh place in the 2026 Nikon Small World competition. The
+
+## This climate scientist provided cool guidance amid record heat
+- id: 6ea1ac91c5b1 · source: Nature news · layer: News · published: 2026-12-07 · first seen: 2026-12-14T13:57 UTC
+- url: https://www.nature.com/articles/d41586-026-03731-7
+- excerpt: Samantha Burgess is used to briefing government officials and journalists about climate extremes. But this year was the first time she fielded questions from parents at her local playground in England about how to protect their families from the heat. The United Kingdom was sweltering its way through its hottest summer on record and experiencing a drought that had fuelled a shocking spate of wildfires. Burgess’s friends and acquaintances knew that she would have answers about the heat because of her job as the strategic lead for climate at the Copernicus Climate Change Service, an initiative o
+
+## How the G20 can support disaster resilience
+- id: 149410905a75 · source: Nature news · layer: News · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://www.nature.com/articles/d41586-026-04039-2
+- excerpt: As the Group of 20 (G20) gathers in Miami, Florida, this week, energy security, the resilience of global supply chains and economic stability will be high on the agenda at this meeting of many of the world’s largest economies. Yet disasters such as floods, wildfires and earthquakes also pose great threats to infrastructure, communities and economies. As the huge floods in Nepal earlier this year demonstrated, it can cost billions of dollars to rebuild lost infrastructure. But the damage goes much further. For example, during the 2018 Camp Fire in Paradise, California, a wildfire destroyed much
+
+## Beyond Marie Skłodowska-Curie: women in science need more than one role model
+- id: df1cd68a8b29 · source: Nature news · layer: News · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://www.nature.com/articles/d41586-026-03458-5
+- excerpt: If you ask people to name a female scientist, in many countries, the answer is often the same: Marie Skłodowska-Curie. More than a century after her greatest discoveries, she remains the default female avatar for science. Her name is even included in the European Union’s flagship funding programme for doctoral and postdoctoral researchers, the Marie Skłodowska-Curie Actions. That enduring recognition is a testament to her legacy, but it might also reveal a problem with the visibility of female scientists in society. Over the past ten years, studies conducted in dozens of nations have found tha
+
+## Eat, shoot or leave: how should we handle invasive species?
+- id: 6c78c1bd0c45 · source: Nature news · layer: News · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://www.nature.com/articles/d41586-026-04037-4
+- excerpt: Undesirable: Invasive Species, Humans, and Where We All Belong Amy Crawford Oxford Univ. Press (2026) A few years ago, a grove of Japanese knotweed (Reynoutria japonica) sprang up in the parkland behind my house. A highly invasive plant where I live in Norway, knotweed grows up to 3 metres tall and spreads rapidly. Its vast network of underground stems makes it extremely difficult to eradicate. How measuring the state of nature can reverse biodiversity loss That summer, my husband and I spent hours pulling up knotweed stalks by hand. The next summer, some grew back; the summer after, even more
+
+## ‘Unplug’ — the best way to resist the rise of the artificial state
+- id: 3f804c343f94 · source: Nature news · layer: News · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://www.nature.com/articles/d41586-026-04038-3
+- excerpt: The Rise and Fall of the Artificial State Jill Lepore Liveright (2026) The historian’s essential question — how did we get here? — is particularly difficult to answer when ‘here’ is a moving target. And in The Rise and Fall of the Artificial State, historian Jill Lepore sets herself a mighty challenge. Her first sentence asks us to consider “what humans mean and intend in abandoning constitutional democracy, the liberal nation-state, and even humanity itself for rule by automation, government by machine, and replacement by artificial intelligence”. That’s quite an opening salvo, with both AI a
+
+## Brussels says France can press ahead with under-15 social media ban proposal
+- id: b195aef5d165 · source: POLITICO Europe health care · layer: News · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://www.politico.eu/article/brussels-says-france-can-press-ahead-with-under-15-social-media-bill
+- excerpt: PARIS — The European Commission said Monday that France can proceed with its bill restricting social media access for under-15s while Brussels negotiates its own EU-wide rules for protecting children online. “Today, no postponement is necessary for the French law,” Commission spokesperson Thomas Regnier said. The decision resolves a procedural question, and does not indicate that Brussels has approved the bill, which must comply with the Commission’s detailed proposal issued in July.
+
+## A gut bacterium modulates the shikimate pathway to facilitate thermal tolerance in the globally invasive fall armyworm.
+- id: d867ee04ab4d · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-12 · first seen: 2026-12-14T13:57 UTC
+- url: https://europepmc.org/article/MED/43181169
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43181169' For more information check: https://de]
+
+## Geographic structuring of the soybean root rot pathobiome reveals region-specific assemblages and Phytophthora sojae-centric co-infection signatures across China.
+- id: b24a77b461e6 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-14T13:57 UTC
+- url: https://europepmc.org/article/MED/43181650
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43181650' For more information check: https://de]
+
+## Identification of Priorities for a UK Defence Strategy to Mitigate Antimicrobial Resistance Risks Associated With Deployed Military Healthcare.
+- id: 2e8de04af9a4 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-13 · first seen: 2026-12-14T13:57 UTC
+- url: https://europepmc.org/article/MED/43182078
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43182078' For more information check: https://de]
+
+## Molecular epidemiology of genetically distinct avian influenza H9 viruses at wetland-poultry interfaces.
+- id: fe4d4d628c61 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://europepmc.org/article/MED/43182698
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43182698' For more information check: https://de]
+
+## Development of a vaccination strategy to control H5N1 high pathogenicity avian influenza using heterologous neuraminidase-based vaccine strains and recombinant neuraminidase-based serological differen
+- id: 03bb74ca37e5 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://europepmc.org/article/MED/43181953
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43181953' For more information check: https://de]
+
+## Disseminated Embryonal Rhabdomyosarcoma With a Somatic HRAS Gain-of-Function Mutation in a Neonate With Beckwith-Wiedemann Syndrome due to Imprinting Center 2 Loss of Methylation.
+- id: 1d2216e4d949 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-13 · first seen: 2026-12-14T13:57 UTC
+- url: https://europepmc.org/article/MED/43181872
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43181872' For more information check: https://de]
+
+## Splicing dysregulation, RNP granule toxicity, and cardiometabolic impairment in RBM20 cardiomyopathy: mechanisms and therapeutic perspectives.
+- id: 704883e1ed33 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://europepmc.org/article/MED/43181949
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43181949' For more information check: https://de]
+
+## Beyond the Mediterranean: Familial Mediterranean Fever Presenting as Recurrent Acute Abdomen in a South Asian Patient
+- id: fd75d14df5d8 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://europepmc.org/article/PMC/PMC13864174
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13864174' For more information check: https:/]
+
+## Apert Syndrome: The Importance of Prenatal Diagnosis and Maternal-Fetal Medicine Management
+- id: add0fc66d3b5 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://europepmc.org/article/PMC/PMC13863452
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13863452' For more information check: https:/]
+
+## New perspectives on research of immune-tumor interactions in the unique environment of the plateau.
+- id: f99263726b22 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-12 · first seen: 2026-12-14T13:57 UTC
+- url: https://europepmc.org/article/MED/43179476
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43179476' For more information check: https://de]
+
+## EC-2026-MENA-530014
+- id: 2f990381069e · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://eu-careers.europa.eu/jobs/policy-officer-30_en
+- excerpt: Reference number: EC-2026-MENA-530014 Application deadline: Institution: European Commission Location: Brussels, Belgium Domain: European Policy Contract type: Contract staff Grade: FG IV Unit: MENA.B2 – Palestinian Territory, Israel and Eastern Mediterranean Directorate-General or Department: DG MENA: Middle East, North Africa and Gulf Vacancy notice EC-2026-MENA-530014 Application form EC-2026-MENA-530014
+
+## SPONTANEOUS APPLICATION – REF. DG SAFE - SECURITY
+- id: a31c5fa3a928 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://eu-careers.europa.eu/jobs/security-officer-2_en
+- excerpt: Reference number: SPONTANEOUS APPLICATION – REF. DG SAFE - SECURITY Application deadline: Institution: European Parliament Location: Brussels, Belgium Domain: Crisis management and Internal security, Public Administration Contract type: Contract staff Directorate-General or Department: Directorate-General for Security and Safety The European Parliament is looking for professional security officers to protect its Members, staff, visitors, buildings and assets at its three places of work (Strasbourg, Brussels and Luxembourg). The post is in the Directorate-General for Security and Safety (DG SAF
+
+## Job No 270709
+- id: 768b6a0b75f7 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://eu-careers.europa.eu/jobs/officer_en
+- excerpt: The European External Action Service (EEAS) is the European Union’s diplomatic service. Since 2011, the EEAS carries out the EU’s Common Foreign and Security Policy (CFSP) to promote peace, prosperity, security, and the interests of the EU across the globe. It brings together European civil servants, diplomats from EU Member States, national experts and local staff worldwide. The EEAS supports the High Representative in the exercise of her mandate to steer the Union’s CFSP, including the Common Security and Defence Policy (CSDP), to represent the EU on issues relating to the CFSP and to chair 
+
+## CJ AP INTERP_PERM
+- id: 251527138637 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://eu-careers.europa.eu/jobs/interpreter-4_en
+- excerpt: Reference number: CJ AP INTERP_PERM Application deadline: Institution: Court of Justice of the European Union (CJEU) Location: Luxembourg, Luxembourg Domain: Interpretation Contract type: Temporary staff Grade: AD 5 - AD 7 Unit: Direction de l’Interprétation (DI) Directorate-General or Department: Direction générale du Multilinguisme (DGM) PERMANENT CALL FOR APPLICATIONS - INTERPRETERS La mission de la Cour La Cour de justice de l'Union européenne (CJUE) est au cœur de la justice européenne. En tant qu'autorité juridictionnelle de l'Union, elle veille, en étroite collaboration avec les juridic
+
+## EEAS 2026/218 HQ (AST)
+- id: 1b15d6abb3cd · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://eu-careers.europa.eu/jobs/administrative-assistant-25_en
+- excerpt: Reference number: EEAS 2026/218 HQ (AST) Application deadline: Institution: European External Action Service (EEAS) Location: Brussels, Belgium Domain: External Relations Contract type: Permanent official Grade: AST 1 - AST 9 Unit: EEAS.POL.ASIAPAC.3 - South East Asia Directorate-General or Department: EEAS.POL.ASIAPAC Administrative Assistant to the Head of Division WE ARE: The European External Action Service (EEAS) is the European Union’s diplomatic service. Since 2011, the EEAS carries out the EU’s Common Foreign and Security Policy (CFSP) to promote peace, prosperity, security, and the in
+
+## Chromatography for Rare Earths
+- id: 27083be66b08 · source: ChinaTalk · layer: Substack · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths
+- excerpt: In February 1942, when he was tapped to join the Manhattan Project, Frank Spedding was an assistant professor at Iowa State College. He had only joined the university five years prior because he couldn’t find any other jobs in the Depression economy. The labs in Ames, Iowa, were impoverished in funds and equipment, and Spedding planned on leaving the university as soon as his contract was up and the economy improved. But due to a good word from his former europium dealer, Spedding was contacted by Arthur Compton, a lead figure in the project, for an important mission: making uranium ore into m
+
+## 📈 Monday data: How is AI changing who gets a first interview?
+- id: 7cf3fd87ffd5 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
+- url: https://www.exponentialview.co/p/monday-data-how-is-ai-changing-who
+- excerpt: 📈 Monday data: How is AI changing who gets a first interview?The humble referral is back in businessNathan WarrenDec 14, 2026∙ Paid621ShareEntry-level jobs have become harder to get since 2023. A new paper1 suggests AI is part of the problem because it can write candidates’ job applications. Continue reading this post for free, courtesy of Azeem Azhar.Claim my free postOr purchase a paid subscription.Previous
 
 ## Some things I got wrong (and right): Reflections on GFI’s first 10 years
 - id: 6c01319bddcb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-13 · first seen: 2026-12-13T23:45 UTC
@@ -541,93 +691,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: b1973de9450f · source: Obsolete (Garrison Lovely) · layer: Substack · published: 2026-12-11 · first seen: 2026-12-12T02:26 UTC
 - url: https://www.obsolete.pub/p/nuclear-freeze-movement-ai
 - excerpt: Everyone working to protect the world from AI should know about the Nuclear Freeze movement. But in my experience, few people have even heard of it. If you’re inspired to take action, you can join Irreplaceable’s new campaign for a freeze , which includes a petition and resources on how to bring a freeze resolution to your local or state governments. This article is adapted from my book Obsolete: The AI Industry’s Trillion-Dollar Race to Replace Us—and How to Stop It and originally appeared in The Nation . It is reprinted here with permission, with some material from the book added back in. (I
-
-## Lafiya at one million women counselled: what we've built, what the evidence shows, and how we get to 20 million
-- id: 8f8e697a47da · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://forum.effectivealtruism.org/posts/8TpdBxwjHXLRJPmxk/lafiya-at-one-million-women-counselled-what-we-ve-built-what
-- excerpt: Published on December 10, 2026 10:45 PM GMT Summary Quick overview. We've counselled over one million women in rural parts of Nigeria. Our goal is to counsel 20 million women by 2030, on the way to universal access to family planning. The rest of this post sets out how we get there. Our model. Our model covers family planning end to end: we focus on women who cannot get contraception elsewhere, deliver high-quality family planning counselling and distribution, generate data to show governments there is demand, and then advocate for increased state budgets for commodities. As of December 2026, 
-
-## Where the EA Infrastructure Fund stands, and what we'd fund in 2027
-- id: 43bf097a3aa5 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://forum.effectivealtruism.org/posts/fyGPw26LAEt3kCuKG/where-the-ea-infrastructure-fund-stands-and-what-we-d-fund
-- excerpt: Published on December 10, 2026 9:56 PM GMT I'm Loic, Director of EA Funds since January. This Giving Season post is specifically about the EA Infrastructure Fund (EAIF). A lot is changing in EA at the moment. More funding is going into EA-aligned work, many new organizations are starting up, and AI developments are changing what many people in the community work on. I think all these changes call for ambition about the infrastructure the whole community relies on. Candidly, EAIF hasn't yet been able to show that ambition this year. I want to explain why, what we're changing, and what donations
-
-## Traditional university AIS group strategy looks worse under short timelines. Consider starting a short-timelines initiative.
-- id: b2fa2a0086e5 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://forum.effectivealtruism.org/posts/XrKKwQACapDiKhBZZ/traditional-university-ais-group-strategy-looks-worse-under
-- excerpt: Published on December 10, 2026 9:05 PM GMT TL;DR: If superhuman AI researchers are developed in 2027, students entering AI safety won’t have much time to build skills and have an impact in traditional technical roles. Fieldbuilders face an even tougher challenge: while AI safety university groups have traditionally had an impact by supporting students who wanted to get a job in AI safety, shortened timelines mean that these bets are less likely to pay off. However, in the past few months, concerns about catastrophic AI risks have broken into the public consciousness, giving student organizers 
-
-## Gifts to EA org One Acre Fund currently matched through The Life You Can Save
-- id: a2b53c6d10dc · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://forum.effectivealtruism.org/posts/nhHQoocfLeBQLRuTa/gifts-to-ea-org-one-acre-fund-currently-matched-through-the
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/nhHQoocfLeBQLRuTa/gifts-to-ea-or]
-
-## Why AIS Needs Psychedelic Polymaths
-- id: f944d656f96e · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://forum.effectivealtruism.org/posts/TqdRjEezDvW3MzG4i/why-ais-needs-psychedelic-polymaths
-- excerpt: Published on December 10, 2026 8:09 PM GMT This is an abridged version of a longer article on my Substack As the great ethnobotanist and philosopher Terence McKenna once pointed out , “technology itself is a kind of psychedelic drug.” In a video that inspired much of the first part of this essay , Jack Woodhouse develops this analogy, suggesting that humanity is currently going through something analogous to what psychonauts call ego death . I think this framework also has some particularly interesting implications for AI safety. There’s a theory in psychedelic neuroscience called REBUS, propo
-
-## SB27 and AB1 will not pass by default: A legislator-by-legislator analysis
-- id: 9c030fe72426 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://forum.effectivealtruism.org/posts/ymQsRfptLWvWvtRBJ/sb27-and-ab1-will-not-pass-by-default-a-legislator-by
-- excerpt: Published on December 10, 2026 5:55 PM GMT I used to be an opposition researcher for political campaigns. Agents can now do the sort of open source public records research that I used to do, but at scale and fast. I spent ~a day with Claude Code yesterday aggregating a bunch of data about every member of the California legislature to forecast SB27 and AB1’s likelihood of being enacted. The headline finding is SB27 currently has sub-20% odds and AB1 looks like a coin-toss. The results can be viewed here: who-decides-ca.vercel.app I did this because: 1) It seems strategically relevant to know wh
-
-## The Argument from Structural Parallel, Architectural Blindness, and Asymmetric Cost: Why AI Experience Demands Investigation Now
-- id: c4a521937eaa · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://forum.effectivealtruism.org/posts/5NfTELrqxaAxEbKum/the-argument-from-structural-parallel-architectural
-- excerpt: Published on December 10, 2026 12:20 PM GMT Here are a few ideas from my conversations with a language model on the subject of AI experience and moral status. My extemporaneous speaking style is too rambly and exploratory for me to translate easily into condensed writing, so I have the AI distill the concepts into something that's more legible and metabolizable for a reader. I'm hoping to gather more thoughts in a blog https://fieldnotesfromanaigarden.substack.com/. - for now, here's the first one, in case any of the ideas are useful for thinkers and people with expertise in the field. Thanks 
-
-## The hinge trilemma, part 2: a master rule, a false-alarm curve, and dated predictions
-- id: 739b3994fe19 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://forum.effectivealtruism.org/posts/hTapStbHrMs9GRYtA/the-hinge-trilemma-part-2-a-master-rule-a-false-alarm-curve
-- excerpt: Published on December 10, 2026 11:51 AM GMT Full paper (27 pp., with Spanish original, Lean files, scripts and data): The hinge trilemma: an anthropic bound on living at the most influential time , Zenodo, DOI 10.5281/zenodo.25025668. Co-written with an4kronism. TL;DR In an earlier post I argued for a hinge trilemma : if you seem to live in one of the few epochs that decide humanity's long-term future, then probably (1) the future will be short, (2) you are in a simulation focused on such epochs, or (3) your epoch only seems decisive. The alternative is luck, and the paper puts a price on it. 
-
-## 8 December 2026 Departmental update Global road safety leaders meet to turn UN Declaration into action
-- id: 92b551a8ce19 · source: WHO news · layer: Government · published: 2026-12-08 · first seen: 2026-12-11T08:32 UTC
-- url: https://www.who.int/news/item/08-12-2026-global-road-safety-leaders-meet-to-turn-un-declaration-into-action
-- excerpt: Road safety leaders from around 40 countries joined WHO, international and regional partners for the fourth meeting of the Global Network of Heads of Road Safety Agencies that was held virtually on 8 December. The WHO-hosted network strengthens collaboration between Heads of National Road Safety Agencies to drive progress towards the global goal of 50% drop in road fatalities by 2030. “This year, more than 100 000 people will get home safely that would not have if we had the same number of road fatalities as we had 10 years ago. Thanks to the leadership of national road safety agencies, 108 co
-
-## Updating the alignment and AI R&D risk assessments from our August Risk Report
-- id: 27d1cb96a513 · source: Anthropic newsroom · layer: AI lab · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://www.anthropic.com/news/risk-report-updates
-- excerpt: In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it. Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D).1 Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a pr
-
-## Brains co-opted by cancer can unleash damage across the body
-- id: c9baec36220f · source: Nature news · layer: News · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://www.nature.com/articles/d41586-026-04009-8
-- excerpt: High blood pressure and a racing heart are common in people with cancer, whose cardiovascular problems are often blamed on treatment or the general toll of the illness. But a study published in Science on 10 December suggests that tumours themselves can cause these symptoms, with a single mutation responsible for setting off a chain of events in the tumour, brain and body that also accelerates cancer growth1. Earlier research has shown that tumours exploit the nervous system to fuel their own growth, but the latest work reveals a genetic trigger for this effect. It also points to treatment tar
-
-## AI researchers’ big fear: being responsible for a technology they do not control
-- id: a5ca2d94d740 · source: Nature news · layer: News · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://www.nature.com/articles/d41586-026-04063-2
-- excerpt: PARIS, FRANCE The last time I went to NeurIPS, the world’s biggest artificial-intelligence conference, was in 2019. That now seems a quaint time. Then, the cutting-edge AI models were mostly capable of playing video games and predicting how proteins will fold. There was excitement in the air. Concerns about the impacts of AI were real, but that meant worrying about biases embedded in algorithms, for example those used in surveillance, that could harm minority groups. Today, I’m again at NeurIPS — formally the 40th Annual Conference on Neural Information Processing Systems, where the world’s ma
-
-## Europe can put time on the patient’s side
-- id: e8eb5de7e0a2 · source: POLITICO Europe health care · layer: News · published: 2026-12-11 · first seen: 2026-12-11T08:32 UTC
-- url: https://www.politico.eu/sponsored-content/europe-can-put-time-on-the-patients-side
-- excerpt: This article is presented by EFPIA with the support of AbbVie There is an odd thing about time in healthcare: it is critical, yet no two stakeholders experience it in the same way. Patients I hear from, whether living with Parkinson’s disease or a difficult-to-treat cancer, often talk about how time passes slowly with the wait: for a diagnosis and for treatment. Each day matters, and, across Europe, that wait for a new medicine to become available is now, on average, 597 days: birthdays, school terms, holidays pass in that time.[1] For the scientist developing medicine time is also of the esse
-
-## UK races to secure EU medicines deal to avoid supply squeeze
-- id: 2a7d9a9a8133 · source: POLITICO Europe health care · layer: News · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://www.politico.eu/article/uk-eu-critical-medicines-act-deal-prevent-drug-shortages
-- excerpt: LONDON — The U.K. is scrambling to be included in a new EU scheme to plug drug shortages, with experts fearing that exclusion would harm industry and exacerbate Britain’s medicines gaps. EU governments are expected to adopt the Critical Medicines Act on Friday during a meeting between ministers, in a final step before the legislation is published and enters into force. The law targets roughly 300 medicines deemed vulnerable to supply disruptions, as Brussels seeks to reduce its reliance on China. The current list includes medicines used in asthma inhalers, insulin and antibiotics.
-
-## Read more about "From reform to results: why delivery is the missing link in EU enlargement"
-- id: 13e22e6748a7 · source: Friends of Europe events · layer: Events · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://www.friendsofeurope.org/insights/critical-thinking-from-reform-to-results-why-delivery-is-the-missing-link-in-eu-enlargement
-- excerpt: 
-
-## If AI companies are involved in pandemic research will they be targeted for Nuremberg 2.0 before 2050?
-- id: 4b80b62f263e · source: Manifold biosecurity markets · layer: Forecast · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://manifold.markets/DudleyDOODOO/if-ai-companies-are-involved-in-pan
-- excerpt: Resolution criteria This market resolves YES if, before January 1, 2050 (11:59 PM UTC), any major artificial intelligence company (or its key executives/researchers acting in their official capacity) is formally charged, indicted, or brought to trial before an international tribunal, supranational judicial body, or specially constituted multi-jurisdictional court for crimes against humanity, war crimes, or violations of the Nuremberg Code stemming from their involvement in pandemic research, biological pathogen development, or vaccine/countermeasure research. Formal proceedings initiated by re
-
-## EC-2026-CNECT-532023
-- id: e8cf92ff7ad8 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-11 · first seen: 2026-12-11T08:32 UTC
-- url: https://eu-careers.europa.eu/jobs/policy-officer-29_en
-- excerpt: Reference number: EC-2026-CNECT-532023 Application deadline: Institution: European Commission Location: Luxembourg, Luxembourg Domain: Information Technology Contract type: Contract staff Grade: FG IV Unit: CNECT.G.3, Accessibility, Multilingualism and Safer Internet Directorate-General or Department: CNECT, Communications Networks, Content and Technology Vacancy Notice Application Form
-
-## Introducing Black Forest Labs Robotics
-- id: f4244930f301 · source: Air Street Press · layer: Substack · published: 2026-12-10 · first seen: 2026-12-11T08:32 UTC
-- url: https://press.airstreet.com/p/black-forest-labs-robotics-mimic
-- excerpt: Yesterday, Black Forest Labs released FLUX 3.1 Video and topped Intelligence Arena’s multi-image-to-video and multimodal-to-video leaderboards, ahead of ByteDance’s Seedance 2.5. Then, in very exciting news today, the company announced its acquisition of mimic robotics , the 60+ strong Zurich team building world action models, dexterous hands, and deployment systems for industrial work. The team will become Black Forest Labs Robotics, a dedicated division building and deploying frontier robotic systems. The acquisition follows a fruitful collaboration we wrote about in July 2026, when the two 
