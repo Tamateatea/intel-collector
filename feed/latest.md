@@ -1,6 +1,291 @@
 # Intel collector feed
-Generated 2026-12-15 11:25 UTC. Items first seen in the last 72 hours, newest first: 117.
+Generated 2026-12-16 05:54 UTC. Items first seen in the last 72 hours, newest first: 143.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Strategy Advice from AI Forecasting Bot Makers (Summer 2026)
+- id: 78e697659ba2 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://forum.effectivealtruism.org/posts/ckZEqmQL6oDzYZKXF/strategy-advice-from-ai-forecasting-bot-makers-summer-2026
+- excerpt: Published on December 15, 2026 11:03 PM GMT As part of the Summer 2026 FutureEval tournament , we surveyed bot makers. Among other things, the survey asked, “In summary, what should other bot makers learn from your experience?” 45 bot makers answered. This post groups their advice into five themes, notable one-off ideas, and the full list of quoted bot maker responses. Each bot maker has a random ID (like #33) that stays the same throughout the post, and all quotes are verbatim. Many bot makers can’t run extensive A/B tests, so some of this advice reflects patterns from anecdotes more than mea
+
+## Vegas Books for Bayesianism
+- id: 5020e27dd6f1 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://forum.effectivealtruism.org/posts/2Hsr5zYR6jXAqxnLa/vegas-books-for-bayesianism
+- excerpt: Published on December 15, 2026 9:12 PM GMT Summary Dutch Book arguments are the best-known arguments for Bayesianism, but they depend on the Betting Prices Assumption. Roughly, this assumption says that you’re rationally required to put your money where your mouth is: if you’re 60% confident that A , you must count $60 as a fair price for a bet that wins $100 if A and nothing otherwise. That’s doubtful. Plausibly, you’re rationally permitted to assign money diminishing marginal utility, to be risk-, loss-, or regret-averse, or to decline gambles on principle. I replace the Betting Prices Assum
+
+## Manifund's Big Nonprofits Post 2026
+- id: 4410cbdffa64 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://forum.effectivealtruism.org/posts/nZZYxJdZsce4GAjpt/manifund-s-big-nonprofits-post-2026
+- excerpt: Published on December 15, 2026 5:29 PM GMT For the last couple of years, Zvi has written a Big Nonprofits Post . This year we were looking forward to the 2026 version, only to hear that he didn’t have time to update it! So this is our (much less well-researched) version. The post is organized by category, and within category it’s sorted by our best guess of funding in 2025 + 2026, using team size as a proxy when we don’t have good funding numbers. (All numbers for past funding come from Trace and we’re surely missing some. If you notice something that’s missing or wrong, let us know!) Obviousl
+
+## AI Safety Virtual Songwriting Retreat
+- id: c27ba4a1a418 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://forum.effectivealtruism.org/events/LM2f7oXW4GnDntt8s/ai-safety-virtual-songwriting-retreat
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/events/LM2f7oXW4GnDntt8s/ai-safety-vir]
+
+## Should EA use AI to generate content?
+- id: 26971a2bc11e · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://forum.effectivealtruism.org/posts/LJLvpB2Tnx5Cj7569/should-ea-use-ai-to-generate-content
+- excerpt: Published on December 15, 2026 1:56 PM GMT In response to my gaming slop to promote EA, some people pointed out the icky stench AI brings. I wanted to list out some pros and cons for AI-centered approaches to EA messaging. I invite you to add anything I didn’t think of + tell me what you support. I am not referring to using AI to help with editing or behind-the-scenes busy work. I’m talking about heavy AI use, where AI is how the meat of the content was created. Couldn't we automate animations that explain EA concepts? Or have favorite pop culture icons do the talking? No matter the format, co
+
+## Notify Health is hiring a Director of Program Innovation/MEL and a Head of Operations
+- id: 6e6b80985ade · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://forum.effectivealtruism.org/posts/FmE4STuNFYrbc6PDm/notify-health-is-hiring-a-director-of-program-innovation-mel
+- excerpt: Published on December 15, 2026 12:58 PM GMT TL;DR: Notify Health is a GiveWell-supported, AIM-incubated charity trying to end vaccine-preventable child deaths in Africa. We make vaccination easy for parents with SMS and voice reminders and data-driven mobile vaccination, so more children are vaccinated. We are at an inflection point with significant growth in our impact ahead of us. If you love working on program innovations, monitoring systems or evaluations in Global Health & Development, you might be a great fit for our Director role (Deadline January 10th). If you excel in people, governan
+
+## We should found AI-native competitors to existing animal organizations
+- id: b025a027fb67 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://forum.effectivealtruism.org/posts/oTeao8uhvYhvZrdvt/we-should-found-ai-native-competitors-to-existing-animal
+- excerpt: Published on December 15, 2026 12:06 PM GMT You’ve heard it a million times already: there’s an influx of funding coming into the animal movement. And like many others, I’ve been thinking about what the next crop of organisations should look like (see here and here for examples). Sofia Balderson has mapped at least nine incubators and has launched a Movement Infrastructure Lab with Kickstarting for Good . Devon Fritz has just launched a venture studio to start new high-impact projects (not only for animals). A lot of people are asking the same question: what new organisations should we be foun
+
+## Would AI Have Stopped 9/11?: Debate Summary
+- id: 8908e91112e0 · source: Council on Strategic Risks · layer: Organisation · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://councilonstrategicrisks.org/2026/12/15/would-ai-have-stopped-9-11-debate-summary
+- excerpt: On November 23, 2026, the Converging Risks Lab (CRL) at the Council on Strategic Risks held the second in its series, The AI Debates, an Oxford Union–style forum exploring the intersection of AI, cognition, and national security. Titled “Would AI Have Stopped 9/11?”, the debate tested one facet of AI’s fitness for purpose: its ability to synthesize enormous volumes of intelligence and clarify the threat picture better, more accurately, or faster than humans can. The debate held everything about 2001 constant: the same people, the same institutions, the same legal rules. It simply transplanted 
+
+## Government Capacity Report Recommendations for Improving the Federal Permitting Workforce This report is designed to help agencies and Congress make sense of these changes—and to clarify the federal c
+- id: f74031f243ee · source: Federation of American Scientists · layer: Organisation · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://fas.org/publication/recommendations-for-improving-the-federal-permitting-workforce
+- excerpt: Recommendations for Improving the Federal Permitting Workforce The Bipartisan American Affordability and Jobs Act (BAAJA) sets the stage for transforming how the nation builds what it needs to support economic development, energy security, and new infrastructure investments. By streamlining permitting procedures, the law could help create badly needed clarity for both private and public sector projects and shorten review timelines. BAAJA’s passage demonstrates that permitting is a rare policy issue: one with bipartisan consensus that reform is needed, and needed fast. In part, that’s because n
+
+## Climate & Environment Blog Three Wishes For State Leaders To Make Clean Energy Come True In A Post-BAAJA World There are some parts of BAAJA that could be really good for clean energy if those factors
+- id: b69d19e74cdd · source: Federation of American Scientists · layer: Organisation · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://fas.org/publication/three-wishes-to-improve-baaja-state-level
+- excerpt: Three Wishes For State Leaders To Make Clean Energy Come True In A Post-BAAJA World Before Congress passed the Bipartisan American Affordability and Jobs Act (BAAJA), I pointed out that BAAJA is a process bill, not an outcomes bill. What the result of those process changes will be depends substantially on macro policy, economic, and legal factors. There are some parts of BAAJA that could be really good for clean energy if those factors are favorable, and neutral-to-bad for clean energy if they’re not. Here, I’m going to go deeper on the economic piece. To state the obvious: if we’ve made every
+
+## China's Biotech Landscape: An Emergent Innovator Still Interdependent with the West
+- id: 648a38af17ef · source: CSIS Global Health Policy Center · layer: Organisation · published: 2026-12-14 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.csis.org/events/chinas-biotech-landscape-emergent-innovator-still-interdependent-west
+- excerpt: China's Biotech Landscape: An Emergent Innovator Still Interdependent with the West Brought to you by China’s biotechnology sector is advancing rapidly, reshaping competition with the United States and China’s role in the global economy. Yet China remains dependent on the West for critical technologies, financing, and markets. Watch the launch discussion for our new report, China’s Biotech Landscape: An Emergent Innovator Still Interdependent with the West, which examines why China invests in biotechnology, what it prioritizes, and where its strengths and weaknesses lie. This is the first of t
+
+## 15 December 2026 Departmental update WHO launches HorizonX to test health emergency preparedness before the next crisis strikes
+- id: 93481e504f84 · source: WHO news · layer: Government · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.who.int/news/item/15-12-2026-who-launches-horizonx-to-test-health-emergency-preparedness-before-the-next-crisis-strikes
+- excerpt: The World Health Organization (WHO) officially launched HorizonX on 7 December 2026, a global programme to test and improve global health emergency preparedness through regular simulation exercises. “Today we launch, but what matters from tomorrow is how we collectively deliver,” said Dr Chikwe Ihekweazu, Executive Director of the WHO Health Emergencies Programme. The hybrid event, held at WHO headquarters in Geneva, included a simulated health emergency, interactive discussions with countries and partners, and a presentation of HorizonX's vision and priorities. How HorizonX will work HorizonX
+
+## À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola 15 December 2026 | Impact Story, Stories of Impact
+- id: 99fa13ca3c01 · source: Africa CDC news · layer: Government · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola
+- excerpt: Derrière son microphone à la radio La Voix de la Vérité, Pamoja Mapendano Serges est régulièrement confronté aux inquiétudes, aux interrogations et aux rumeurs de ses auditeurs sur la maladie à virus Ebola. Pour ce journaliste, trouver les mots justes et les sources fiables est devenu une responsabilité quotidienne. En dix années de carrière, Serges a couvert deux épidémies d’Ebola : celle qui a frappé le Nord-Kivu et l’Ituri entre 2018 et 2020, et la 17ᵉ épidémie, actuellement en cours, causée par le virus Bundibugyo. Malgré son expérience, certains défis persistent, notamment lorsqu’il s’agi
+
+## Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine
+- id: 12a1b36de72c · source: Anthropic newsroom · layer: AI lab · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+- excerpt: In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible. The report below focuses on how Claude was used in the operati
+
+## Policy principles for embedding independent evaluators in frontier AI companies
+- id: 497001d711c5 · source: Anthropic newsroom · layer: AI lab · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.anthropic.com/news/policy-principles-embedded-evaluators
+- excerpt: As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our policy framework called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Amodei built on this by urging developers to embed evaluators inside their companies with access similar to that of internal safety staff. We have since embedded a team from METR at Anthropic and are expanding our work with other independent evaluators as well. We believe embedded evaluation should be required across the industry, and we urge policym
+
+## What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution
+- id: 3a3175c4c7f0 · source: Nature news · layer: News · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.nature.com/articles/d41586-026-04069-w
+- excerpt: This year, artificial-intelligence models hacked websites and ran amok; solved several of the highest-profile mathematics proofs, upending the field; and became a central topic in global politics, with discussions of AI safety, energy usage and water consumption taking the spotlight. So, what’s in store for AI in 2027? Nature asked researchers attending the NeurIPS machine-learning conference in Sydney, Australia, and Paris, France, in December for their predictions. AI in robots Sayan Deb Sarkar a computer scientist at Stanford University in California, thinks that 2027 will be the year that 
+
+## CRISPR was meant to transform medicine. What’s holding it back?
+- id: f6c8917327b7 · source: Nature news · layer: News · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.nature.com/articles/d41586-026-04036-5
+- excerpt: Kiran Musunuru has seen how CRISPR has the potential to save lives. In 2025, he and his colleagues at the Children’s Hospital of Philadelphia (CHOP) in Pennsylvania designed and built a DNA-editing therapy to target the genome of seven-month-old KJ Muldoon and fix a severe genetic disorder that caused ammonia to build up in his body. CRISPR’s next act: the companies editing the epigenome to treat disease That kind of personalized therapy is one end of the spectrum for revolutionary CRISPR-based gene-editing approaches — a technology that can fix a mutation, alter the expression of a gene or sh
+
+## How I’m using AI to help biologists reinvent discovery
+- id: 939bbc4d90d8 · source: Nature news · layer: News · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.nature.com/articles/d41586-026-04040-9
+- excerpt: Biology is already being accelerated by artificial intelligence. AlphaFold, developed by Google DeepMind, has brought the prediction of protein structures within the reach of laboratories that couldn’t have developed the technology themselves. Scientists are using AI to generate and assess hypotheses. AI agents can conduct complex analyses semi-autonomously. And AI-guided labs are beginning to link computational predictions to experiments. Yet, for me, the greatest opportunity for AI in science lies not in accelerating existing paths to discovery, but in opening up paths that scientists could 
+
+## Is biology AI’s biggest challenge?
+- id: 176e056e99f4 · source: Nature news · layer: News · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.nature.com/articles/d41586-026-03979-z
+- excerpt: Over the past two years and through a blizzard of criticism, Anthropic chief executive Dario Amodei has held firm to what sounds like an outlandish prophecy: that artificial-intelligence tools will help researchers to eliminate a host of complex disorders, including Alzheimer’s disease and most cancers, in less than a decade. This has elicited weary groans from those who study and work in drug development. Their consensus is that Amodei’s prediction is unlikely to come true. AI’s dangers were exposed in 2026 — but they are not inevitable But AI is transforming biomedical science, as we report 
+
+## Reflections on the work of J. J. Thomson, who discovered electrons
+- id: 1eb5c0213701 · source: Nature news · layer: News · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.nature.com/articles/d41586-026-03728-2
+- excerpt: - NEWS AND VIEWS Reflections on the work of J. J. Thomson, who discovered electrons 50 years ago Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi: https://doi.org/10.1038/d41586-026-03728-2 This article features text from Nature’s archive. By its historical nature, the archive includes some images, articles and language that 
+
+## Shaping vector competence at the host-tick-pathogen interface.
+- id: 0294b4447b0c · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43187295
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43187295' For more information check: https://de]
+
+## An ERAD-Related E2/E3 Pair Regulates the Trade-Off Between Immunity and Yield in Rice.
+- id: 5e875fe12900 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43190551
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43190551' For more information check: https://de]
+
+## Oral secretions of Ostrinia furnacalis manipulate maize hormone signaling to suppress benzoxazinoid-mediated defense.
+- id: 5ad7857c8fd0 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43188377
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43188377' For more information check: https://de]
+
+## Guiding culturally safe digital health solutions: The best practice framework for digital health with Aboriginal and Torres Strait Islander peoples.
+- id: eb6bce161ede · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43186353
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43186353' For more information check: https://de]
+
+## Perspectives and concerns of broiler chicken farmers on chicken welfare in Indonesia
+- id: cc1517825320 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/PMC/PMC13865438
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13865438' For more information check: https:/]
+
+## Genetics of disease resistance in farm animals: from classical selection to genomic and gene-editing approaches.
+- id: 371002f7a8ae · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43187905
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43187905' For more information check: https://de]
+
+## Detection of Tiludronic Acid in Equine Hair and Its Segmental Analysis Following Administration.
+- id: 6d4c59edca51 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43188836
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43188836' For more information check: https://de]
+
+## Epidemiological and spatial dynamics of novel vector-borne viral and bacterial emergence: A systematic review.
+- id: 6db4e3f17c0f · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43188431
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43188431' For more information check: https://de]
+
+## Predominance of zoonotic Giardia duodenalis assemblage A in Liaoxi donkeys in Liaoning, northeastern China.
+- id: 41358d2f195a · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43186810
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43186810' For more information check: https://de]
+
+## Health emergency workforce training needs in the WHO European Region: analysis of self-assessment annual report narrative comments, 2023–2024
+- id: a1152e1409a5 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/PMC/PMC13866679
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13866679' For more information check: https:/]
+
+## Assessment of Biocompatibility in a Calcium-Silicophosphate-Based Bone Filler Candidate.
+- id: 25ece24c7ab8 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43186125
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43186125' For more information check: https://de]
+
+## Roles of Virus Entry and Entry-Specific Immunity in Epstein-Barr Virus-Related Hematologic Diseases Reveal a Conformation-Specific Target for Tiered Prophylaxis and Therapy.
+- id: e2eb2369a47f · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-13 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43189718
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43189718' For more information check: https://de]
+
+## Collateral sensitivity associated with adaptive resistance to killer yeast toxin
+- id: 6c0cd36ab8ca · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/PPR/PPR1393557
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1393557' For more information check: https://]
+
+## Case Report: A germline gp130 variant that disengages feedback control and triggers autoinflammation
+- id: 7d13c1a9ed44 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/PMC/PMC13866668
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13866668' For more information check: https:/]
+
+## Sodium channel mosaicism links variant burden to cortical malformation, network dysfunction, and antisense oligonucleotide rescue
+- id: f175a0ba26b2 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/PPR/PPR1393600
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1393600' For more information check: https://]
+
+## Anti-seizure medication response in GABA&lt;sub&gt;A&lt;/sub&gt; receptor-related epilepsies: A functionally stratified cohort study.
+- id: 10f541b14151 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43185063
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43185063' For more information check: https://de]
+
+## Smooth Muscle Cell Cytoglobin is a Negative Regulator of Atherosclerotic Fibrous Cap Development.
+- id: ce85967edf94 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43186759
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43186759' For more information check: https://de]
+
+## Glutamate gets in the way: medullary astrocytes regulate chemoreflex function in heart failure
+- id: cf2b6d4772a2 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/PMC/PMC13869423
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13869423' For more information check: https:/]
+
+## Human behaviour change for improved animal welfare: Implementing refined handling for rats and mice across a global contract research organisation
+- id: efbbfedcbad3 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/PMC/PMC13865447
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13865447' For more information check: https:/]
+
+## Change management strategies for improved animal welfare: Implementing refined handling for mice and rats in a global contract research organisation
+- id: bda0192d1035 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/PMC/PMC13865484
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13865484' For more information check: https:/]
+
+## Ethical values and judgments about human and animal welfare conflicts in the food system among the US public during a novel disease pandemic
+- id: 82aaa0ad6266 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/PMC/PMC13865441
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13865441' For more information check: https:/]
+
+## Epigenetic Activation of Endothelial Angiogenic Programs Drives Brain Angiogenesis, Post-Stroke Revascularization, and Promotes Neurogenesis.
+- id: 47e38b4bee64 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-13 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/MED/43181861
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43181861' For more information check: https://de]
+
+## Selected minor cannabinoids in attention-deficit/hyperactivity disorder: a translational scoping review of neuropharmacological mechanisms and research priorities
+- id: 2ae0b7164e9e · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/PMC/PMC13865525
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13865525' For more information check: https:/]
+
+## Luteinizing hormone signaling remodels visceral adipose tissue to regulate body composition
+- id: 0a007ba25f0e · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/PMC/PMC13869431
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13869431' For more information check: https:/]
+
+## Following the carp clause: Farmed common carp (Cyprinus carpio) welfare status in the Czech Republic and Germany within the EU regulatory framework
+- id: ecd079b5d467 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://europepmc.org/article/PMC/PMC13865443
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13865443' For more information check: https:/]
+
+## Technical Programme Manager, Agentic AI Risk Modelling
+- id: 00686a599dbf · source: EA Opportunities Board · layer: Jobs · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.effectivealtruism.org/opportunities/recedjumbD88xKXcN
+- excerpt: Technical Programme Manager, Agentic AI Risk Modelling AI Security Institute (AISI)London, UK AI safety & policy Junior (1-4 years) Full-time Deadline soon AI safety & policy Junior (1-4 years) Full-time Deadline soon Deadline 2026-12-20 Salary £65,000–£145,000 Routes to impact Direct high impact on an important cause Description Own technical programmes on agentic AI loss-of-control risk, turning research into concrete action with government and security partners. - Scope and deliver technical inputs for assessments, workshops, and follow-on projects - Translate frontier AI risk evidence into
+
+## Senior Research Scientist, AI Biosecurity Evaluations
+- id: 10a1110a3460 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.effectivealtruism.org/opportunities/recndk2yhJ1DJDyOA
+- excerpt: Senior Research Scientist, AI Biosecurity Evaluations SecureBioCambridge, MA / Berkeley, CA / Remote Biosecurity & pandemic preparedness AI safety & policy Senior (10+ years) Full-time Biosecurity & pandemic preparedness AI safety & policy Senior (10+ years) Full-time Salary $235,000 – $300,000 Routes to impact Direct high impact on an important cause Description Lead researchers developing and delivering biosecurity evaluations used to assess frontier AI systems’ biological capabilities and safeguards. - Manage and mentor researchers; set expectations, delegate work, and support development -
+
+## Community Associate
+- id: 6d96c6106d01 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec0y3USgZoOJgmHM
+- excerpt: Community Associate ERACambridge, UK Building effective altruism AI safety & policy Entry-level Full-time Building effective altruism AI safety & policy Entry-level Full-time Salary £40,320 - £45,320/year Routes to impact Skill-building & building career capital Direct/increased engagement with EA Description Build and support a fellowship community through events, check-ins, alumni engagement, and fellow wellbeing support. - Plan weekly socials and milestone events across fellowship programmes - Welcome fellows to Cambridge and help them settle into the community - Monitor cohort dynamics thr
+
+## Research Associate and Programme Manager
+- id: 035e850e4449 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.effectivealtruism.org/opportunities/recQms0KVN4sLa879
+- excerpt: Research Associate and Programme Manager University of OxfordOxford, UK AI safety & policy Junior (1-4 years) Full-time Deadline soon AI safety & policy Junior (1-4 years) Full-time Deadline soon Deadline 2026-12-18 Salary £50,067 - £59,396 Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Conduct original research on advanced AI and help build an interdisciplinary Oxford programme through strategy, collaboration, and decision-focused briefings. - Pursue research on the trajectory and implications of advanced AI - Develop research di
+
+## Research Associate, AI Safety (x2)
+- id: 9c1897c959e6 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.effectivealtruism.org/opportunities/recVEfIxKsKbxEAB4
+- excerpt: Research Associate, AI Safety (x2) University of StuttgartStuttgart, Germany AI safety & policy Entry-level Full-time AI safety & policy Entry-level Full-time Deadline 2027-02-28 Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Conduct AI safety research on frontier AI agents, evaluating capabilities and novel machine behavior in a research-only PhD-track role. - Work on cutting-edge AI safety projects and publish in journals and conferences - One position focuses on chain-of-thought monitoring - One position focuses on secret loyal
+
+## Research Manager
+- id: a4005b6669d0 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.effectivealtruism.org/opportunities/rectJbB8H0g0SuwIZ
+- excerpt: Research Manager Safe AI GermanyBerlin, Germany / Tübingen, Germany Building effective altruism AI safety & policy Entry-level Full-time Part-time Building effective altruism AI safety & policy Entry-level Full-time Part-time Deadline 2027-01-10 Salary €5,500 gross per month Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Support fellows on AI safety research projects, track progress, and help shape a 12-week residential fellowship from 1st Mar – 20th Jun 2027. - Act as fellows’ primary contact and keep projects aligned with mentor
+
+## Safeguards Enforcement Analyst, Geo Operations
+- id: 47ba9d093336 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.effectivealtruism.org/opportunities/recOi8I2LzYByI08C
+- excerpt: Safeguards Enforcement Analyst, Geo Operations AnthropicBoston, MA / New York City, NY / San Francisco, CA / Seattle, WA / Washington, DC AI safety & policy Mid (5-9 years) Full-time AI safety & policy Mid (5-9 years) Full-time Salary $245,000 - $285,000 USD/year Routes to impact Direct high impact on an important cause Description Run enforcement workflows for trusted access programs, vet organizations, monitor compliance, and turn policy into consistent geo-operations review processes. - Design review workflows covering intake, evidence standards, decisions, escalation, and appeals - Monitor
+
+## Operations Specialist
+- id: e7e645c9b5c6 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.effectivealtruism.org/opportunities/recMpI02Z6ExpWjhc
+- excerpt: Operations Specialist BioTrustSan Francisco, CA Biosecurity & pandemic preparedness Junior (1-4 years) Full-time Biosecurity & pandemic preparedness Junior (1-4 years) Full-time Salary $110,000 to $170,000 per year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Operations generalist owning contracts, finance support, compliance coordination, IT admin, and company-wide processes to keep day-to-day operations running smoothly. - Run contracts end to end, including redlines, signatures, registers, invoicing, and renewals - Build, mai
+
+## Program Manager, SparkWell
+- id: 014fa115f496 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.effectivealtruism.org/opportunities/recUe0eheWLmjgBWR
+- excerpt: Program Manager, SparkWell Anti EntropyRemote Institutional decision-making Building effective altruism Junior (1-4 years) Full-time Institutional decision-making Building effective altruism Junior (1-4 years) Full-time Deadline 2027-01-10 Salary $90,000 Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Manage fiscal sponsorship operations for early-stage AI safety, biosecurity, global health, and animal welfare projects. - Serve as main contact for project leads on hiring, budgeting, vendors, and program decisions - Lead onboardin
+
+## Scientist, Formulation
+- id: 7d2ec5010d65 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.effectivealtruism.org/opportunities/recz8hsNKohcJLgPm
+- excerpt: Scientist, Formulation Vaccine Formulation Institute (VFI)Geneva, Switzerland Biosecurity & pandemic preparedness Global health & development Junior (1-4 years) Mid (5-9 years) Full-time Part-time Biosecurity & pandemic preparedness Global health & development Junior (1-4 years) Mid (5-9 years) Full-time Part-time Deadline 2026-12-31 Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Design, develop, and test new vaccine formulations and processes through hands-on laboratory research. - Explore novel formulation approaches and technol
+
+## ‘Unverifiable’ tasks won’t stop AI progress
+- id: 2dbbd771c8ea · source: Transformer (Shakeel Hashim) · layer: Substack · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.transformernews.ai/p/unverifiable-tasks-wont-stop-ai-progress-superintelligence-agi-rsi
+- excerpt: Credit: Getty/ilyast This post is adapted from a longer essay originally published on benjamintodd.org . The most common argument I hear against imminent superintelligence is that AI is only improving at “verifiable” tasks — tasks where we can quickly and accurately check if the answer is correct, such as math and coding. Subscribe now If that’s true, AI will end up superhuman in some narrow domains, but real-world deployment and R&D will remain bottlenecked by softer, fuzzy skills, such as social judgement, taste, strategic thinking and creativity. But this confuses being worse at something w
+
+## China’s New Age Conspiracy Theories and AI
+- id: 63cefd36e3c8 · source: ChinaTalk · layer: Substack · published: 2026-12-15 · first seen: 2026-12-16T05:54 UTC
+- url: https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories
+- excerpt: Shijie Wang’s piece won one a Grand Prize at the ChinaTalk Essay Contest. We loved reading this piece on Chinese conspiracy theories and the governance challenges they create. Shijie Wang is an open-source researcher and Deputy Editor at The Jamestown Foundation’s China Brief . He completed a Master’s in Public Policy at Georgetown University. His research focuses on China’s domestic issues, foreign operations, and critical minerals; he also analyzes China’s strategic moves in the minerals sector through his personal Substack . Since last November, a Douyin account Yang Dongtao (杨东陶) has been 
 
 ## Beyond Static Benchmarks and Western Defaults: What Real-World Lab Troubleshooting Reveals About AI Evaluation Gaps
 - id: 0d124312431d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-14 · first seen: 2026-12-15T11:25 UTC
@@ -431,158 +716,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 3cf6a6fada09 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-12 · first seen: 2026-12-13T07:32 UTC
 - url: https://europepmc.org/article/PPR/PPR1391223
 - excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1391223' For more information check: https://]
-
-## Tiny grants for $100 AI subscriptions to help AI go well
-- id: ba86c41bddb1 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-12 · first seen: 2026-12-12T18:03 UTC
-- url: https://forum.effectivealtruism.org/posts/4qmTZaJCyWJFvYewF/tiny-grants-for-usd100-ai-subscriptions-to-help-ai-go-well
-- excerpt: Published on December 12, 2026 4:34 PM GMT Cross-posted from my website . AI is advancing quickly, and a growing number of people are trying to help AI go well for the world—through alignment research, policy, advocacy, biosecurity, and other work (for why this matters, see Why I'm Scared About AI ). My spouse and I are setting aside $1,000 for tiny, low-friction grants to cover $100/month AI subscriptions for people exploring how they can help. Grant details The grant covers a $100/month subscription for a month (which gets you the best models). If you hit usage limits at that level, or need 
-
-## Link-Post - Guardian article on "new vegan tactics"
-- id: 3995b310512f · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-12 · first seen: 2026-12-12T18:03 UTC
-- url: https://forum.effectivealtruism.org/posts/Pb5ukCofp4cYvJtnM/link-post-guardian-article-on-new-vegan-tactics
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/Pb5ukCofp4cYvJtnM/link-post-guar]
-
-## Minds Matter
-- id: cf960b958e99 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-12 · first seen: 2026-12-12T18:03 UTC
-- url: https://forum.effectivealtruism.org/posts/wbEPLiQhJRJdQAHi8/minds-matter
-- excerpt: Published on December 12, 2026 10:29 AM GMT This is a linkpost for Minds Matter by Joseph Gottlieb , Jacob Berger , and Bob Fischer , which was published in Utilitas on 11 June 2026. A summary from Claude Opus 5.5 is below. The article argues hedonism does not provide any support for tying welfare to consciousness. It proposes mentalism instead. The view that minds make beings welfare subjects, and set their capacity for welfare, whether or not those minds are conscious. Phenomenalism and mentalism The paper asks whether beings need consciousness to be better or worse off, and whether consciou
-
-## Africa CDC and partners call for urgent action to end childhood lead poisoning in Africa 9 December 2026 | Press Releases
-- id: 5f889d4d2eda · source: Africa CDC news · layer: Government · published: 2026-12-12 · first seen: 2026-12-12T18:03 UTC
-- url: https://africacdc.org/news-item/africa-cdc-and-partners-call-for-urgent-action-to-end-childhood-lead-poisoning-in-africa
-- excerpt: Health leaders highlight a silent but entirely preventable threat to children’s health and potential, and call for it to be recognised as a continental priority ADDIS ABABA, 9 December 2026 – Africa CDC, the Partnership for a Lead-Free Future (PLF), Pure Earth and the Center for Global Health Diplomacy (CGHD) today issued an expert statement calling on African countries and institutions to step up action against childhood lead poisoning, a silent threat that can permanently harm children’s brain development, learning and lifelong health. The statement builds on a high-level dialogue held on 25
-
-## US lawmakers block controversial White House science overhaul
-- id: b68d43dbded9 · source: Nature news · layer: News · published: 2026-12-12 · first seen: 2026-12-12T18:03 UTC
-- url: https://www.nature.com/articles/d41586-026-04068-x
-- excerpt: The US Congress has voted to extend a block on a controversial White House plan to overhaul federally funded science — just hours before the block would have expired and the plan would have advanced. The extension was included in a spending bill that lawmakers passed on 11 December to prevent the shutdown of the US government later in the day. The sweeping changes, which were proposed in May by the White House Office of Management and Budget (OMB), would have put political appointees in charge of research grants, de-emphasized peer review in decisions about which federal grant applications are
-
-## Enhancing pre-visual early detection of pine wilt disease with spectral and texture information: a case study of Pinus massoniana.
-- id: 6405c9b04428 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43173138
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43173138' For more information check: https://de]
-
-## Animal virus discovery outpaces human diagnostics: closing the Bunyaviricetes detection gap.
-- id: 66e1981dad06 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43172234
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43172234' For more information check: https://de]
-
-## Selective toxicity and drift ecological risks of eight diamide insecticides to Thrips hawaiiensis (Morgan) (Thysanoptera: Thripidae) and Orius strigicollis (Poppius) (Heteroptera: Anthocoridae).
-- id: 931810ba8457 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43171803
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43171803' For more information check: https://de]
-
-## Quantifying the contribution of environmental water to floodplain inundation in the Murray-Darling Basin: a counterfactual modelling approach.
-- id: d02aa8726f4f · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43172037
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43172037' For more information check: https://de]
-
-## Development of a pH-responsive pyraclostrobin nanofungicide and evaluation of its antifungal activity and nontarget safety.
-- id: 97a044a703f5 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43173140
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43173140' For more information check: https://de]
-
-## Sex differences in symptom networks among patients with chronic hepatitis B in China: a single-centre cross-sectional study.
-- id: 9eda40dd676a · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43172741
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43172741' For more information check: https://de]
-
-## Disease investigation in a New Zealand high-health pig herd reveals a divergent porcine adenovirus.
-- id: e855c29bc7af · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43172129
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43172129' For more information check: https://de]
-
-## Progressive spastic tetraplegia and axial hypotonia in a child with a novel homozygous <i>SOD1</i> missense variant.
-- id: 9cb0d19e5b12 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43172712
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43172712' For more information check: https://de]
-
-## LINC00499 suppresses glioma progression by down-regulating PCK2.
-- id: 3dfd4859b760 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43171338
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43171338' For more information check: https://de]
-
-## Coronal Deformity Does Not Influence Early Patient-Reported Function After Total Knee Arthroplasty: A Registry-Linked Analysis of the Oxford Knee Score.
-- id: 4506b20c4bd4 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43172691
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43172691' For more information check: https://de]
-
-## FSP27 couples glycolysis to the TCA cycle to maintain glucose homeostasis and skeletal muscle performance.
-- id: fd84876f5d79 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43172434
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43172434' For more information check: https://de]
-
-## Targeted therapies for vascular anomalies with RAS/MAPK pathway pathogenic variants
-- id: d182448530e5 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/PMC/PMC13852777
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13852777' For more information check: https:/]
-
-## Targeted therapies for PI3K/AKT/mTOR pathway disorders
-- id: 1e24ba39db0e · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/PMC/PMC13852776
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13852776' For more information check: https:/]
-
-## The death toll of the 1977 'Russian' flu: The emergence of a pseudo-fact.
-- id: 3694791eac38 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43165590
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43165590' For more information check: https://de]
-
-## Value of comprehensive genomic profiling in genomic characterization of resectable hepatocellular carcinoma: a single-center experience.
-- id: 171c987fd583 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43159671
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43159671' For more information check: https://de]
-
-## The unusual bleed: cracking the code of platelet disorders
-- id: 02cde3024d24 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/PMC/PMC13852750
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13852750' For more information check: https:/]
-
-## Treatment of neutropenia: cytokines and beyond
-- id: 26c520e7ac05 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/PMC/PMC13852795
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13852795' For more information check: https:/]
-
-## The reemergence and evolution of Chikungunya virus
-- id: c55562dc5732 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/PMC/PMC13856576
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13856576' For more information check: https:/]
-
-## Livestock Disease-Management Practices Among Pastoralists and Agro-Pastoralists in Mvomero District, Tanzania.
-- id: 0e7dcf33921d · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43163796
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43163796' For more information check: https://de]
-
-## Single-cell transcriptome analysis of diabetic foot ulcers associates fibroblast dysfunction and CypA-BSG signalling with impaired healing
-- id: c21cc0e7c166 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-12 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/PMC/PMC13856185
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13856185' For more information check: https:/]
-
-## Diagnosis of congenital and acquired neutropenia
-- id: 13c0416a64d5 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/PMC/PMC13852827
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13852827' For more information check: https:/]
-
-## Lipid metabolism in ischemia–reperfusion injury and fibrotic repair: cell-specific mechanisms across the heart, kidney, liver, and lung
-- id: 7948e87e3e37 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-12 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/PMC/PMC13856880
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13856880' For more information check: https:/]
-
-## Species delimitation and Quaternary diversification in the Eupsophus vertebralis group (Anura: Alsodidae) from southern Chile.
-- id: 365cc4ab763b · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-09 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/MED/43159415
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43159415' For more information check: https://de]
-
-## Beyond immune effector cell therapy: non-T-cell–engaging strategies in follicular lymphoma
-- id: 7300dd4ea879 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/PMC/PMC13852749
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13852749' For more information check: https:/]
-
-## Clonal hematopoiesis of indeterminate potential and arterial thrombosis: mechanisms and clinical implications
-- id: c9c81d866d93 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-12T18:03 UTC
-- url: https://europepmc.org/article/PMC/PMC13852738
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13852738' For more information check: https:/]
-
-## 🔥 The bad news years of artificial intelligence
-- id: 374c69472f5a · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-12 · first seen: 2026-12-12T18:03 UTC
-- url: https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes
-- excerpt: Azeem’s sketchbook is an experimental format we’re trialling for paying members, where we share raw research notes, early frameworks, and unfinished ideas. They are the earliest indication of what I’m thinking through. Looking out into 2027, I see turbulence. The turbulence is going to last more than a year; several years, perhaps much longer. The hypothesis I come back to is simple: the bad news comes first. Here are my notes. The problems caused by AI are arriving quicker than the benefits. Harms have millions of fast actors, each ready to exploit the technology the moment it ships. The dama
