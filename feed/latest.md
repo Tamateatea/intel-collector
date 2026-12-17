@@ -1,6 +1,21 @@
 # Intel collector feed
-Generated 2026-12-16 23:26 UTC. Items first seen in the last 72 hours, newest first: 231.
+Generated 2026-12-17 05:47 UTC. Items first seen in the last 72 hours, newest first: 221.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Réponse institutionnelle aux récentes pétitions, correspondances anonymes et allégations concernant Africa CDC 17 December 2026 | Statement
+- id: da5436fe6573 · source: Africa CDC news · layer: Government · published: 2026-12-17 · first seen: 2026-12-17T05:47 UTC
+- url: https://africacdc.org/news-item/reponse-institutionnelle-aux-recentes-petitions-correspondances-anonymes-et-allegations-concernant-africa-cdc
+- excerpt: 16 décembre 2026 I. INTRODUCTION Dans l’accomplissement de son mandat continental de santé publique, Africa CDC est guidé par les principes de transparence, de redevabilité, d’intégrité, de bonne gouvernance et de respect de l’État de droit. Ces principes fondent les responsabilités de l’institution envers l’Union africaine, ses États membres, son personnel, ses partenaires et les populations africaines. Au cours des dernières semaines, plusieurs lettres anonymes, pétitions et autres communications ont été adressées aux chefs d’État et de gouvernement, à de hauts responsables de l’Union africa
+
+## Gene-editing animal study retracted following death of child
+- id: c9b987eaec1e · source: Nature news · layer: News · published: 2026-12-17 · first seen: 2026-12-17T05:47 UTC
+- url: https://www.nature.com/articles/d41586-026-04134-4
+- excerpt: A research paper describing the results of an experimental gene-editing therapy in animals has been retracted. The paper, which was published on 18 February in Nature1, came under scrutiny months later when media reported that a child in Shanghai had died after receiving the experimental therapy. A retraction notice, issued on 15 December, states that the journal’s editors found data inconsistencies, and issues with ethics approval for animal experiments and have “lost confidence in the reliability of the study”. Several of the paper’s authors disagree with the retraction, according to the not
+
+## Andy Burnham’s G20 to put health on global agenda
+- id: 879dfdb3174c · source: POLITICO Europe health care · layer: News · published: 2026-12-16 · first seen: 2026-12-17T05:47 UTC
+- url: https://www.politico.eu/article/andy-burnham-g20-health-global-agenda-uk
+- excerpt: LONDON — Britain wants its G20 next year to be about more than artificial intelligence. Andy Burnham’s Manchester summit will also put health back on the global agenda — as the prime minister looks to burnish Britain’s life sciences credentials. Two people with knowledge of conversations inside the U.K. government, granted anonymity to discuss the plans, said they expect there to be a health track under the U.K.’s presidency of the G20.
 
 ## Considering supporting Evitable?
 - id: 1bfd6ff1b0fa · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-16 · first seen: 2026-12-16T23:26 UTC
@@ -1091,68 +1106,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 7cf3fd87ffd5 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-14 · first seen: 2026-12-14T13:57 UTC
 - url: https://www.exponentialview.co/p/monday-data-how-is-ai-changing-who
 - excerpt: 📈 Monday data: How is AI changing who gets a first interview?The humble referral is back in businessNathan WarrenDec 14, 2026∙ Paid621ShareEntry-level jobs have become harder to get since 2023. A new paper1 suggests AI is part of the problem because it can write candidates’ job applications. Continue reading this post for free, courtesy of Azeem Azhar.Claim my free postOr purchase a paid subscription.Previous
-
-## Some things I got wrong (and right): Reflections on GFI’s first 10 years
-- id: 6c01319bddcb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-13 · first seen: 2026-12-13T23:45 UTC
-- url: https://forum.effectivealtruism.org/posts/ANHmAXFutbYJNBLb2/some-things-i-got-wrong-and-right-reflections-on-gfi-s-first
-- excerpt: Published on December 13, 2026 4:43 PM GMT GFI turned ten this year, and so I’ve been doing some thinking about what we got right and what we got wrong. The two most important things I think we got right: Doubling down on meat, after realizing the massive science and engineering challenge of reaching taste and price parity for both plant-based and cultivated meat. Realizing relatively early that, similarly, government funding in the billions would be necessary for the success of plant-based and cultivated meat. [1] I made the case for why this work matters for animals in my previous EA Forum p
-
-## Why I'm Skeptical of AI Existential Risk
-- id: e01610e14b45 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-13 · first seen: 2026-12-13T23:45 UTC
-- url: https://forum.effectivealtruism.org/posts/mHyEkMbtKjY3wsx7i/why-i-m-skeptical-of-ai-existential-risk
-- excerpt: Published on December 13, 2026 3:53 PM GMT This is a crosspost from my blog. In this post, I want to offer five reasons for why I’m skeptical of the idea of “AI existential risk,” which is, namely, the view that, as AI advances, it poses a significant risk of disempowering humanity. Reason #1: World governments aren’t concerned Given that governments across the world are constantly investigating emerging technologies and doing threat modeling in order to ensure national security, we would expect that, if AI truly poses an existential risk, world governments would be taking significant actions 
-
-## Announcing Sentient Futures Venture Studio and Fund
-- id: 20d23548de55 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-13 · first seen: 2026-12-13T23:45 UTC
-- url: https://forum.effectivealtruism.org/posts/avaRWhTnFEGCbF6Tz/announcing-sentient-futures-venture-studio-and-fund
-- excerpt: Published on December 13, 2026 1:50 PM GMT Summary We're launching the Sentient Futures Venture Studio & Fund to back people and projects that take nonhuman welfare and short AI timelines seriously. Most of the funding for AGI preparedness is directed towards decreasing existential risks for humans while most of the funding for animals does not take rapid AI progress into account. This venture studio and fund fills both gaps. We're raising $5M in seed funding. Give through every.org or recommend a grant to Sentient Futures through your donor-advised fund with "Venture Studio & Fund" as the gra
-
-## AI character under social pressure and across generations - my map of alignment, bet, and 2027 plan
-- id: 588c9a99b19f · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-13 · first seen: 2026-12-13T23:45 UTC
-- url: https://forum.effectivealtruism.org/posts/bsBtKBSJrAbDP3DKs/ai-character-under-social-pressure-and-across-generations-my
-- excerpt: Published on December 13, 2026 8:26 AM GMT Epistemic status: exploratory. A personal map of the AI safety landscape and research plan for 2027 as of December 2026, written by someone with a psychology and ML / AI background. Moderately confident in the map, less confident about which bets will pay off and should be pursued. Written to be corrected. TL;DR My mental model of which avenues of AI alignment are pursued includes five bets: make the model good, understand the model, contain the model, use AI to align AI, and build something different. One aspect of the first is incorporating good (so
-
-## Advancing Plant Pathogen Detection by Integrating High-Throughput Sequencing and Machine Learning: A Review.
-- id: 69b939d8e34c · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-12 · first seen: 2026-12-13T23:45 UTC
-- url: https://europepmc.org/article/MED/43179509
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43179509' For more information check: https://de]
-
-## Probe-based multiplex qRT-PCR assays to detect honeybee viruses infecting Australian and exotic honeybees.
-- id: 94c164e098ef · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-12 · first seen: 2026-12-13T23:45 UTC
-- url: https://europepmc.org/article/MED/43180113
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43180113' For more information check: https://de]
-
-## The reemergence and evolution of Chikungunya virus.
-- id: 5ee6e884765d · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-13T23:45 UTC
-- url: https://europepmc.org/article/MED/43178313
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43178313' For more information check: https://de]
-
-## Long-Term Theophylline Therapy in Mixed Movement Disorder Caused by an <i>ADCY5</i> Pathogenic Variant: A Pediatric Case Report.
-- id: b653e3426d20 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-10 · first seen: 2026-12-13T23:45 UTC
-- url: https://europepmc.org/article/MED/43178579
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43178579' For more information check: https://de]
-
-## Shrimp endogenous viral elements (EVE) correlate with survival in white spot syndrome virus (WSSV) challenges.
-- id: c4c8d8172065 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-13T23:45 UTC
-- url: https://europepmc.org/article/MED/43171346
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43171346' For more information check: https://de]
-
-## Genetic determinants of idiopathic nephrotic syndrome and its complications across diverse ancestries and therapy response.
-- id: 5c38cf1327fb · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-13T23:45 UTC
-- url: https://europepmc.org/article/MED/43173169
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43173169' For more information check: https://de]
-
-## Functional Dichotomy of Developmental Foxp3&lt;sup&gt;+&lt;/sup&gt; Treg Cell Subsets in the Visceral Adipose Tissue of Lean and Obese Mice.
-- id: 5effd6b5a1ed · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-11 · first seen: 2026-12-13T23:45 UTC
-- url: https://europepmc.org/article/MED/43173225
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43173225' For more information check: https://de]
-
-## The Maginot Trap of Nuclear AI
-- id: 49bcf62fea16 · source: ChinaTalk · layer: Substack · published: 2026-12-13 · first seen: 2026-12-13T23:45 UTC
-- url: https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai
-- excerpt: This essay is one of the winners of our Hot Nuke Summer contest! Joseph A. Getto is a recent graduate of the Heller School at Brandeis. He currently serves as an International Fellow with the Democratic Resilience Center at Helmut Schmidt University/University of the German Federal Armed Forces. In the years leading up to the Second World War, French military planners faced a problem: Nazi Germany was rearming, war seemed to loom just over the horizon, and France shared a 250-mile border with a resurgent and aggrieved adversary. They had seen this before. In 1914, Germany's Schlieffen Plan had
-
-## 🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++
-- id: 262c8cc2ac4d · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-13 · first seen: 2026-12-13T23:45 UTC
-- url: https://www.exponentialview.co/p/ev-614
-- excerpt: The level of deep insight you provide is unmatched. — Susan D. K., a paying member Subscribe now In this Sunday edition Azeem’s essay: Six scenarios for the “bad news years” of AI and what comes next Could AI outthink us by 2028? We model the economics of computing in orbit Plus: a possible dwarf planet, a VC firm’s survival kits and AI agents take over OpenRouter++ Applied AI MEMBER EVENT Join us for our next member event featuring EV member Dave Goldblatt . Dave has built products and backed other builders as an investor. He was an early Facebook employee, then co-founded a deep tech fund be

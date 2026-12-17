@@ -1,5 +1,38 @@
 [
  {
+  "id": "da5436fe6573",
+  "source": "Africa CDC news",
+  "layer": "Government",
+  "url": "https://africacdc.org/news-item/reponse-institutionnelle-aux-recentes-petitions-correspondances-anonymes-et-allegations-concernant-africa-cdc",
+  "title": "Réponse institutionnelle aux récentes pétitions, correspondances anonymes et allégations concernant Africa CDC 17 December 2026 | Statement",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-17T05:47:08.540836+00:00",
+  "summary": "",
+  "text_chars": 3143
+ },
+ {
+  "id": "c9b987eaec1e",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-04134-4",
+  "title": "Gene-editing animal study retracted following death of child",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-17T05:47:08.540836+00:00",
+  "summary": "",
+  "text_chars": 2579
+ },
+ {
+  "id": "879dfdb3174c",
+  "source": "POLITICO Europe health care",
+  "layer": "News",
+  "url": "https://www.politico.eu/article/andy-burnham-g20-health-global-agenda-uk",
+  "title": "Andy Burnham’s G20 to put health on global agenda",
+  "published": "2026-12-16",
+  "first_seen": "2026-12-17T05:47:08.540836+00:00",
+  "summary": "",
+  "text_chars": 440
+ },
+ {
   "id": "1bfd6ff1b0fa",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
@@ -2396,148 +2429,5 @@
   "first_seen": "2026-12-14T13:57:54.065696+00:00",
   "summary": "Entry-level jobs have become harder to get since 2023. A new paper 1 suggests AI is part of the problem because it can write candidates’ job applications. Read more",
   "text_chars": 412
- },
- {
-  "id": "6c01319bddcb",
-  "source": "EA Forum all posts (RSS)",
-  "layer": "Opportunity board",
-  "url": "https://forum.effectivealtruism.org/posts/ANHmAXFutbYJNBLb2/some-things-i-got-wrong-and-right-reflections-on-gfi-s-first",
-  "title": "Some things I got wrong (and right): Reflections on GFI’s first 10 years",
-  "published": "2026-12-13",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "Published on December 13, 2026 4:43 PM GMT GFI turned ten this year, and so I’ve been doing some thinking about what we got right and what we got wrong. The two most important things I think we got right: Doubling down on meat, after realizing the massive science and engineering challenge of reaching taste and price parity for both plant-based and cultivated meat. Realizing relatively early that, similarly, government funding in the billions would be necessary for the success of plant-based and cultivated meat. [1] I made the case for why this work matters for animals in my previous EA Forum p",
-  "text_chars": 25000
- },
- {
-  "id": "e01610e14b45",
-  "source": "EA Forum all posts (RSS)",
-  "layer": "Opportunity board",
-  "url": "https://forum.effectivealtruism.org/posts/mHyEkMbtKjY3wsx7i/why-i-m-skeptical-of-ai-existential-risk",
-  "title": "Why I'm Skeptical of AI Existential Risk",
-  "published": "2026-12-13",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "Published on December 13, 2026 3:53 PM GMT This is a crosspost from my blog. In this post, I want to offer five reasons for why I’m skeptical of the idea of “AI existential risk,” which is, namely, the view that, as AI advances, it poses a significant risk of disempowering humanity. Reason #1: World governments aren’t concerned Given that governments across the world are constantly investigating emerging technologies and doing threat modeling in order to ensure national security, we would expect that, if AI truly poses an existential risk, world governments would be taking significant actions ",
-  "text_chars": 6490
- },
- {
-  "id": "20d23548de55",
-  "source": "EA Forum all posts (RSS)",
-  "layer": "Opportunity board",
-  "url": "https://forum.effectivealtruism.org/posts/avaRWhTnFEGCbF6Tz/announcing-sentient-futures-venture-studio-and-fund",
-  "title": "Announcing Sentient Futures Venture Studio and Fund",
-  "published": "2026-12-13",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "Published on December 13, 2026 1:50 PM GMT Summary We're launching the Sentient Futures Venture Studio & Fund to back people and projects that take nonhuman welfare and short AI timelines seriously. Most of the funding for AGI preparedness is directed towards decreasing existential risks for humans while most of the funding for animals does not take rapid AI progress into account. This venture studio and fund fills both gaps. We're raising $5M in seed funding. Give through every.org or recommend a grant to Sentient Futures through your donor-advised fund with \"Venture Studio & Fund\" as the gra",
-  "text_chars": 6997
- },
- {
-  "id": "588c9a99b19f",
-  "source": "EA Forum all posts (RSS)",
-  "layer": "Opportunity board",
-  "url": "https://forum.effectivealtruism.org/posts/bsBtKBSJrAbDP3DKs/ai-character-under-social-pressure-and-across-generations-my",
-  "title": "AI character under social pressure and across generations - my map of alignment, bet, and 2027 plan",
-  "published": "2026-12-13",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "Published on December 13, 2026 8:26 AM GMT Epistemic status: exploratory. A personal map of the AI safety landscape and research plan for 2027 as of December 2026, written by someone with a psychology and ML / AI background. Moderately confident in the map, less confident about which bets will pay off and should be pursued. Written to be corrected. TL;DR My mental model of which avenues of AI alignment are pursued includes five bets: make the model good, understand the model, contain the model, use AI to align AI, and build something different. One aspect of the first is incorporating good (so",
-  "text_chars": 20501
- },
- {
-  "id": "69b939d8e34c",
-  "source": "Europe PMC biosecurity papers",
-  "layer": "Paper feed",
-  "url": "https://europepmc.org/article/MED/43179509",
-  "title": "Advancing Plant Pathogen Detection by Integrating High-Throughput Sequencing and Machine Learning: A Review.",
-  "published": "2026-12-12",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "{\"journalTitle\": \"Phytopathology\", \"pubType\": \"im; journal article\", \"authorString\": \"Zhang J, Xie S, Habiger J, Ochoa-Corona F, Ma L, Bodaghi S, Vidalakis G, Espindola AS.\"}",
-  "text_chars": 156
- },
- {
-  "id": "94c164e098ef",
-  "source": "Europe PMC biosecurity papers",
-  "layer": "Paper feed",
-  "url": "https://europepmc.org/article/MED/43180113",
-  "title": "Probe-based multiplex qRT-PCR assays to detect honeybee viruses infecting Australian and exotic honeybees.",
-  "published": "2026-12-12",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "{\"journalTitle\": \"J Virol Methods\", \"pubType\": \"im; journal article\", \"authorString\": \"Iqbal S, Ong JWL, Hair S, Kehoe MA.\"}",
-  "text_chars": 156
- },
- {
-  "id": "5ee6e884765d",
-  "source": "Europe PMC biosecurity papers",
-  "layer": "Paper feed",
-  "url": "https://europepmc.org/article/MED/43178313",
-  "title": "The reemergence and evolution of Chikungunya virus.",
-  "published": "2026-12-10",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "{\"journalTitle\": \"IMetaOmics\", \"pubType\": \"review; journal article\", \"authorString\": \"Zhang J, Sha K, Ye X, Luan Z, Shou Z, Wang L, Wang H, Liu S, Guo J, Zhu W, Sun Q, Qi Y, Zhang C, Wang J, Lu J, Wang Q.\"}",
-  "text_chars": 156
- },
- {
-  "id": "b653e3426d20",
-  "source": "Europe PMC biosecurity papers",
-  "layer": "Paper feed",
-  "url": "https://europepmc.org/article/MED/43178579",
-  "title": "Long-Term Theophylline Therapy in Mixed Movement Disorder Caused by an <i>ADCY5</i> Pathogenic Variant: A Pediatric Case Report.",
-  "published": "2026-12-10",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "{\"journalTitle\": \"Case Rep Neurol Med\", \"pubType\": \"journal article\", \"authorString\": \"Hause F, Taenzler D, Janson K, Sinz A.\"}",
-  "text_chars": 156
- },
- {
-  "id": "c4c8d8172065",
-  "source": "Europe PMC biosecurity papers",
-  "layer": "Paper feed",
-  "url": "https://europepmc.org/article/MED/43171346",
-  "title": "Shrimp endogenous viral elements (EVE) correlate with survival in white spot syndrome virus (WSSV) challenges.",
-  "published": "2026-12-11",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "{\"journalTitle\": \"PLoS One\", \"pubType\": \"research-article; journal article\", \"authorString\": \"Srisala J, Taengchaiyaphum S, Buathongkam P, Wongkhaluang P, Wongpim T, Phomklad S, Kaewlok K, Inkaew J, Laiphrom S, Powtongsook S, Flegel TW, Itsathitphaisarn O, Sritunyalucksana K.\"}",
-  "text_chars": 156
- },
- {
-  "id": "5c38cf1327fb",
-  "source": "Europe PMC biosecurity papers",
-  "layer": "Paper feed",
-  "url": "https://europepmc.org/article/MED/43173169",
-  "title": "Genetic determinants of idiopathic nephrotic syndrome and its complications across diverse ancestries and therapy response.",
-  "published": "2026-12-11",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "{\"journalTitle\": \"Nat Commun\", \"pubType\": \"research-article; journal article\", \"authorString\": \"Ke J, Mitrotti A, Ahram DF, Gupta Y, Lim TY, Elliott MD, Martinelli E, Wooden B, Bodria M, Westland R, Povysil G, Pisani I, Guglielmi F, Canetta P, Kil BH, Marasa M, Khan A, Caridi G, Cocchi E, Dharmadhikari AV, Izzi C, Morello W, Collino F, Gucev Z, Lozanovski VJ, Turudic D, Pontrelli P, Arapović A, Weng PL, Majce AS, Clemente N, Peruzzi L, Jain NG, Piva S, Fernandez HE, Uy NS, Chatterjee D, Appel GB, Radhakrishnan J, Santoriello D, Markowitz G, Batal I, Zibar L, Esposito P, Pezzuto A, Bonomini M, ",
-  "text_chars": 156
- },
- {
-  "id": "5effd6b5a1ed",
-  "source": "Europe PMC biosecurity papers",
-  "layer": "Paper feed",
-  "url": "https://europepmc.org/article/MED/43173225",
-  "title": "Functional Dichotomy of Developmental Foxp3&lt;sup&gt;+&lt;/sup&gt; Treg Cell Subsets in the Visceral Adipose Tissue of Lean and Obese Mice.",
-  "published": "2026-12-11",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "{\"journalTitle\": \"Nat Commun\", \"pubType\": \"research-article; journal article\", \"authorString\": \"Yilmazer A, Zevla DM, Aderhold A, Eugster A, Helbich SS, Boernert M, Torun B, Marsela E, Kirgin E, Gercken B, Semmer EA, Weiche S, Dahl A, Petzold A, Kershaw O, Chatzigeorgiou A, Delacher M, Schlenner S, Alexaki VI, Kretschmer K.\"}",
-  "text_chars": 156
- },
- {
-  "id": "49bcf62fea16",
-  "source": "ChinaTalk",
-  "layer": "Substack",
-  "url": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai",
-  "title": "The Maginot Trap of Nuclear AI",
-  "published": "2026-12-13",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "This essay is one of the winners of our Hot Nuke Summer contest! Joseph A. Getto is a recent graduate of the Heller School at Brandeis. He currently serves as an International Fellow with the Democratic Resilience Center at Helmut Schmidt University/University of the German Federal Armed Forces. In the years leading up to the Second World War, French military planners faced a problem: Nazi Germany was rearming, war seemed to loom just over the horizon, and France shared a 250-mile border with a resurgent and aggrieved adversary. They had seen this before. In 1914, Germany's Schlieffen Plan had",
-  "text_chars": 25000
- },
- {
-  "id": "262c8cc2ac4d",
-  "source": "Exponential View (Azeem Azhar)",
-  "layer": "Substack",
-  "url": "https://www.exponentialview.co/p/ev-614",
-  "title": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
-  "published": "2026-12-13",
-  "first_seen": "2026-12-13T23:45:04.545549+00:00",
-  "summary": "The level of deep insight you provide is unmatched. — Susan D. K., a paying member Subscribe now In this Sunday edition Azeem’s essay: Six scenarios for the “bad news years” of AI and what comes next Could AI outthink us by 2028? We model the economics of computing in orbit Plus: a possible dwarf planet, a VC firm’s survival kits and AI agents take over OpenRouter++ Applied AI MEMBER EVENT Join us for our next member event featuring EV member Dave Goldblatt . Dave has built products and backed other builders as an investor. He was an early Facebook employee, then co-founded a deep tech fund be",
-  "text_chars": 2383
  }
 ]
