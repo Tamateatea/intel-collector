@@ -1,6 +1,71 @@
 # Intel collector feed
-Generated 2026-12-17 18:25 UTC. Items first seen in the last 72 hours, newest first: 267.
+Generated 2026-12-17 22:48 UTC. Items first seen in the last 72 hours, newest first: 280.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Where you can help with AI safety communications work
+- id: 46dcb878d4f4 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://forum.effectivealtruism.org/posts/xFfxtMWLfBp72itry/where-you-can-help-with-ai-safety-communications-work
+- excerpt: Published on December 17, 2026 9:52 PM GMT Authorship: I structured this post, based on input from AI safety communications experts. Views expressed here are in a personal capacity, not on behalf of my employer (CEA). This post is modeled on Vael’s recent post on needs in the AI safety grassroots space . If you think it’s important for society (and government) to understand some basics of AI risk and take it seriously, communications is a very important tool! Why comms work? Areas where comms work is especially useful: Raising awareness. Most Americans are worried about AI and think it's movin
+
+## Announcing EA Summit Barcelona 2027: the first EA Summit in Spain (27 Feb)
+- id: e23512a7e3fc · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://forum.effectivealtruism.org/posts/9bkyeF6h6ZzQbFaAj/announcing-ea-summit-barcelona-2027-the-first-ea-summit-in
+- excerpt: Published on December 17, 2026 8:18 PM GMT We're excited to announce EA Summit Barcelona, the first EA Summit in Spain, taking place on Saturday 27 February 2027 in Barcelona. It's a one-day event aimed mainly at people who are new to effective altruism, organised by the EA Spain community with support from CEA's EA Summits programme and Ayuda Efectiva . What to expect An introduction to effective altruism Talks and workshops on EA cause areas such as global health and poverty, animal welfare, and AI safety and catastrophic risks, among others An opportunity fair with organisations working in 
+
+## Call for Applications: AIxNuclear Research Fellowship
+- id: 5b610ad1e7c9 · source: Council on Strategic Risks · layer: Organisation · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://councilonstrategicrisks.org/2026/12/17/call-for-applications-aixnuclear-research-fellowship-2
+- excerpt: The AIxNuclear Fellowship, a joint initiative from the Berkeley Risk and Security Lab (BRSL) and the Council on Strategic Risks (CSR), is designed to develop and support the next generation of experts who understand the complex and critical intersection between artificial intelligence (AI) and nuclear security. As the risks related to both AI and nuclear technologies continue to grow, there is an urgent need for professionals who can comprehend the technical, policy, and governance challenges posed by these fields, particularly when they converge. However, expertise in this niche is rare, and 
+
+## A Security Roadmap for Japan’s Renewable Energy Transition
+- id: dc7363338b4d · source: Council on Strategic Risks · layer: Organisation · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://councilonstrategicrisks.org/2026/12/17/a-security-roadmap-for-japans-renewable-energy-transition
+- excerpt: By Lily Boland and Tom Ellison Edited By Erin Sikorsky and Francesco Femia With contributions from Climate Bonds Initiative, Sasakawa Peace Foundation, Japan Climate Initiative, E3G, Institute for Energy Economics and Financial Analysis, and other members of the Renewable Energy is National Security (RENS) community of practice. Table of Contents Reproduction: The authors of this report invite open use of the information provided within for educational purposes, requiring only that the reproduced material clearly cite the source: Lily Boland and Tom Ellison. “A Security Roadmap for Japan’s Ren
+
+## China's Biotech Landscape: An Emergent Innovator Still Interdependent with the West
+- id: 89ff25a1eb35 · source: CSIS Global Health Policy Center · layer: Organisation · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://www.csis.org/podcasts/commonhealth/chinas-biotech-landscape-emergent-innovator-still-interdependent-west
+- excerpt: China's Biotech Landscape: An Emergent Innovator Still Interdependent with the West Subscribe and Listen China’s biotechnology sector is advancing rapidly, reshaping competition with the United States and China’s role in the global economy. Yet China remains dependent on the West for critical technologies, financing, and markets. Watch the launch discussion for our new report, China’s Biotech Landscape: An Emergent Innovator Still Interdependent with the West, which examines why China invests in biotechnology, what it prioritizes, and where its strengths and weaknesses lie. This is the first o
+
+## 17 December 2026 News release WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola
+- id: 038d005e6a7d · source: WHO news · layer: Government · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola
+- excerpt: The Director-General of the World Health Organization (WHO), Dr Tedros Adhanom Ghebreyesus, has arrived in the Democratic Republic of the Congo (DRC) for his third official visit to the country since the declaration, in May 2026, of the Ebola disease outbreak caused by the Bundibugyo virus. The mission comes at a critical juncture in the response, which has been affected by the persistent insecurity that is driving high levels of virus transmission, especially in the four provinces where armed violence continues. Despite these challenges, scientific research into vaccines and therapeutics cont
+
+## 17 December 2026 Departmental update WHO global assessment reveals stronger health information systems
+- id: 89a2eeb37c35 · source: WHO news · layer: Government · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://www.who.int/news/item/17-12-2026-who-global-assessment-reveals-stronger-health-information-systems
+- excerpt: Countries are making measurable progress in strengthening their health information systems, but turning data into evidence-informed decisions remains a major challenge, according to the World Health Organization’s (WHO) second global SCORE assessment. The findings reveal substantial improvements in countries’ capacity to count births, deaths and causes of death and to monitor health sector progress and performance. However, persistent inequalities, fragmented digital health systems and financing gaps continue to limit the potential of health data to inform policies, improve health services and
+
+## Delivering on immunization recovery: Big Catch-Up results, lessons and way forward
+- id: 6f7b20548fd0 · source: WHO news · layer: Government · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://www.who.int/publications/i/item/9789240127050
+- excerpt: Delivering on immunization recovery: Big Catch-Up results, lessons and way forward Overview Launched in April 2023 in response to backsliding of immunization coverage due to the COVID-19 pandemic, the Big Catch-Up is a global initiative aiming to quickly catch up children missing vaccine doses, to restore global immunization levels, and to strengthen immunization systems. This initiative brought together stakeholders including Ministries of Health, health workers, community volunteers, civil society organizations, local leaders, donors and development partners at country, regional and global l
+
+## Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them
+- id: dabc47483c24 · source: Nature news · layer: News · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://www.nature.com/articles/d41586-026-04156-y
+- excerpt: Leading artificial-intelligence company Anthropic has unveiled hundreds of biological “conjectures” generated by a small army of its Claude AI agents instructed to hunt for unusual patterns in publicly available genomic and protein-structure data. The company says the conjectures, as it calls them, are not yet proven findings but are more than hypotheses, because they are supported by computational analysis of biological data and existing scientific literature. A handful have also been tested in biochemical experiments, which support their predicted activities, but none has been confirmed in a
+
+## Scientists vow to protect academic freedom after far-right win in Germany
+- id: 2fae384b91d0 · source: Nature news · layer: News · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://www.nature.com/articles/d41586-026-04053-4
+- excerpt: The rise of a far-right party to power in the German state of Saxony-Anhalt is raising fears among the nation’s researchers that science might be disrupted. Although the Alternative for Germany (AfD) party leads only one state, researchers say that any erosion of academic standards risks damaging the attractiveness and reputation of German academia as a whole. On 8 December, the AfD took power in the eastern state of Saxony-Anhalt, becoming the first far-right party to lead a German state since the Second World War. Lawmakers voted to make AfD politician Ulrich Siegmund the state’s premier aft
+
+## This Moon rock could be long-sought piece of lunar mantle
+- id: 6705f2f6d07b · source: Nature news · layer: News · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://www.nature.com/articles/d41586-026-04158-w
+- excerpt: A Japanese lander has uncovered a rock on the lunar surface that probably originated from the Moon’s mantle, according to a study published on 17 December in Science1. Scientists have hoped to study material from the mantle — which sits below the Moon’s crust — for decades, to better understand how the lunar body formed. But the limited amount of lunar samples that have been collected on the Moon and returned to Earth have not been shown to definitively contain mantle material. “The prevailing view is that we don’t have any of the Moon’s mantle,” says Eleanor Jennings, a geochemist at Birkbeck
+
+## No oxygen? No problem! Simplifying the synthesis of anaerobic proteins
+- id: aee47153059f · source: Nature news · layer: News · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://www.nature.com/articles/d41586-026-04022-x
+- excerpt: The study of oxygen-sensitive proteins from microbes that cannot tolerate exposure to the air just got easier with the development of two methods to generate those proteins in cell-free extracts. Normally, work with oxygen-sensitive organisms and molecules requires scientists to put their experiments and their gloved arms inside an oxygen-free, or anaerobic, chamber. This makes for a cumbersome process in a cramped space, and researchers sometimes get their arms stuck and require rescue from a colleague. Two alternative methods, reported on 12 November on bioRxiv1 and not yet peer-reviewed, si
+
+## I’ve Started a Podcast: Organize Against the Machine
+- id: 0e39683580d4 · source: Obsolete (Garrison Lovely) · layer: Substack · published: 2026-12-17 · first seen: 2026-12-17T22:48 UTC
+- url: https://www.obsolete.pub/p/organize-against-the-machine
+- excerpt: As much as my recent book Obsolete is a challenge to skeptics to take AI’s risks more seriously, it is also a broadside against the way the AI safety community has historically approached the problem. I concluded that we desperately need to get organized to stop the industry’s race to replace us. The book has a lot more to say about that race than about how we get organized, so I wanted to start a podcast with an expert on the other piece of the puzzle. I had long admired labor organizer Cassie Pritchard’s Twitter—truly a must-follow—and noticed she was sounding pretty alarmed about this whole
 
 ## I visited global health projects in Nigeria. This is why I keep giving.
 - id: 11e7aea50fc9 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-17 · first seen: 2026-12-17T18:25 UTC
