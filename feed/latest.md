@@ -1,6 +1,191 @@
 # Intel collector feed
-Generated 2026-12-17 05:47 UTC. Items first seen in the last 72 hours, newest first: 221.
+Generated 2026-12-17 12:56 UTC. Items first seen in the last 72 hours, newest first: 258.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Giving got a lot harder
+- id: 0c7db49daec4 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-17 · first seen: 2026-12-17T12:56 UTC
+- url: https://forum.effectivealtruism.org/posts/J76MuuNehhjvjGbQL/giving-got-a-lot-harder
+- excerpt: Published on December 17, 2026 8:58 AM GMT This post is shared in the spirit of Draft Amnesty. It had been on my list for a few weeks, but I never got around to polishing it, so I have now just rushed it out. I want to start with what I still believe: people should give and they should give more. If you are in the richest 10% of the global population, you should strongly consider giving away more money and contributing to a better world that way. The marginal euro that you spend on yourself or your family could probably be better spent helping others. That was my motivation for signing the Giv
+
+## Ten Years of Giving What We Can
+- id: 2ebf776c3b2f · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://forum.effectivealtruism.org/posts/N5nRaDj2Wogiyqiwq/ten-years-of-giving-what-we-can
+- excerpt: Published on December 16, 2026 9:47 PM GMT This year I'm celebrating my 10th year as a member of Giving What We Can! I recently wrote this post on my blog for a general audience, but since it is Why I Donate week I figured I might as well share it here too. Here are some things I know or believe to be true: If you have a yearly income of 20.000€ (very modest by Western standards), you are among the wealthiest 10% people in the world. If your income is 60.000€, you are among the 1% (source: how rich am I? ). Many people can donate a meaningful part of their income (e.g. 10%) to good causes whil
+
+## 15 December 2026 Departmental update WHO launches first global report on food safety, highlighting progress and priorities for action towards 2030
+- id: 91638df1ba5f · source: WHO news · layer: Government · published: 2026-12-15 · first seen: 2026-12-17T12:56 UTC
+- url: https://www.who.int/news/item/15-12-2026-who-launches-first-global-report-on-food-safety--highlighting-progress-and-priorities-for-action-towards-2030
+- excerpt: WHO's first global report on food safety assesses progress towards global targets, identifies persistent gaps in national food safety systems and outlines practical pathways to accelerate action towards 2030. The World Health Organization (WHO) has released its first WHO global report on food safety: progress and pathways towards stronger food safety systems and global cooperation. Published midway through implementation of the WHO Global Strategy for Food Safety 2022–2030, the report provides an overview of progress towards global food safety targets, persistent challenges and opportunities t
+
+## Science in 2027: the discoveries to watch for in the coming year
+- id: a21a21119bfe · source: Nature news · layer: News · published: 2026-12-17 · first seen: 2026-12-17T12:56 UTC
+- url: https://www.nature.com/articles/d41586-026-03975-3
+- excerpt: More AI bombshells Artificial intelligence made headlines this year with claims that models had solved some of mathematics’ most challenging problems, including the 167-year-old Riemann hypothesis and a Millennium Prize problem concerning the Navier–Stokes equations. These breakthroughs have prompted debate and left many mathematicians concerned about the future of their profession. In 2027, AI could start to make similar inroads into theoretical physics. Next year, researchers might also start to see practical applications of materials and drugs designed by AI. A clinical trial is already und
+
+## Retinas, robots and rainforests: experts explain a year of remarkable science
+- id: 6b37329986e9 · source: Nature news · layer: News · published: 2026-12-17 · first seen: 2026-12-17T12:56 UTC
+- url: https://www.nature.com/articles/d41586-026-03860-z
+- excerpt: - NEWS AND VIEWS Retinas, robots and rainforests: experts explain a year of remarkable science January: Illuminating a 350-year mystery about bird eyes Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout Nature 660, 995-998 (2026) doi: https://doi.org/10.1038/d41586-026-03860-z
+
+## What does Jason Arday’s death mean for sociology?
+- id: 16eb969f6d4d · source: Nature news · layer: News · published: 2026-12-17 · first seen: 2026-12-17T12:56 UTC
+- url: https://www.nature.com/articles/d41586-026-03873-8
+- excerpt: In August, the night after educational sociologist Jason Arday had been found dead at his home in London, Fadoua Govaerts couldn’t sleep. Her mind was churning. She’d first come across Arday at a conference of the British Sociological Association in April, when he’d spoken at the plenary session about the persecution of Black scholars1. Racism: Overcoming science’s toxic legacy Arday’s scholarship focused on racial inequality, informed by his own experiences of neurodiversity, racism and disadvantage. In 2023, aged 37, he became the youngest Black professor at the University of Cambridge, UK —
+
+## Read more about "Energy and Climate Summit 2027"
+- id: 819804e2633f · source: Friends of Europe events · layer: Events · published: 2026-12-17 · first seen: 2026-12-17T12:56 UTC
+- url: https://www.friendsofeurope.org/events/energy-and-climate-summit-2027
+- excerpt: 
+
+## Read more about "Policy Voices | Is Europe ageing fairly? Health: trust and sustainability"
+- id: e777e2b20a14 · source: Friends of Europe events · layer: Events · published: 2026-12-17 · first seen: 2026-12-17T12:56 UTC
+- url: https://www.friendsofeurope.org/insights/policy-voices-is-europe-ageing-fairly-health-trust-and-sustainability
+- excerpt: 
+
+## Something in the Air Tonight: The In-explication of Atmosphere in Cold War Aerobiology.
+- id: c54f694231bd · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43196433
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43196433' For more information check: https://de]
+
+## Near-complete genome sequence of a clade 2.3.4.4b H5N1 highly pathogenic avian influenza virus detected in New Zealand.
+- id: a0a1dfbe28a2 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43196540
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43196540' For more information check: https://de]
+
+## Cyberattacks on healthcare institutions and biomedical laboratories: a systematic OSINT-based media analysis
+- id: ba2f28f43d25 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-17 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/PMC/PMC13874187
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13874187' For more information check: https:/]
+
+## Establishment and application of a TaqMan RT-qPCR assay for the rapid detection of Penaeus vannamei picornavirus (PvPV).
+- id: c2bbe226651c · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43198853
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43198853' For more information check: https://de]
+
+## Genomic epidemiology of the 2017-2023 outbreak of Mycoplasma bovis sequence type ST21 in New Zealand.
+- id: b8ee847ef549 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43197772
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43197772' For more information check: https://de]
+
+## Compliance with the National Institutes of Health's Requirement to Publicly Post Institutional Biosafety Committee Meeting Minutes Among the Top Funded Institutions: A Bioethics Perspective.
+- id: 093c82b4c706 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43194977
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43194977' For more information check: https://de]
+
+## Chronic stress induces CD47-linked tumor-cell resistance to macrophage phagocytosis through β-adrenergic signaling in lung adenocarcinoma.
+- id: 8958028c766a · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43198273
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43198273' For more information check: https://de]
+
+## The Growing Challenge of Antimicrobial Resistance in African Veterinary Medicine: Evidence, Gaps and Future Priorities
+- id: ae00314b9e13 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/PPR/PPR1395026
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1395026' For more information check: https://]
+
+## The G464S mutation in CYP51B confers resistance to demethylation inhibitor fungicides in Fusarium pseudograminearum.
+- id: f58bdd0d32ff · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43194481
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43194481' For more information check: https://de]
+
+## Newcastle disease - Epidemiological situation in the EU in 2023-2026 and available vaccines.
+- id: 8d1f6714053f · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-14 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43194964
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43194964' For more information check: https://de]
+
+## Identification of Two Novel HIV-1 Unique Recombinant Forms (CRF01_AE/CRF07_BC and CRF01_AE/CRF08_BC) in Shenzhen, China.
+- id: fcfd7bb0c0cf · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43199390
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43199390' For more information check: https://de]
+
+## Field persistence and infectivity of white spot syndrome virus in shrimp pond sediments in Southern India.
+- id: 0dce7b99799f · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43197358
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43197358' For more information check: https://de]
+
+## Artificial Intelligence- Enabled Multi-Omics Discovery of Host-Directed Broad-Spectrum Antivirals for Respiratory Viral Infections.
+- id: 80f61924c2f6 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43198792
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43198792' For more information check: https://de]
+
+## Long Non-Coding RNAs in Poultry Immune Responses: Epigenetic Mechanisms and Roles in Major Bacterial Diseases.
+- id: 609344df99ec · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43192740
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43192740' For more information check: https://de]
+
+## JAK1 Gain-of-Function Mutation in L-HES.
+- id: d221d870fda2 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43196482
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43196482' For more information check: https://de]
+
+## [Real-world effectiveness of nirsevimab against RSV-related lower respiratory tract infections among infants in Shanghai City from 2024 to 2025].
+- id: cccbf8f02192 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43194397
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43194397' For more information check: https://de]
+
+## Combined EEG, aEEG and MRI biomarkers in the neonatal period to predict neurodevelopmental outcomes in infants with neonatal encephalopathy: a diagnostic test accuracy systematic review and Bayesian m
+- id: 60150db09a8e · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/41663195
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/41663195' For more information check: https://de]
+
+## A knowledge-based distance metric highlights underperformance of variant effect predictors on gain-of-function missense variants.
+- id: 90447db52311 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43198521
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43198521' For more information check: https://de]
+
+## A G282V substitution in the DI-DII hinge of Zika virus envelope protein impairs viral entry and attenuates neurovirulence while retaining immunogenicity and reducing viral dissemination in mice.
+- id: b5463334ff0a · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43196808
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43196808' For more information check: https://de]
+
+## The platelet-type von Willebrand disease variant p.Leu194Phe enhances GPIbα affinity for VWF through altered conformational dynamics.
+- id: 62222c9e6c90 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43194606
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43194606' For more information check: https://de]
+
+## TDP-43 toxic gain of function links ALS, FTD and Alzheimer's disease via mis-splicing.
+- id: b9d433551a43 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43199574
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43199574' For more information check: https://de]
+
+## Functional stratification of GRIN variants reveals context-dependent NMDA receptor dysfunction
+- id: 7afe5ba47ff0 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/PPR/PPR1395880
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1395880' For more information check: https://]
+
+## Allosteric role of STIM1 CC1 mediated by conserved L265 during CRAC Channel activation
+- id: ffda30bf6e9d · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/PPR/PPR1395844
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1395844' For more information check: https://]
+
+## O-glycosylated CD43 calibrates type 17 T cell-dependent immunity.
+- id: d421b41830ed · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/MED/43191591
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43191591' For more information check: https://de]
+
+## Clinical and Functional Significance of N-acetyltransferase 9 in Hepatocellular Carcinoma
+- id: 3a0f2e047108 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-17T12:56 UTC
+- url: https://europepmc.org/article/PPR/PPR1395985
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1395985' For more information check: https://]
+
+## HOME/COM/2026/2538
+- id: 0b14ab6abe2f · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-17 · first seen: 2026-12-17T12:56 UTC
+- url: https://eu-careers.europa.eu/jobs/policy-officer-33_en
+- excerpt: Reference number: HOME/COM/2026/2538 Application deadline: Institution: European Commission Location: Brussels, Belgium Domain: Crisis management and Internal security Contract type: Temporary staff Grade: AD 5 - AD 7 Unit: HOME.F.2 - Schengen evaluations, Belgium, Netherlands, Luxembourg Directorate-General or Department: DG HOME - Migration and Home Affairs Vacancy notice HOME/COM/2026/2538 Single application form HOME/COM/2026/2538
+
+## R&D Events Manager
+- id: c880dde7051a · source: CEPI vacancies · layer: Jobs · published: not shown · first seen: 2026-12-17T12:56 UTC
+- url: https://cepi.my.salesforce-sites.com/careers/xcdrecruit__ExternalPositions#vac-0475
+- excerpt: CEPI vacancies R&D Events Manager VAC-0475 Research and Development Events and Admin CEPI UK 03/01/2027 
+
+## Poll: Voters want the next president to back an AI slowdown
+- id: 3613cc98cdb0 · source: Transformer (Shakeel Hashim) · layer: Substack · published: 2026-12-17 · first seen: 2026-12-17T12:56 UTC
+- url: https://www.transformernews.ai/p/poll-voters-want-the-next-president
+- excerpt: A clear majority of Americans are more likely to back a 2028 US presidential candidate calling for a slower, more cautious approach to AI development, according to new polling commissioned by Transformer . Almost six in 10 would be somewhat or much more likely to back a candidate who said they would “slow down development of the most powerful AI until we know it is safe,” with three in 10 saying they would be much more likely to do so. In contrast, almost 40% said they would be much less likely to support a candidate who wanted to “speed up American AI development by cutting the regulations th
+
+## The LARP Gap
+- id: 18b16f8e3f8e · source: ChinaTalk · layer: Substack · published: 2026-12-17 · first seen: 2026-12-17T12:56 UTC
+- url: https://www.chinatalk.media/p/the-larp-gap
+- excerpt: I recently caught up with a friend who, after a decade in technology and policy analysis, just finished a stint as a senior advisor to a Western head of state. Their takeaway: “80% of the job is manipulating people to manipulate other people.” The last time they’d gotten so many reps at that was on the playground. Call it the LARP (live-action role-playing) gap: the distance between knowing what government should do and knowing how to make things happen through other people. Contrast this with the modern-day CCP. The Chinese system selects leaders who have honed their Wolf Hall , LBJ-haranguin
 
 ## Réponse institutionnelle aux récentes pétitions, correspondances anonymes et allégations concernant Africa CDC 17 December 2026 | Statement
 - id: da5436fe6573 · source: Africa CDC news · layer: Government · published: 2026-12-17 · first seen: 2026-12-17T05:47 UTC
