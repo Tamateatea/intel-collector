@@ -1,5 +1,93 @@
 [
  {
+  "id": "3cfd00c79f54",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/JNYGt33oLrXDaACsa/why-i-donate-half-my-income",
+  "title": "Why I donate half my income",
+  "published": "2026-12-18",
+  "first_seen": "2026-12-18T08:20:24.981006+00:00",
+  "summary": "Published on December 18, 2026 2:47 AM GMT When I tell people outside of EA that I donate half my income, many ask how that is even possible. I say that I earn like upper middle class, live like middle class, and donate like upper class. The key is to control lifestyle inflation. Moving from how to why, I was first motivated to save lives in the present generation, and I'm excited that Alliance to Feed the Earth in Disasters ( ALLFED ) likely saves expected lives more cost-effectively than GiveWell-recommended charities according to an external evaluation . But I am most motivated by the impac",
+  "text_chars": 1920
+ },
+ {
+  "id": "f3139da7c6cd",
+  "source": "POLITICO Europe health care",
+  "layer": "News",
+  "url": "https://www.politico.eu/article/eu-europe-next-drugs-agency-chief-wants-science-to-do-the-talking",
+  "title": "Europe’s drugs agency will be ‘predictable’ and ‘agile,’ says incoming chief",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-18T08:20:24.981006+00:00",
+  "summary": "",
+  "text_chars": 776
+ },
+ {
+  "id": "ec693d2199e4",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/PPR/PPR1396728",
+  "title": "The role of farm communities in collaborative biosecurity decision-making",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-18T08:20:24.981006+00:00",
+  "summary": "{\"pubType\": \"preprint\", \"authorString\": \"López MJH, Burrell A, Harrison M, Sweeney S, McCall K, Manzanilla EG, Regan Á.\"}",
+  "text_chars": 156
+ },
+ {
+  "id": "99295f628766",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/PPR/PPR1396636",
+  "title": "Metagenomic analysis of microbial community structure and source tracking characteristics across different production stages in Tibetan pig farm environments",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-18T08:20:24.981006+00:00",
+  "summary": "{\"pubType\": \"preprint\", \"authorString\": \"Wang G, Zhao Y, Luo R, Wei M, Zhang J, Shang P, Zhang H.\"}",
+  "text_chars": 156
+ },
+ {
+  "id": "a3456eb0081a",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/PPR/PPR1397226",
+  "title": "PPM1D Gain-of-Function Variants Attenuate DNA Damage Response Signaling in Human Neural Cells",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-18T08:20:24.981006+00:00",
+  "summary": "{\"pubType\": \"preprint\", \"authorString\": \"Soorajkumar A, Pedrosa E, Guzik H, Lee C, Lachman H.\"}",
+  "text_chars": 156
+ },
+ {
+  "id": "6a0ac1857fc5",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/PPR/PPR1397241",
+  "title": "Pore blockade as a mutation-agnostic strategy for TRPV4 channelopathies",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-18T08:20:24.981006+00:00",
+  "summary": "{\"pubType\": \"preprint\", \"authorString\": \"Wang J, Zhang X, Zhou Y, Liu X, Xu Y, Ge B, Yang F.\"}",
+  "text_chars": 156
+ },
+ {
+  "id": "0f621156eaf6",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/PPR/PPR1397355",
+  "title": "Anatomic Site Determines the Prognostic Value of TP53 Alteration in Biliary Tract Cancer",
+  "published": "2026-12-16",
+  "first_seen": "2026-12-18T08:20:24.981006+00:00",
+  "summary": "{\"pubType\": \"preprint\", \"authorString\": \"Chan K, Zhao J, Chi JC, Leow A, Zhi L, Song J, Kudrimoti S, Kamgarhaghighi Y, Liang B, Pan M.\"}",
+  "text_chars": 156
+ },
+ {
+  "id": "732054b304b9",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/PPR/PPR1396548",
+  "title": "Multi-Omics Analysis and Experimental Validation Identify Candidate Urolithin A-Associated Genes in Diabetic Kidney Disease",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-18T08:20:24.981006+00:00",
+  "summary": "{\"pubType\": \"preprint\", \"authorString\": \"Chen Y, Shi W, Bai L, Ji Z, Fu P, Liang C, Zhao S, Chi Y, Liu M.\"}",
+  "text_chars": 156
+ },
+ {
   "id": "2861cfb158c1",
   "source": "Europe PMC biosecurity papers",
   "layer": "Paper feed",

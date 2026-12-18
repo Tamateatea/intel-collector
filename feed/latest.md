@@ -1,6 +1,46 @@
 # Intel collector feed
-Generated 2026-12-18 02:16 UTC. Items first seen in the last 72 hours, newest first: 282.
+Generated 2026-12-18 08:20 UTC. Items first seen in the last 72 hours, newest first: 290.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Why I donate half my income
+- id: 3cfd00c79f54 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-18 · first seen: 2026-12-18T08:20 UTC
+- url: https://forum.effectivealtruism.org/posts/JNYGt33oLrXDaACsa/why-i-donate-half-my-income
+- excerpt: Published on December 18, 2026 2:47 AM GMT When I tell people outside of EA that I donate half my income, many ask how that is even possible. I say that I earn like upper middle class, live like middle class, and donate like upper class. The key is to control lifestyle inflation. Moving from how to why, I was first motivated to save lives in the present generation, and I'm excited that Alliance to Feed the Earth in Disasters ( ALLFED ) likely saves expected lives more cost-effectively than GiveWell-recommended charities according to an external evaluation . But I am most motivated by the impac
+
+## Europe’s drugs agency will be ‘predictable’ and ‘agile,’ says incoming chief
+- id: f3139da7c6cd · source: POLITICO Europe health care · layer: News · published: 2026-12-17 · first seen: 2026-12-18T08:20 UTC
+- url: https://www.politico.eu/article/eu-europe-next-drugs-agency-chief-wants-science-to-do-the-talking
+- excerpt: The EU drugs agency’s next chief sees the regulator’s scientific rigor as a global competitive advantage, making Europe a predictable market for pharma companies to do business in. In her first media interview after her nomination Wednesday, María Lamas said the European Medicines Agency would stay in its lane as a medicines regulator first and foremost — with its role being to ensure that all medicines in Europe are safe and effective — but by being "predictable" and "agile," the agency could help strengthen Europe as a place to do pharmaceutical development. “I’m very conscious of the moment
+
+## The role of farm communities in collaborative biosecurity decision-making
+- id: ec693d2199e4 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-17 · first seen: 2026-12-18T08:20 UTC
+- url: https://europepmc.org/article/PPR/PPR1396728
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1396728' For more information check: https://]
+
+## Metagenomic analysis of microbial community structure and source tracking characteristics across different production stages in Tibetan pig farm environments
+- id: 99295f628766 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-17 · first seen: 2026-12-18T08:20 UTC
+- url: https://europepmc.org/article/PPR/PPR1396636
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1396636' For more information check: https://]
+
+## PPM1D Gain-of-Function Variants Attenuate DNA Damage Response Signaling in Human Neural Cells
+- id: a3456eb0081a · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-17 · first seen: 2026-12-18T08:20 UTC
+- url: https://europepmc.org/article/PPR/PPR1397226
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1397226' For more information check: https://]
+
+## Pore blockade as a mutation-agnostic strategy for TRPV4 channelopathies
+- id: 6a0ac1857fc5 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-17 · first seen: 2026-12-18T08:20 UTC
+- url: https://europepmc.org/article/PPR/PPR1397241
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1397241' For more information check: https://]
+
+## Anatomic Site Determines the Prognostic Value of TP53 Alteration in Biliary Tract Cancer
+- id: 0f621156eaf6 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-18T08:20 UTC
+- url: https://europepmc.org/article/PPR/PPR1397355
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1397355' For more information check: https://]
+
+## Multi-Omics Analysis and Experimental Validation Identify Candidate Urolithin A-Associated Genes in Diabetic Kidney Disease
+- id: 732054b304b9 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-17 · first seen: 2026-12-18T08:20 UTC
+- url: https://europepmc.org/article/PPR/PPR1396548
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1396548' For more information check: https://]
 
 ## Dual-Mechanism Strategy Enabled by Biomimetic Nanocrystals Promotes Mesenchymal Stem Cell Engraftment and Ameliorates Pulmonary Fibrosis.
 - id: 2861cfb158c1 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-18T02:16 UTC
