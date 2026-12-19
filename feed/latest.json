@@ -1,5 +1,71 @@
 [
  {
+  "id": "d42eeaa253b4",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/LQqdwi5S5ewMRADGK/why-i-donate-the-bottleneck-was-money-not-me",
+  "title": "Why I donate: the bottleneck was money, not me",
+  "published": "2026-12-19",
+  "first_seen": "2026-12-19T16:59:14.813607+00:00",
+  "summary": "Published on December 19, 2026 3:37 PM GMT For as long as I can remember, I've wanted my life to make a difference. For me that has always been bound up with my Christian faith: the conviction that what I have isn't really mine, and that loving my neighbour doesn't stop at the people I happen to live near. In 2009 I spent time teaching at a school in Tanzania. It was a formative experience, but at some point I did the maths: the cost of me being there could have paid a proper teacher there for about two years. That stuck with me. In global health and development, the bottleneck is often money,",
+  "text_chars": 2448
+ },
+ {
+  "id": "bb9145c14002",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/MED/43211391",
+  "title": "Biosecurity on poultry farms in Europe: A meta-review of reporting gaps.",
+  "published": "2026-12-16",
+  "first_seen": "2026-12-19T16:59:14.813607+00:00",
+  "summary": "{\"journalTitle\": \"Res Vet Sci\", \"pubType\": \"im; review; journal article\", \"authorString\": \"Mahmood Q, Piccirillo A, Ekiri AB, Kozel K, Meling S, Olsen A, Nielsen SS, Chantziaras I.\"}",
+  "text_chars": 156
+ },
+ {
+  "id": "514cc6977b2e",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/MED/43211967",
+  "title": "Cycloastragenol Attenuates Airway Inflammation in Type 2-High Asthma via Modulation of FUNDC1-Related Mitophagy.",
+  "published": "2026-12-18",
+  "first_seen": "2026-12-19T16:59:14.813607+00:00",
+  "summary": "{\"journalTitle\": \"Eur J Pharmacol\", \"pubType\": \"im; journal article\", \"authorString\": \"Wu Y, Ruan Z, Wang Y, Yu H, Choi W, Zhu X, Zhu H, Zhou Y, Shi Y, Li Y, Wuniqiemu T, Dong J.\"}",
+  "text_chars": 156
+ },
+ {
+  "id": "00a53f1d915f",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/MED/43213299",
+  "title": "Pto evolved from malectin-like RLKs phosphorylates AvrPtoB to promote Prf-mediated immunity in Solanum pimpinellifolium.",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-19T16:59:14.813607+00:00",
+  "summary": "{\"journalTitle\": \"Plant Cell\", \"pubType\": \"im; journal article\", \"authorString\": \"Liu L, Zhang X, Gong Z, Shi J, Chen Q, Wu W, Ye J, Wang W, Liu J, Xu N.\"}",
+  "text_chars": 156
+ },
+ {
+  "id": "4584bd067d05",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/MED/43211551",
+  "title": "Preventive bivalent fusion vaccines against botulinum neurotoxin serotypes A and F: Design and efficacy of receptor-binding domain-based constructs.",
+  "published": "2026-12-18",
+  "first_seen": "2026-12-19T16:59:14.813607+00:00",
+  "summary": "{\"journalTitle\": \"Biochem Biophys Res Commun\", \"pubType\": \"im; journal article\", \"authorString\": \"Zhang X, Song YY, Zhang CC, Tang QJ, Wang JR, Hu X, Lu JS, Yu S, Wang R, Du P, Gao C, Pang XB, Xin WW, Yu YZ.\"}",
+  "text_chars": 156
+ },
+ {
+  "id": "b89a28ea5ebc",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/PMC/PMC13883612",
+  "title": "Mitochondrial Supply Failure in Diabetic Peripheral Neuropathy: Satellite Glial Cells as Intercellular Mitochondrial Donors and Therapeutic Targets",
+  "published": "2026-12-18",
+  "first_seen": "2026-12-19T16:59:14.813607+00:00",
+  "summary": "{\"journalTitle\": \"Glia\", \"pubType\": \"review-article; review; journal article\", \"authorString\": \"Zhang S, Yu C, Li Y, Guo B, Liu Z, Liu J, Zang H, Liu Z.\"}",
+  "text_chars": 156
+ },
+ {
   "id": "f541cc179441",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",

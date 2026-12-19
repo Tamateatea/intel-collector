@@ -1,6 +1,36 @@
 # Intel collector feed
-Generated 2026-12-19 11:57 UTC. Items first seen in the last 72 hours, newest first: 272.
+Generated 2026-12-19 16:59 UTC. Items first seen in the last 72 hours, newest first: 278.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Why I donate: the bottleneck was money, not me
+- id: d42eeaa253b4 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-19 · first seen: 2026-12-19T16:59 UTC
+- url: https://forum.effectivealtruism.org/posts/LQqdwi5S5ewMRADGK/why-i-donate-the-bottleneck-was-money-not-me
+- excerpt: Published on December 19, 2026 3:37 PM GMT For as long as I can remember, I've wanted my life to make a difference. For me that has always been bound up with my Christian faith: the conviction that what I have isn't really mine, and that loving my neighbour doesn't stop at the people I happen to live near. In 2009 I spent time teaching at a school in Tanzania. It was a formative experience, but at some point I did the maths: the cost of me being there could have paid a proper teacher there for about two years. That stuck with me. In global health and development, the bottleneck is often money,
+
+## Biosecurity on poultry farms in Europe: A meta-review of reporting gaps.
+- id: bb9145c14002 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-19T16:59 UTC
+- url: https://europepmc.org/article/MED/43211391
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43211391' For more information check: https://de]
+
+## Cycloastragenol Attenuates Airway Inflammation in Type 2-High Asthma via Modulation of FUNDC1-Related Mitophagy.
+- id: 514cc6977b2e · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-18 · first seen: 2026-12-19T16:59 UTC
+- url: https://europepmc.org/article/MED/43211967
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43211967' For more information check: https://de]
+
+## Pto evolved from malectin-like RLKs phosphorylates AvrPtoB to promote Prf-mediated immunity in Solanum pimpinellifolium.
+- id: 00a53f1d915f · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-17 · first seen: 2026-12-19T16:59 UTC
+- url: https://europepmc.org/article/MED/43213299
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43213299' For more information check: https://de]
+
+## Preventive bivalent fusion vaccines against botulinum neurotoxin serotypes A and F: Design and efficacy of receptor-binding domain-based constructs.
+- id: 4584bd067d05 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-18 · first seen: 2026-12-19T16:59 UTC
+- url: https://europepmc.org/article/MED/43211551
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43211551' For more information check: https://de]
+
+## Mitochondrial Supply Failure in Diabetic Peripheral Neuropathy: Satellite Glial Cells as Intercellular Mitochondrial Donors and Therapeutic Targets
+- id: b89a28ea5ebc · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-18 · first seen: 2026-12-19T16:59 UTC
+- url: https://europepmc.org/article/PMC/PMC13883612
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13883612' For more information check: https:/]
 
 ## EA Blogging Prize Hackathon
 - id: f541cc179441 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-19 · first seen: 2026-12-19T11:57 UTC
