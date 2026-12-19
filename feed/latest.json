@@ -1,5 +1,49 @@
 [
  {
+  "id": "f541cc179441",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/events/PY3ArGQxcoYbzGcvE/ea-blogging-prize-hackathon",
+  "title": "EA Blogging Prize Hackathon",
+  "published": "2026-12-19",
+  "first_seen": "2026-12-19T11:57:49.081854+00:00",
+  "summary": "Published on December 19, 2026 11:54 AM GMT The 2026 EA Student Blogging Prize is offering $500 for the best student blog post in each of seven categories, including cause prioritisation, philosophy, community building, research, personal reflections, critiques and more. With submissions due on 17th January and the application deadline for our Residency programme on 10th January , Impact First are hosting a joint writing and applications sprint at our London coworking space! Come along to work on your submissions and/or applications and get feedback from us throughout the day. Schedule: 10:00-",
+  "text_chars": 156
+ },
+ {
+  "id": "4a13af2e811c",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recAdoooJomLQ9oiW",
+  "title": "Expression of Interest, Red Team",
+  "published": "2026-12-19",
+  "first_seen": "2026-12-19T11:57:49.081854+00:00",
+  "summary": "AI Security Institute (AISI) London, UK · Today · AI safety & policy · Junior (1-4 years) · Mid (5-9 years) · Full-time",
+  "text_chars": 953
+ },
+ {
+  "id": "3b48551753a2",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recB8gWEtMO7PSSij",
+  "title": "Senior Program Associate, Peace and Security",
+  "published": "2026-12-19",
+  "first_seen": "2026-12-19T11:57:49.081854+00:00",
+  "summary": "Effective Institutions Project Washington, DC / Remote · Today · International security & cooperation · AI safety & policy · Junior (1-4 years) · Mid (5-9 years) · Full-time",
+  "text_chars": 1119
+ },
+ {
+  "id": "094f84e7f5f1",
+  "source": "Exponential View (Azeem Azhar)",
+  "layer": "Substack",
+  "url": "https://www.exponentialview.co/p/fourth-era-science-ai",
+  "title": "🔮 AI opens science’s fourth era",
+  "published": "2026-12-19",
+  "first_seen": "2026-12-19T11:57:49.081854+00:00",
+  "summary": "This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. In 2026, artificial intelligence crossed a threshold in scientific discovery. Building on earlier milestones, AI systems working alongside leading researchers helped crack two of the hardest open problems in mathematics ",
+  "text_chars": 7890
+ },
+ {
   "id": "f75c06cdbb72",
   "source": "WHO news",
   "layer": "Government",
