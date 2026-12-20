@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-20 01:53 UTC. Items first seen in the last 72 hours, newest first: 190.
+Generated 2026-12-20 08:03 UTC. Items first seen in the last 72 hours, newest first: 188.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## 🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++
+- id: 85c7a588df54 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-20 · first seen: 2026-12-20T08:03 UTC
+- url: https://www.exponentialview.co/p/ev-615
+- excerpt: The level of deep insight you provide is unmatched. — Susan D. K., a paying member Subscribe now In this Sunday edition Azeem on the future of science: We’ve entered the fourth era of science. Will AI be our telescope or an oracle? Model 7 : the most powerful AI model in the world. And you can’t use it. Tokens as commodities : GPU-hours and tokens are starting to trade like commodities. Buyers that are building their own products could gain the most. Plus: Beware the (brain)worm, a quindecillion-dollar glitch, and the warmest superconductor yet. The future of science For decades, science has b
 
 ## Why I donate: Comparative advantage, Rawls, and something about apple trees
 - id: 12ca0b9143be · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-19 · first seen: 2026-12-19T23:01 UTC
@@ -936,18 +941,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 18b16f8e3f8e · source: ChinaTalk · layer: Substack · published: 2026-12-17 · first seen: 2026-12-17T12:56 UTC
 - url: https://www.chinatalk.media/p/the-larp-gap
 - excerpt: I recently caught up with a friend who, after a decade in technology and policy analysis, just finished a stint as a senior advisor to a Western head of state. Their takeaway: “80% of the job is manipulating people to manipulate other people.” The last time they’d gotten so many reps at that was on the playground. Call it the LARP (live-action role-playing) gap: the distance between knowing what government should do and knowing how to make things happen through other people. Contrast this with the modern-day CCP. The Chinese system selects leaders who have honed their Wolf Hall , LBJ-haranguin
-
-## Réponse institutionnelle aux récentes pétitions, correspondances anonymes et allégations concernant Africa CDC 17 December 2026 | Statement
-- id: da5436fe6573 · source: Africa CDC news · layer: Government · published: 2026-12-17 · first seen: 2026-12-17T05:47 UTC
-- url: https://africacdc.org/news-item/reponse-institutionnelle-aux-recentes-petitions-correspondances-anonymes-et-allegations-concernant-africa-cdc
-- excerpt: 16 décembre 2026 I. INTRODUCTION Dans l’accomplissement de son mandat continental de santé publique, Africa CDC est guidé par les principes de transparence, de redevabilité, d’intégrité, de bonne gouvernance et de respect de l’État de droit. Ces principes fondent les responsabilités de l’institution envers l’Union africaine, ses États membres, son personnel, ses partenaires et les populations africaines. Au cours des dernières semaines, plusieurs lettres anonymes, pétitions et autres communications ont été adressées aux chefs d’État et de gouvernement, à de hauts responsables de l’Union africa
-
-## Gene-editing animal study retracted following death of child
-- id: c9b987eaec1e · source: Nature news · layer: News · published: 2026-12-17 · first seen: 2026-12-17T05:47 UTC
-- url: https://www.nature.com/articles/d41586-026-04134-4
-- excerpt: A research paper describing the results of an experimental gene-editing therapy in animals has been retracted. The paper, which was published on 18 February in Nature1, came under scrutiny months later when media reported that a child in Shanghai had died after receiving the experimental therapy. A retraction notice, issued on 15 December, states that the journal’s editors found data inconsistencies, and issues with ethics approval for animal experiments and have “lost confidence in the reliability of the study”. Several of the paper’s authors disagree with the retraction, according to the not
-
-## Andy Burnham’s G20 to put health on global agenda
-- id: 879dfdb3174c · source: POLITICO Europe health care · layer: News · published: 2026-12-16 · first seen: 2026-12-17T05:47 UTC
-- url: https://www.politico.eu/article/andy-burnham-g20-health-global-agenda-uk
-- excerpt: LONDON — Britain wants its G20 next year to be about more than artificial intelligence. Andy Burnham’s Manchester summit will also put health back on the global agenda — as the prime minister looks to burnish Britain’s life sciences credentials. Two people with knowledge of conversations inside the U.K. government, granted anonymity to discuss the plans, said they expect there to be a health track under the U.K.’s presidency of the G20.

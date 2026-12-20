@@ -1,5 +1,16 @@
 [
  {
+  "id": "85c7a588df54",
+  "source": "Exponential View (Azeem Azhar)",
+  "layer": "Substack",
+  "url": "https://www.exponentialview.co/p/ev-615",
+  "title": "🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++",
+  "published": "2026-12-20",
+  "first_seen": "2026-12-20T08:03:35.669831+00:00",
+  "summary": "The level of deep insight you provide is unmatched. — Susan D. K., a paying member Subscribe now In this Sunday edition Azeem on the future of science: We’ve entered the fourth era of science. Will AI be our telescope or an oracle? Model 7 : the most powerful AI model in the world. And you can’t use it. Tokens as commodities : GPU-hours and tokens are starting to trade like commodities. Buyers that are building their own products could gain the most. Plus: Beware the (brain)worm, a quindecillion-dollar glitch, and the warmest superconductor yet. The future of science For decades, science has b",
+  "text_chars": 3586
+ },
+ {
   "id": "12ca0b9143be",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
@@ -2055,38 +2066,5 @@
   "first_seen": "2026-12-17T12:56:51.845697+00:00",
   "summary": "I recently caught up with a friend who, after a decade in technology and policy analysis, just finished a stint as a senior advisor to a Western head of state. Their takeaway: “80% of the job is manipulating people to manipulate other people.” The last time they’d gotten so many reps at that was on the playground. Call it the LARP (live-action role-playing) gap: the distance between knowing what government should do and knowing how to make things happen through other people. Contrast this with the modern-day CCP. The Chinese system selects leaders who have honed their Wolf Hall , LBJ-haranguin",
   "text_chars": 5382
- },
- {
-  "id": "da5436fe6573",
-  "source": "Africa CDC news",
-  "layer": "Government",
-  "url": "https://africacdc.org/news-item/reponse-institutionnelle-aux-recentes-petitions-correspondances-anonymes-et-allegations-concernant-africa-cdc",
-  "title": "Réponse institutionnelle aux récentes pétitions, correspondances anonymes et allégations concernant Africa CDC 17 December 2026 | Statement",
-  "published": "2026-12-17",
-  "first_seen": "2026-12-17T05:47:08.540836+00:00",
-  "summary": "",
-  "text_chars": 3143
- },
- {
-  "id": "c9b987eaec1e",
-  "source": "Nature news",
-  "layer": "News",
-  "url": "https://www.nature.com/articles/d41586-026-04134-4",
-  "title": "Gene-editing animal study retracted following death of child",
-  "published": "2026-12-17",
-  "first_seen": "2026-12-17T05:47:08.540836+00:00",
-  "summary": "",
-  "text_chars": 2579
- },
- {
-  "id": "879dfdb3174c",
-  "source": "POLITICO Europe health care",
-  "layer": "News",
-  "url": "https://www.politico.eu/article/andy-burnham-g20-health-global-agenda-uk",
-  "title": "Andy Burnham’s G20 to put health on global agenda",
-  "published": "2026-12-16",
-  "first_seen": "2026-12-17T05:47:08.540836+00:00",
-  "summary": "",
-  "text_chars": 440
  }
 ]
