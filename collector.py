@@ -317,11 +317,23 @@ def forecast_value(client: httpx.Client, m: dict) -> tuple[str, str, float | Non
         r.raise_for_status()
         d = r.json()
         q = d.get("question") or {}
-        latest = ((q.get("aggregations") or {}).get("recency_weighted") or {}).get("latest") or {}
+        aggs = q.get("aggregations") or {}
         prob = None
-        if q.get("type") == "binary" and latest.get("centers"):
-            prob = latest["centers"][0]
-        return d.get("title", m.get("title", "")), url, prob, "" if prob is not None else "no community value returned"
+        if q.get("type") == "binary":
+            # try the latest value, then the last point of the history, for each aggregation method
+            for method in ("recency_weighted", "unweighted", "metaculus_prediction", "single_aggregation"):
+                a = aggs.get(method) or {}
+                for point in [a.get("latest")] + list(reversed(a.get("history") or []))[:1]:
+                    if isinstance(point, dict) and point.get("centers"):
+                        prob = point["centers"][0]
+                        break
+                if prob is not None:
+                    break
+        if prob is not None:
+            return d.get("title", m.get("title", "")), url, prob, ""
+        # say what came back, so the next review can see why there is no value
+        shape = ", ".join(f"{k}: latest={'yes' if (v or {}).get('latest') else 'no'} history={len((v or {}).get('history') or [])}" for k, v in aggs.items()) or "no aggregations"
+        return d.get("title", m.get("title", "")), url, None, f"no community value returned (type {q.get('type')}; {shape})"
     return m.get("title", ""), m.get("url", ""), None, "unknown platform"
 
 
@@ -335,7 +347,8 @@ def run_forecasts(client: httpx.Client, src: dict) -> tuple[list[dict], dict]:
         try:
             title, url, prob, note = forecast_value(client, m)
         except Exception as e:  # noqa: BLE001
-            title, url, prob, note = m.get("title", key), m.get("url", ""), None, f"failed: {e.__class__.__name__}"
+            code = getattr(getattr(e, "response", None), "status_code", "")
+            title, url, prob, note = m.get("title", key), m.get("url", ""), None, f"failed: {e.__class__.__name__} {code}".strip()
         if note:
             notes.add(note.split(":")[0])
         h = hist.setdefault(key, {"title": title, "url": url, "points": {}})
