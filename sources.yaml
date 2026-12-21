@@ -308,7 +308,8 @@ sources:
     layer: Events
   # ---------------- paper feeds
   - name: Europe PMC biosecurity papers
-    url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(biosecurity%20OR%20%22biological%20weapons%22%20OR%20bioweapon%20OR%20%22dual-use%20research%22%20OR%20%22gain-of-function%22%20OR%20%22mirror%20life%22%20OR%20%22synthesis%20screening%22)%20AND%20FIRST_PDATE:[{FROM}%20TO%20{TO}]&format=json&pageSize=100"
+    # query narrowed 21 Dec. 2026: the old one matched farm biosecurity and genetics "gain-of-function" papers (about 95% noise)
+    url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(TITLE_ABS:(%22biological%20weapon%22%20OR%20%22biological%20weapons%22%20OR%20bioweapon%20OR%20bioweapons%20OR%20bioterrorism%20OR%20%22biological%20warfare%22%20OR%20%22dual-use%20research%22%20OR%20%22dual%20use%20research%22%20OR%20%22dual-use%20risks%22%20OR%20%22dual-use%20risk%22%20OR%20%22gain-of-function%20research%22%20OR%20%22potential%20pandemic%20pathogen%22%20OR%20%22potential%20pandemic%20pathogens%22%20OR%20%22enhanced%20potential%20pandemic%22%20OR%20%22mirror%20life%22%20OR%20%22mirror%20bacteria%22%20OR%20%22mirror-image%20bacteria%22%20OR%20%22synthesis%20screening%22%20OR%20%22global%20catastrophic%20biological%22%20OR%20%22Biological%20Weapons%20Convention%22%20OR%20%22biorisk%20governance%22%20OR%20%22biosecurity%20governance%22%20OR%20%22biosecurity%20policy%22)%20OR%20(TITLE:(biosecurity%20OR%20biosafety%20OR%20biorisk)%20AND%20TITLE_ABS:(governance%20OR%20policy%20OR%20regulation%20OR%20%22artificial%20intelligence%22%20OR%20%22language%20model%22%20OR%20%22language%20models%22%20OR%20%22synthetic%20biology%22%20OR%20%22gene%20synthesis%22%20OR%20%22DNA%20synthesis%22%20OR%20laboratory%20OR%20laboratories)))%20NOT%20TITLE:(poultry%20OR%20livestock%20OR%20farm%20OR%20farms%20OR%20cattle%20OR%20swine%20OR%20pig%20OR%20pigs%20OR%20aquaculture%20OR%20shrimp%20OR%20fish%20OR%20crop%20OR%20crops%20OR%20plant%20OR%20plants%20OR%20horse%20OR%20horses%20OR%20orchard%20OR%20dairy%20OR%20broiler%20OR%20invasive%20OR%20honeybee%20OR%20insect)%20AND%20FIRST_PDATE:%5B{FROM}%20TO%20{TO}%5D&format=json&pageSize=100"
     kind: json
     json_path: [resultList, result]
     json_url_template: "https://europepmc.org/article/{source}/{id}"
@@ -320,23 +321,38 @@ sources:
     url: "https://export.arxiv.org/api/query?search_query=(all:biosecurity+OR+all:bioweapon+OR+all:%22biological+weapons%22+OR+(abs:%22dual-use%22+AND+abs:biolog))&sortBy=submittedDate&sortOrder=descending&max_results=50"
     kind: rss
     layer: Paper feed
-  # ---------------- forecasts
-  - name: Metaculus biosecurity questions
-    url: "https://www.metaculus.com/api/posts/?search=biosecurity%20OR%20pandemic%20OR%20bioweapon&order_by=-published_at&limit=30"
-    kind: json
-    json_path: [results]
-    json_url_template: "https://www.metaculus.com/questions/{id}/"
-    json_title: title
-    json_date: published_at
+  # ---------------- forecasts (rebuilt 21 Dec. 2026)
+  # Fixed watchlist instead of a keyword search: the search found no new biosecurity
+  # questions for two weeks. Each run records every probability; the run reports a
+  # question when it moved 10 points or more over 7 days, and writes feed/forecasts.md.
+  # Metaculus values need the repository secret METACULUS_TOKEN (free token from a
+  # Metaculus account, Account settings > API Access); without it those rows say so.
+  - name: Forecast watchlist
+    url: https://manifold.markets
+    kind: forecasts
     layer: Forecast
-  - name: Manifold biosecurity markets
-    url: "https://api.manifold.markets/v0/search-markets?term=biosecurity&sort=newest&limit=30"
-    kind: json
-    json_url: url
-    json_title: question
-    json_date: createdTime
-    json_keep: [probability, volume]
-    layer: Forecast
+    markets:
+      - {platform: manifold, id: "6omJW2rP4lqtA4NZy4O1"}
+      - {platform: manifold, id: "82SL6URA96"}
+      - {platform: manifold, id: "xR3NK1bwVitnCZTvJ9ZC"}
+      - {platform: manifold, id: "iuopQaqGwtgLC7Q7hGw7"}
+      - {platform: manifold, id: "bWKSnmhmzIKJhOmqygMy"}
+      - {platform: manifold, id: "sD2ZSDWdUSFRHt9ijQcD"}
+      - {platform: manifold, id: "ESRLUNId0g"}
+      - {platform: manifold, id: "jEf88dzZggK3qtoUmeMh"}
+      - {platform: manifold, id: "zbSqdzt6xnu37eij8nuN"}
+      - {platform: manifold, id: "zLACudt2AC"}
+      - {platform: manifold, id: "czck4zd672"}
+      - {platform: metaculus, id: "2611", title: "Will synthetic biological weapons infect 100 people by 2030?"}
+      - {platform: metaculus, id: "1502", title: "Ragnarok series: if a global catastrophe occurs, will it be due to biotechnology or bioengineered organisms?"}
+      - {platform: metaculus, id: "2514", title: "Ragnarok series: if a global biological catastrophe occurs, will it reduce the human population by 95% or more?"}
+      - {platform: metaculus, id: "26715", title: "By five years after AGI, will an engineered pandemic have infected one billion people?"}
+      - {platform: metaculus, id: "23387", title: "Will the WHO declare an avian influenza virus in humans a PHEIC (Metaculus)?"}
+      - {platform: metaculus, id: "45011", title: "Will the WHO declare an H5 virus a PHEIC before 2028?"}
+      - {platform: metaculus, id: "41677", title: "Will the WHO announce a H5N1 pandemic before 2030?"}
+      - {platform: metaculus, id: "40259", title: "Will the WHO announce a non-H5N1 pandemic before 2027?"}
+      - {platform: metaculus, id: "43468", title: "Will WHO declare hantavirus a PHEIC before 2027?"}
+      - {platform: metaculus, id: "45987", title: "Will the 2026 suspected pneumonic plague outbreak in Russia result in 10 fatalities before 2027?"}
   # Job boards (added 6 Dec. 2026)
   - name: EU Careers jobs feed
     url: https://eu-careers.europa.eu/node/244/rss_en

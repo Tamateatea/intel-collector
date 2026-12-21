@@ -25,6 +25,8 @@ jobs:
       - run: pip install -r requirements.txt pypdf
       - run: playwright install --with-deps chromium
       - run: python collector.py
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
       - name: commit results
         run: |
           git config user.name "intel-collector"

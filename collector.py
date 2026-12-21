@@ -289,6 +289,87 @@ def pdf_text(content: bytes) -> str:
 
 # ---------------------------------------------------------------- main
 
+
+# ---------------------------------------------------------------- forecasts
+# A fixed watchlist of forecast questions (Manifold markets, Metaculus questions).
+# Each run records today's probability in data/forecasts.json, writes feed/forecasts.md
+# (current value and change over 7 days), and reports a question as an item when it
+# moved by FORECAST_MOVE points or more over the last 7 days (at most once a week per question).
+FORECASTS_FILE = DATA / "forecasts.json"
+FORECAST_MOVE = 0.10
+
+
+def forecast_value(client: httpx.Client, m: dict) -> tuple[str, str, float | None, str]:
+    """Return (title, url, probability or None, note) for one watchlist entry."""
+    import os
+    if m["platform"] == "manifold":
+        d = http_get(client, f"https://api.manifold.markets/v0/market/{m['id']}").json()
+        prob = d.get("probability") if d.get("outcomeType") == "BINARY" and not d.get("isResolved") else None
+        note = "resolved" if d.get("isResolved") else ""
+        return d.get("question", m.get("title", "")), d.get("url", m.get("url", "")), prob, note
+    if m["platform"] == "metaculus":
+        url = f"https://www.metaculus.com/questions/{m['id']}/"
+        token = os.environ.get("METACULUS_TOKEN", "").strip()
+        if not token:
+            return m.get("title", ""), url, None, "needs METACULUS_TOKEN"
+        r = client.get(f"https://www.metaculus.com/api/posts/{m['id']}/?with_cp=true",
+                       headers={"Authorization": f"Token {token}"}, timeout=TIMEOUT)
+        r.raise_for_status()
+        d = r.json()
+        q = d.get("question") or {}
+        latest = ((q.get("aggregations") or {}).get("recency_weighted") or {}).get("latest") or {}
+        prob = None
+        if q.get("type") == "binary" and latest.get("centers"):
+            prob = latest["centers"][0]
+        return d.get("title", m.get("title", "")), url, prob, "" if prob is not None else "no community value returned"
+    return m.get("title", ""), m.get("url", ""), None, "unknown platform"
+
+
+def run_forecasts(client: httpx.Client, src: dict) -> tuple[list[dict], dict]:
+    hist = json.loads(FORECASTS_FILE.read_text()) if FORECASTS_FILE.exists() else {}
+    today = NOW.date().isoformat()
+    week_ago = (NOW - timedelta(days=7)).date().isoformat()
+    rows, found, read, notes = [], [], 0, set()
+    for m in src.get("markets", []):
+        key = f"{m['platform']}:{m['id']}"
+        try:
+            title, url, prob, note = forecast_value(client, m)
+        except Exception as e:  # noqa: BLE001
+            title, url, prob, note = m.get("title", key), m.get("url", ""), None, f"failed: {e.__class__.__name__}"
+        if note:
+            notes.add(note.split(":")[0])
+        h = hist.setdefault(key, {"title": title, "url": url, "points": {}})
+        h["title"], h["url"] = title or h["title"], url or h["url"]
+        if prob is not None:
+            read += 1
+            h["points"][today] = round(prob, 4)
+        pts = h["points"]
+        old_days = sorted(d for d in pts if d <= week_ago)
+        before = pts[old_days[-1]] if old_days else None
+        change = (prob - before) if (prob is not None and before is not None) else None
+        rows.append((m["platform"].capitalize(), title, url, prob, change, note))
+        last_alert = h.get("last_alert", "")
+        if change is not None and abs(change) >= FORECAST_MOVE and last_alert <= week_ago:
+            h["last_alert"] = today
+            text = (f"{title}\n{m['platform'].capitalize()} forecast: {before:.0%} on {old_days[-1]}, {prob:.0%} on {today} "
+                    f"({change*100:+.0f} points over about 7 days).\nQuestion page: {url}")
+            found.append({"url": url.split("#")[0] + "#moved-" + today,
+                          "title": f"Forecast moved {change*100:+.0f} points: {title}"[:200],
+                          "published": today, "summary": text[:600], "content": text, "no_fetch": True})
+        # keep 120 days of points
+        h["points"] = {d: v for d, v in pts.items() if d >= (NOW - timedelta(days=120)).date().isoformat()}
+    FORECASTS_FILE.write_text(json.dumps(hist, ensure_ascii=False, indent=1))
+    lines = [f"# Forecast watchlist", f"Generated {NOW.strftime('%Y-%m-%d %H:%M')} UTC. Change = points since the last value 7 or more days ago (blank until a week of data exists).", "",
+             "| Platform | Question | Now | Change 7 days | Note |", "|---|---|---|---|---|"]
+    for plat, title, url, prob, change, note in rows:
+        lines.append(f"| {plat} | [{title}]({url}) | {'' if prob is None else f'{prob:.0%}'} | {'' if change is None else f'{change*100:+.0f}'} | {note} |")
+    (FEED / "forecasts.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    info = {"read": read, "markets": len(src.get("markets", []))}
+    if notes:
+        info["note"] = ", ".join(sorted(notes))
+    return found, info
+
+
 def load_seen() -> dict:
     if SEEN_FILE.exists():
         return json.loads(SEEN_FILE.read_text())
@@ -315,7 +396,10 @@ def main() -> int:
         kind = src.get("kind", "html")
         t0 = time.time()
         try:
-            if kind == "rss":
+            forecast_info = None
+            if kind == "forecasts":
+                found, forecast_info = run_forecasts(client, src)
+            elif kind == "rss":
                 found = extract_rss(http_get(client, url).content)
             elif kind == "json":
                 found = extract_json(http_get(client, url).json(), src)
@@ -351,6 +435,9 @@ def main() -> int:
                     html = fetch_browser(url)
                     found = extract_html_links(html, url, src)
             baseline = name not in seen["sources"]
+            if kind == "forecasts":
+                baseline = False  # the watchlist keeps its own history in data/forecasts.json
+                seen["sources"].setdefault(name, {"first_seen": NOW.isoformat(), "urls": []})
             if baseline and len(found) < src.get("min_found", 3):
                 status["sources"][name] = {"ok": True, "found": len(found), "new": 0, "note": "too few links, baseline postponed", "seconds": round(time.time() - t0, 1)}
                 log(f"{name}: only {len(found)} links, baseline postponed")
@@ -401,6 +488,8 @@ def main() -> int:
                 new_items.append(item)
                 emitted += 1
             status["sources"][name] = {"ok": True, "found": len(found), "new": emitted, "seconds": round(time.time() - t0, 1)}
+            if forecast_info:
+                status["sources"][name].update(forecast_info)
             log(f"{name}: {len(found)} found, {emitted} new")
         except Exception as e:  # noqa: BLE001
             status["sources"][name] = {"ok": False, "error": f"{e.__class__.__name__}: {str(e)[:200]}", "seconds": round(time.time() - t0, 1)}
