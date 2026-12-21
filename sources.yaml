@@ -269,6 +269,17 @@ sources:
     browser: true
     layer: AI lab
   # ---------------- news
+  # added 21 Dec. 2026 from the "Authors named in the briefs" review
+  - name: Dario Amodei essays
+    url: https://darioamodei.com/
+    kind: html
+    min_title: 10
+    layer: News
+  - name: CBW Events BWC daily reports (Richard Guthrie)
+    url: https://cbw-events.org.uk/bwc-rep.html
+    kind: html
+    min_title: 15
+    layer: Policy
   - name: Bulletin of the Atomic Scientists biosecurity
     url: https://thebulletin.org/disruptive-technologies/biosecurity/
     kind: html
