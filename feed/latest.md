@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-21 22:08 UTC. Items first seen in the last 72 hours, newest first: 106.
+Generated 2026-12-21 23:05 UTC. Items first seen in the last 72 hours, newest first: 108.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Save Shrimps This Christmas
+- id: 87bbdfc59204 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-21T23:05 UTC
+- url: https://forum.effectivealtruism.org/posts/peECLwnByk7yqrjzm/save-shrimps-this-christmas
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/peECLwnByk7yqrjzm/save-shrimps-t]
+
+## Our Researchers Reflect on a Year of Grantmaking
+- id: 20284b441ec4 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-21T23:05 UTC
+- url: https://forum.effectivealtruism.org/posts/c7WFp5Xgh7isDQx4F/our-researchers-reflect-on-a-year-of-grantmaking
+- excerpt: Published on December 21, 2026 10:11 PM GMT This is a new episode of the GiveWell Conversations podcast. You can listen to the episode or read a summary of the conversation below. In 2026, we have made more than $1 billion in grants, up from around $420 million in 2025, and we expect to make millions more before the end of our metrics year in January 2027. We estimate that these grants will save more than 200,000 lives and have many other positive impacts, such as more children vaccinated, more families receiving cash, and fewer cases of disease. As a result of GiveWell’s growing capacity, our
 
 ## Every week, I remind myself of my obligation
 - id: ea976c41bf90 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-21T21:11 UTC
