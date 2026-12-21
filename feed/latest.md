@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-20 23:29 UTC. Items first seen in the last 72 hours, newest first: 103.
+Generated 2026-12-21 05:30 UTC. Items first seen in the last 72 hours, newest first: 101.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Prepping for AI: What do we do, and when do we stop?
@@ -506,13 +506,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 732054b304b9 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-17 · first seen: 2026-12-18T08:20 UTC
 - url: https://europepmc.org/article/PPR/PPR1396548
 - excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1396548' For more information check: https://]
-
-## Dual-Mechanism Strategy Enabled by Biomimetic Nanocrystals Promotes Mesenchymal Stem Cell Engraftment and Ameliorates Pulmonary Fibrosis.
-- id: 2861cfb158c1 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-15 · first seen: 2026-12-18T02:16 UTC
-- url: https://europepmc.org/article/MED/43201154
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43201154' For more information check: https://de]
-
-## Not All Roads Lead to Activated Phosphoinositide 3-Kinase Delta Syndrome: A Real-World Experience of Patients With PIK3CD/PIK3R1 Variants.
-- id: d45a6917237e · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-16 · first seen: 2026-12-18T02:16 UTC
-- url: https://europepmc.org/article/MED/43203170
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43203170' For more information check: https://de]
