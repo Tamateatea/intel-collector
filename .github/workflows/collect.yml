@@ -34,3 +34,19 @@ jobs:
           git commit -m "collect $(date -u +'%Y-%m-%d %H:%M') UTC [skip ci]"
           git pull --rebase origin main || true
           git push
+
+  # Starts the next run about 50 minutes after this one, because GitHub's own
+  # hourly schedule fires only a few times a day. The environment "next-run"
+  # has a 50-minute wait timer; no runner is used while it waits.
+  # The cron schedule above stays as a backup if the chain ever breaks.
+  next:
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    environment: next-run
+    permissions:
+      actions: write
+    steps:
+      - run: gh api repos/${{ github.repository }}/actions/workflows/collect.yml/dispatches -f ref=main
+        env:
+          GH_TOKEN: ${{ github.token }}
