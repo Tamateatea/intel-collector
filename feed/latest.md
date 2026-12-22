@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-22 12:12 UTC. Items first seen in the last 72 hours, newest first: 108.
+Generated 2026-12-22 13:07 UTC. Items first seen in the last 72 hours, newest first: 108.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead
