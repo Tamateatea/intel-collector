@@ -1,5 +1,16 @@
 [
  {
+  "id": "748cb416f079",
+  "source": "EU Careers jobs feed",
+  "layer": "Jobs",
+  "url": "https://eu-careers.europa.eu/jobs/programme-assistant-2_en",
+  "title": "HOME/COM/2026/2336",
+  "published": "2026-12-22",
+  "first_seen": "2026-12-22T09:23:49.802727+00:00",
+  "summary": "DG HOME is looking for a motivated, reliable and analytical Programme Assistant.",
+  "text_chars": 466
+ },
+ {
   "id": "793c0f5ab907",
   "source": "aisafety.com training programmes",
   "layer": "Opportunity board",

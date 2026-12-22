@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-22 08:27 UTC. Items first seen in the last 72 hours, newest first: 107.
+Generated 2026-12-22 09:23 UTC. Items first seen in the last 72 hours, newest first: 108.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## HOME/COM/2026/2336
+- id: 748cb416f079 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T09:23 UTC
+- url: https://eu-careers.europa.eu/jobs/programme-assistant-2_en
+- excerpt: Reference number: HOME/COM/2026/2336 Application deadline: Institution: European Commission Location: Brussels, Belgium Domain: Crisis management and Internal security Contract type: Temporary staff Grade: AST 1 - AST 3 Unit: HOME.E.3 - France, Italy, Malta, Spain, Portugal, Ireland and Schengen Associated Countries Directorate-General or Department: DG HOME - Migration and Home Affairs Vacancy notice HOME/COM/2026/2336 Single application form HOME/COM/2026/2336
 
 ## Mediterranean AI Multi-Agent Security Fellowship (MedMAS) (opens in new tab)
 - id: 793c0f5ab907 · source: aisafety.com training programmes · layer: Opportunity board · published: 2026-12-18 · first seen: 2026-12-22T07:31 UTC
