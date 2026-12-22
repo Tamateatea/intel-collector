@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-22 19:42 UTC. Items first seen in the last 72 hours, newest first: 134.
+Generated 2026-12-22 20:37 UTC. Items first seen in the last 72 hours, newest first: 133.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Work with me on the EA Forum
@@ -666,8 +666,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 12ca0b9143be · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-19 · first seen: 2026-12-19T23:01 UTC
 - url: https://forum.effectivealtruism.org/posts/ZbnzxRnBcDkbrpA35/why-i-donate-comparative-advantage-rawls-and-something-about
 - excerpt: Published on December 19, 2026 8:18 PM GMT This year I have donated approximately $150,000 to effective charities, mostly in global health. This money is part of my pre-tax income from a sometimes stressful job, which puts me in the earning-to-give category. At first I hesitated to write a post, but I wanted to share a few reasons for doing this that go beyond "maximising global utility with 10% of your income". This does not mean that I don't give a lot of weight to Singer-style utilitarian arguments. Comparative advantage I think I would suck at most direct work, including AI safety and larg
-
-## Preparing for AI: What do we do, and when do we stop?
-- id: d96100565de8 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-19 · first seen: 2026-12-19T20:14 UTC
-- url: https://forum.effectivealtruism.org/posts/ohWjP8KPvKoEYoEzZ/preparing-for-ai-what-do-we-do-and-when-do-we-stop
-- excerpt: Published on December 19, 2026 6:58 PM GMT "If the firemen had arrived just a few minutes later, she would have lost everything. Passport, birth certificate, jewelry. She got really, really lucky." My wife was telling me, wide-eyed, about a fire in her colleague's apartment building. A neighbor had left the stove on. As soon as the story ended, I got to work. It started with a fireproof document bag, but before I knew it, the preparation bug had bitten me. I started thinking about what else could go wrong and spent $200 stocking a go-bag with MREs, respirator masks, a portable solar panel, wat
