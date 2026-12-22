@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-22 10:20 UTC. Items first seen in the last 72 hours, newest first: 109.
+Generated 2026-12-22 11:16 UTC. Items first seen in the last 72 hours, newest first: 110.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## AI and equality for people living on $1-a-day
+- id: 098cc79ee48c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-22T11:16 UTC
+- url: https://forum.effectivealtruism.org/posts/3JeSYmBpThGy6NtuF/ai-and-equality-for-people-living-on-usd1-a-day
+- excerpt: Published on December 21, 2026 5:03 PM GMT Humanity stands at a crossroads for equality. Normally that would be a very dramatic thing to say, but with the advent of AI - and the prospect of Artificial General Intelligence (AGI) - it’s just factual. Globally, the largest equality gap is between the roughly 800 million people living in extreme poverty (“~$1-a-day” poverty) and the rest of the world. Most are children, who bear disproportionate rates of stunting, hunger, and preventable death. How we treat these members of the human family forms the greatest moral measure of this technology momen
 
 ## EEAS 2026/235 HQ (AST)
 - id: d09f24965c64 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T10:20 UTC
