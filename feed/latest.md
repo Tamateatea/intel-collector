@@ -1,6 +1,106 @@
 # Intel collector feed
-Generated 2026-12-22 15:55 UTC. Items first seen in the last 72 hours, newest first: 117.
+Generated 2026-12-22 16:51 UTC. Items first seen in the last 72 hours, newest first: 137.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## What if Collaboration between the US and China Could Reduce the Existential Risks of AI?
+- id: 253a8053bc2a · source: Council on Strategic Risks · layer: Organisation · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://councilonstrategicrisks.org/2026/12/22/what-if-collaboration-between-the-us-and-china-could-reduce-the-existential-risks-of-ai
+- excerpt: Introduction Recent warnings from frontier model companies about potential existential risks1 from AI, layered with the emerging AI threat to encryption technology, which safeguards sensitive digital information, and the expansive nature of the Hugging Face attack2, in which a “swarm” of rogue autonomous OpenAI agents breached the company’s infrastructure using stolen credentials, are forcing a national reckoning about AI safety. Some policymakers, once primarily focused on outcompeting China in the race to artificial superintelligence—or ASI—are now expeditiously expanding their view of risk 
+
+## Campaign Manager, California
+- id: d85aa5c03733 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recmjxE6HN0sN9SOQ
+- excerpt: Campaign Manager, California IrreplaceableSan Francisco Bay Area, CA / Sacramento, CA AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Deadline 2027-01-08 Salary $15,000 - $20,000/month Routes to impact Direct high impact on an important cause Description Lead a statewide California campaign building public demand for frontier AI policy during the 2027 legislative session. - Directly manage four organizers, plus dozens of stipended short-term organizers and hundreds of volunteer leaders - Build and facilitate a stat
+
+## Research Assistant, Technology and Global Security Program
+- id: 9a4ff917801d · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recZpQXsTjtWYy9rQ
+- excerpt: Research Assistant, Technology and Global Security Program The Stimson CenterWashington, DC Biosecurity & pandemic preparedness AI safety & policy Entry-level Full-time Biosecurity & pandemic preparedness AI safety & policy Entry-level Full-time Salary $52,000 - $72,000 Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Support research on how AI, synthetic biology, and other emerging technologies affect catastrophic global risks. - Track news and research on links between CBRN weapons and dual-use technologies - Write, proofread, a
+
+## Consultant, Emerging Technologies in the Context of International Security
+- id: 233f4d228364 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recgnA4gVIffe02a3
+- excerpt: Consultant, Emerging Technologies in the Context of International Security United Nations Institute for Disarmament Research (UNIDIR)New York, NY / Remote International security & cooperation AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time International security & cooperation AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Deadline 2027-01-07 Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Develop a UN e-learning course on how AI, quantum, and digital technologies affect international security. - D
+
+## Technical Program Officer, AI Emergency Preparedness
+- id: 430c59a81d34 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec9qNKDpbBNawT3v
+- excerpt: Technical Program Officer, AI Emergency Preparedness OpenAI FoundationSan Francisco, CA AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $230,000 to $340,000 USD/year Routes to impact Direct high impact on an important cause Description Coordinate technical work across AI emergency preparedness programs, helping partners define, test, and deliver systems that protect people and critical infrastructure. - Evaluate preparedness gaps, technical approaches, and funding opportunities across the portfolio - Review 
+
+## Senior Service Desk Technician
+- id: fe581b176ae4 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec40kR7dx1YxrMGO
+- excerpt: Senior Service Desk Technician LawZeroBerlin, Germany AI safety & policy Information security Mid (5-9 years) Full-time AI safety & policy Information security Mid (5-9 years) Full-time Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Own the service desk, endpoint setup, SaaS administration, and IT automation for a Berlin office and remote colleagues. - Triage, resolve, and escalate software, hardware, and access requests within agreed SLAs - Run onboarding and offboarding, including provisioning, hardware handover, and same-day 
+
+## Expression of Interest, Audit Practitioner, Frontier AI
+- id: b96acc650e0d · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recDYmv0zQOaP3u1I
+- excerpt: Expression of Interest, Audit Practitioner, Frontier AI SaferAIBerkeley, CA AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Routes to impact Direct high impact on an important cause Description Help design and deliver pilot audits of frontier AI developers’ risk and safety practices, from audit methodology through fieldwork, findings, and reporting. - Design audit processes including scoping, criteria, evidence requests, testing, workpapers, findings, and reporting - Lead or contribute to pilot audits with planning
+
+## Facilities Manager
+- id: bdd152f548b1 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recQrqORezPB0Hq1K
+- excerpt: AI safety & policy Mid (5-9 years) Full-time Salary $155,000–$258,000 per year Routes to impact Direct high impact on an important cause Description Lead facilities operations for a new research office, from opening readiness and vendor management to maintenance, security, and emergency response. - Prepare the office for opening with contracts, maintenance, permits, inspections, and follow-up on failed systems tests - Own the annual facilities budget, including service forecasting, repairs, and major equipment replacement planning - Manage cleaning, networking, maintenance, and other service v
+
+## Biosecurity Policy Lead
+- id: 864304b14a4d · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec5BKDhYS1OlTtmJ
+- excerpt: Biosecurity Policy Lead AnthropicWashington, DC Biosecurity & pandemic preparedness AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Biosecurity & pandemic preparedness AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $295,000/year Routes to impact Direct high impact on an important cause Description Lead day-to-day biosecurity policy work for advanced AI biology capabilities, including trusted access, institutional oversight, and coordination with government and research partners. - Run policy operations for a trusted access program with advanced biology c
+
+## Assistant Laboratory Technician
+- id: 45b6f5a146a5 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recaTAUWQHVOv6dXc
+- excerpt: Assistant Laboratory Technician HadrianEmeryville, CA Biosecurity & pandemic preparedness Entry-level Full-time Biosecurity & pandemic preparedness Entry-level Full-time Salary $28 to $34 per year Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Operate lab and testing equipment, keep workstations clean and stocked, and support day-to-day lab operations in a public-facing research facility. - Follow SOPs to operate equipment and carry out routine lab tasks - Set up, clean, and reset workstations and equipment each shift - Receive 
+
+## Senior Associate, AI Policy
+- id: fac4c5aa9aa3 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recQsQoKbi3PSXcCl
+- excerpt: Senior Associate, AI Policy Federation of American Scientists (FAS)Washington, DC AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary $70,000–$78,000 Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Support AI policy research, fellowship delivery, and stakeholder coordination across AI safety, ethics, security, and other emerging technology projects. - Plan retreats, trainings, and convenings for the AI Safety Policy Entrepreneurship Fellowship - Coor
+
+## Workplace Experience Manager
+- id: ce54ffe588af · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec5DQUtShW2sVEJ7
+- excerpt: Workplace Experience Manager ResolutionOakland, CA AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary $119,000–$198,000 per year Routes to impact Direct high impact on an important cause Description Run day-to-day workplace services for a new research office, from catering and supplies to staff requests, seminars, and move-in logistics. - Own catering for office lunches and events, including dietary needs and vendor fixes - Keep coffee, snacks, research supplies, and office materials stocked and reordered - Bui
+
+## Business Operations Associate / Specialist
+- id: 690e155844d2 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/reccpqFbi9wPNF1Yu
+- excerpt: Business Operations Associate / Specialist Safe AI Forum (SAIF)Remote (UK / US) AI safety & policy Junior (1-4 years) Full-time AI safety & policy Junior (1-4 years) Full-time Deadline 2027-01-18 Salary £82,888 – £99,578 Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Operations generalist owning IT support, office operations, travel logistics, and business systems for a growing remote team. - Run day-to-day IT support, device management, access setup, and security routines - Manage London and San Francisco office operations, inclu
+
+## People Operations Associate / Specialist
+- id: 1b46b438227e · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recjLKNJ3fYpw4EWa
+- excerpt: People Operations Associate / Specialist Safe AI Forum (SAIF)Remote (UK / US) AI safety & policy Junior (1-4 years) Full-time AI safety & policy Junior (1-4 years) Full-time Deadline 2027-01-18 Salary £82,888 – £99,578 Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Run day-to-day people operations, from onboarding and contracts to records, benefits, leave, and payroll inputs. - Manage onboarding and offboarding, including accounts, equipment, documents, and exit processes - Prepare offer letters, contracts, amendments, and confi
+
+## Finance and Compliance Associate / Specialist
+- id: 3f8bf76829a3 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recv2KrmJSSV244Do
+- excerpt: Finance and Compliance Associate / Specialist Safe AI Forum (SAIF)London, UK / Remote (UK / Europe / US / Canada) AI safety & policy Junior (1-4 years) Full-time AI safety & policy Junior (1-4 years) Full-time Deadline 2027-01-18 Salary £82,888 – £110,531 Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Support finance and compliance operations for a growing nonprofit, including bookkeeping review, expense processing, reporting, and multi-entity compliance. - Review bookkeeping, code transactions, and support month-end close with ex
+
+## Recruiting Associate / Specialist
+- id: 996b11582fa5 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recBt5Xk1T27uDJ6M
+- excerpt: Recruiting Associate / Specialist Safe AI Forum (SAIF)London, UK / Remote (UK / US) AI safety & policy Junior (1-4 years) Full-time AI safety & policy Junior (1-4 years) Full-time Deadline 2027-01-18 Salary £82,888 – £99,578 Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Run end-to-end hiring rounds to help scale a fast-growing recruiting function and hire for hard-to-fill roles. - Scope roles with hiring managers and plan timelines to target hire dates - Source candidates proactively, including outreach, referrals, and informatio
+
+## Talent Acquisition Lead, AI
+- id: 05facdb9a65f · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recfa1YgmXpUn1JpS
+- excerpt: Talent Acquisition Lead, AI SecureBioCambridge, MA / Remote (Americas / Europe) Biosecurity & pandemic preparedness AI safety & policy Mid (5-9 years) Full-time Biosecurity & pandemic preparedness AI safety & policy Mid (5-9 years) Full-time Salary $155,000 to $225,000 per year Routes to impact Direct high impact on an important cause Description Lead end-to-end hiring for an AI team, from role design and sourcing to candidate experience, process design, and recruiter management. - Own hiring rounds from kickoff to final decision and keep pipelines moving - Source and screen candidates for tec
+
+## Senior People Operations Specialist
+- id: 26b9bc13e3e7 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recLgAPsfWgNFDGwQ
+- excerpt: Senior People Operations Specialist HadrianEmeryville, CA Biosecurity & pandemic preparedness Mid (5-9 years) Full-time Biosecurity & pandemic preparedness Mid (5-9 years) Full-time Salary $120,000 to $150,000 per year Routes to impact Direct high impact on an important cause Description Own people operations foundations for a growing multi-state workforce, covering employee lifecycle, compliance, benefits, payroll coordination, and HR systems. - Run onboarding, offboarding, I-9 verification, and employee changes across HR, payroll, and benefits systems - Maintain policies and the employee han
+
+## How do we pace the AI frontier?
+- id: 4d92993099c7 · source: Transformer (Shakeel Hashim) · layer: Substack · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety
+- excerpt: Credit: Getty/MirageC In July, more than 1,300 frontier AI company employees had a simple ask: that the US should support an international, coordinated effort to “pace the frontier” through innovative tools and governance. The letter , organized by nonprofits Guidelight AI Standards and Encode, came on the heels of a series of wake-up calls, some of which broke through for the general public. These included OpenAI agents hacking into open-source platform Hugging Face and an Anthropic report indicating Claude was writing most of its own code. Signatories included Anthropic CEO Dario Amodei, his
+
+## 🔮🔒 Six things to do before the next cyberattack
+- id: ca201fce6e26 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
+- url: https://www.exponentialview.co/p/family-guide-to-surviving-the-cyber-attacks
+- excerpt: I arrived in Australia this week to spend Christmas with my family. Australia’s had a rampage of cyberattacks recently – the biggest was on Woolworths, which accounts for about 38% of supermarket grocery sales. Staff have been working with clipboards, pens , and spreadsheets; dairy and fresh produce have run short (worst of all in Queensland). Banks and super funds have canceled holiday leave for their security staff, anxious that this is just the beginning . The systems are in chaos, but thankfully the people aren’t! What struck me was how my family took it all. They know it’s bad; they don’t
 
 ## Why the 2024 Democrats lost & why EA is losing
 - id: ff537ba58c24 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-22 · first seen: 2026-12-22T15:55 UTC
