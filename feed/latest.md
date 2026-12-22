@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-22 07:31 UTC. Items first seen in the last 72 hours, newest first: 107.
+Generated 2026-12-22 08:27 UTC. Items first seen in the last 72 hours, newest first: 107.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Mediterranean AI Multi-Agent Security Fellowship (MedMAS) (opens in new tab)
