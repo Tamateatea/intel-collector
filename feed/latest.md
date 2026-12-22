@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-22 02:50 UTC. Items first seen in the last 72 hours, newest first: 104.
+Generated 2026-12-22 03:46 UTC. Items first seen in the last 72 hours, newest first: 106.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## This tiny country is pushing for global nicotine control
+- id: f117d2792cae · source: POLITICO Europe health care · layer: News · published: 2026-12-21 · first seen: 2026-12-22T03:46 UTC
+- url: https://www.politico.eu/article/palau-global-nicotine-control
+- excerpt: A tiny island nation is leading the charge for stronger global nicotine controls after almost half of its 13- to 15-year-olds started vaping. The Pacific island of Palau, which has a population of 17,000 people, asked the United Nations to review whether nicotine induces “a state of dependence,” impacts mood or behavior and is likely to be abused — and should therefore be subject to stricter regulations globally. If the World Health Organization finds that nicotine meets these thresholds, it could have implications for rules governing nicotine products, including their manufacture, trade and u
+
+## Chinese job recruiters seek Brussels insiders — but the mission may be espionage
+- id: d0f506ee3d2f · source: POLITICO Europe health care · layer: News · published: 2026-12-21 · first seen: 2026-12-22T03:46 UTC
+- url: https://www.politico.eu/article/china-job-recruiters-seek-brussels-insiders-the-mission-may-be-espionage
+- excerpt: BRUSSELS — The message usually arrives via LinkedIn or WhatsApp, from someone who says they work for a Chinese consultancy and is interested in your professional services. The proposition is appealing enough: a few hundred euros, sometimes considerably more, for writing assignments on subjects you already know inside and out. For those making a living navigating the intricacies of European policymaking, it could be a reasonable way to earn some extra income. But security experts warn the offer may not be — or may be more than — what it seems. Multiple Western security agencies have warned abou
 
 ## Was Running, Now Walking Toward Helping with AI Safety
 - id: 6b10ad831a00 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-22T00:02 UTC

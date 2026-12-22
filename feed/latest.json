@@ -1,5 +1,27 @@
 [
  {
+  "id": "f117d2792cae",
+  "source": "POLITICO Europe health care",
+  "layer": "News",
+  "url": "https://www.politico.eu/article/palau-global-nicotine-control",
+  "title": "This tiny country is pushing for global nicotine control",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-22T03:46:22.164466+00:00",
+  "summary": "",
+  "text_chars": 603
+ },
+ {
+  "id": "d0f506ee3d2f",
+  "source": "POLITICO Europe health care",
+  "layer": "News",
+  "url": "https://www.politico.eu/article/china-job-recruiters-seek-brussels-insiders-the-mission-may-be-espionage",
+  "title": "Chinese job recruiters seek Brussels insiders — but the mission may be espionage",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-22T03:46:22.164466+00:00",
+  "summary": "",
+  "text_chars": 976
+ },
+ {
   "id": "6b10ad831a00",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
