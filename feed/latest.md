@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-22 05:38 UTC. Items first seen in the last 72 hours, newest first: 110.
+Generated 2026-12-22 06:35 UTC. Items first seen in the last 72 hours, newest first: 105.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## 21 December 2026 Departmental update New foresight report explores future of dual-use research
@@ -526,28 +526,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 094f84e7f5f1 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-19 · first seen: 2026-12-19T11:57 UTC
 - url: https://www.exponentialview.co/p/fourth-era-science-ai
 - excerpt: This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. In 2026, artificial intelligence crossed a threshold in scientific discovery. Building on earlier milestones, AI systems working alongside leading researchers helped crack two of the hardest open problems in mathematics 
-
-## 18 December 2026 Departmental update Tokyo Forum advances country-led reforms towards universal health coverage
-- id: f75c06cdbb72 · source: WHO news · layer: Government · published: 2026-12-18 · first seen: 2026-12-19T06:09 UTC
-- url: https://www.who.int/news/item/18-12-2026-tokyo-forum-advances-country-led-reforms-towards-universal-health-coverage
-- excerpt: Health and finance leaders, senior government officials, and global health partners gathered in Tokyo, Japan, on 12 December 2026 for the Universal Health Coverage (UHC) High-Level Forum 2026, co-hosted by the Government of Japan, the World Bank Group, and the World Health Organization (WHO). The Forum brought countries together to share progress, exchange lessons learned and make new commitments to strengthen health financing and expand access to affordable, quality health services. The Forum took place at a challenging time as external assistance continues to decline and debt servicing crowd
-
-## Expanding our safeguards on AI research
-- id: 1e81f7a864f1 · source: Anthropic newsroom · layer: AI lab · published: 2026-12-18 · first seen: 2026-12-19T06:09 UTC
-- url: https://www.anthropic.com/news/expanding-safeguards-ai-research
-- excerpt: By Sam McCandlish, Co-Founder and Responsible Scaling Officer Overview We’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area. We 
-
-## Strain level diagnostics of a key forest pathogen from complex environmental DNA samples at scale
-- id: aafca727695a · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-17 · first seen: 2026-12-19T06:09 UTC
-- url: https://europepmc.org/article/PPR/PPR1398116
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1398116' For more information check: https://]
-
-## Pathogenic signal peptide variants in the barrier protein DBD-2 affect apical ECM secretion and are suppressed by altered signal peptidase function
-- id: 61ff971ea718 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-18 · first seen: 2026-12-19T06:09 UTC
-- url: https://europepmc.org/article/PPR/PPR1397993
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1397993' For more information check: https://]
-
-## Calcium stress during non-ureolytic biomineralization drives metabolic adjustments rather than detoxification in Solibacillus silvestris
-- id: 9f74d8ee7e0a · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-18 · first seen: 2026-12-19T06:09 UTC
-- url: https://europepmc.org/article/PPR/PPR1398040
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1398040' For more information check: https://]
