@@ -1,5 +1,49 @@
 [
  {
+  "id": "4dbcfd235e82",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/news/item/21-12-2026-new-foresight-report-explores-future-of-dual-use-research",
+  "title": "21 December 2026 Departmental update New foresight report explores future of dual-use research",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-22T04:42:06.484925+00:00",
+  "summary": "",
+  "text_chars": 4487
+ },
+ {
+  "id": "517261872a4c",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/news/item/21-12-2026-approaching-evaluation-as-a-tool-for-change",
+  "title": "21 December 2026 Departmental update Approaching evaluation as a tool for change",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-22T04:42:06.484925+00:00",
+  "summary": "",
+  "text_chars": 2533
+ },
+ {
+  "id": "9e011a11f366",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/news/item/21-12-2026-evaluation-of-who-s-contribution-in-armenia-2020-2024",
+  "title": "21 December 2026 Departmental update Evaluation of WHO's contribution in Armenia 2020–2024",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-22T04:42:06.484925+00:00",
+  "summary": "",
+  "text_chars": 2929
+ },
+ {
+  "id": "ba209ec09f10",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines",
+  "title": "21 December 2026 Statement Statement on the antigen composition of COVID-19 vaccines",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-22T04:42:06.484925+00:00",
+  "summary": "",
+  "text_chars": 12843
+ },
+ {
   "id": "f117d2792cae",
   "source": "POLITICO Europe health care",
   "layer": "News",
