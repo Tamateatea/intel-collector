@@ -1,5 +1,38 @@
 [
  {
+  "id": "9c44350c9ae5",
+  "source": "European Commission HERA",
+  "layer": "Government",
+  "url": "https://health.ec.europa.eu/latest-updates/registration-euhpp-live-webinar-info-session-eu4health-hera-action-grants-wp2026-18-january-2026-2026-12-22_en",
+  "title": "Registration - EUHPP Live Webinar: Info Session \"EU4Health HERA Action Grants WP2026\" (18 January 2026, 14.30-16.30 CET)",
+  "published": "2026-12-22",
+  "first_seen": "2026-12-22T14:59:31.571647+00:00",
+  "summary": "",
+  "text_chars": 619
+ },
+ {
+  "id": "d7c86eeb2f8c",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-03729-1",
+  "title": "Spider bites in the spotlight",
+  "published": "2026-12-22",
+  "first_seen": "2026-12-22T14:59:31.571647+00:00",
+  "summary": "",
+  "text_chars": 663
+ },
+ {
+  "id": "3ed717803e88",
+  "source": "CEPI vacancies",
+  "layer": "Jobs",
+  "url": "https://cepi.my.salesforce-sites.com/careers/xcdrecruit__ExternalPositions#vac-0476",
+  "title": "Senior Manager AI Governance - Ethics and Compliance",
+  "published": null,
+  "first_seen": "2026-12-22T14:59:31.571647+00:00",
+  "summary": "Senior Manager AI Governance - Ethics and Compliance | VAC-0476 | Compliance, Risk and Assurance | CEPI UK | 10/01/2027 | ",
+  "text_chars": 127
+ },
+ {
   "id": "4f253111b6c2",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
