@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-22 22:29 UTC. Items first seen in the last 72 hours, newest first: 135.
+Generated 2026-12-22 23:26 UTC. Items first seen in the last 72 hours, newest first: 134.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Why I'm donating to AI policy and communications work
@@ -671,8 +671,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 85c7a588df54 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-20 · first seen: 2026-12-20T08:03 UTC
 - url: https://www.exponentialview.co/p/ev-615
 - excerpt: The level of deep insight you provide is unmatched. — Susan D. K., a paying member Subscribe now In this Sunday edition Azeem on the future of science: We’ve entered the fourth era of science. Will AI be our telescope or an oracle? Model 7 : the most powerful AI model in the world. And you can’t use it. Tokens as commodities : GPU-hours and tokens are starting to trade like commodities. Buyers that are building their own products could gain the most. Plus: Beware the (brain)worm, a quindecillion-dollar glitch, and the warmest superconductor yet. The future of science For decades, science has b
-
-## Why I donate: Comparative advantage, Rawls, and something about apple trees
-- id: 12ca0b9143be · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-19 · first seen: 2026-12-19T23:01 UTC
-- url: https://forum.effectivealtruism.org/posts/ZbnzxRnBcDkbrpA35/why-i-donate-comparative-advantage-rawls-and-something-about
-- excerpt: Published on December 19, 2026 8:18 PM GMT This year I have donated approximately $150,000 to effective charities, mostly in global health. This money is part of my pre-tax income from a sometimes stressful job, which puts me in the earning-to-give category. At first I hesitated to write a post, but I wanted to share a few reasons for doing this that go beyond "maximising global utility with 10% of your income". This does not mean that I don't give a lot of weight to Singer-style utilitarian arguments. Comparative advantage I think I would suck at most direct work, including AI safety and larg
