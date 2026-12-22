@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-22 06:35 UTC. Items first seen in the last 72 hours, newest first: 105.
+Generated 2026-12-22 07:31 UTC. Items first seen in the last 72 hours, newest first: 107.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Mediterranean AI Multi-Agent Security Fellowship (MedMAS) (opens in new tab)
+- id: 793c0f5ab907 · source: aisafety.com training programmes · layer: Opportunity board · published: 2026-12-18 · first seen: 2026-12-22T07:31 UTC
+- url: https://euromedai.org/en/medmas
+- excerpt: Multilingual agent security Collusion, injection and manipulation between agents working in Arabic dialects, French, Greek, Turkish, Albanian and other regional languages. MedMAS 2027 · EuroMedAI The Mediterranean lacks specialist AI safety talent. With the Cooperative AI Foundation as knowledge partner, MedMAS builds the next generation of it on both shores: researchers who can guide how the region tests, governs and secures AI agents. Sixteen weeks, part-time and remote, with an experienced mentor. - Fellows · apply by 15 January 2027 - Mentors · apply by 15 January 2027 - Dates - Late Jan o
+
+## LAISH AI Safety Fellowship: Winter 2027 (opens in new tab)
+- id: cdec331bbf18 · source: aisafety.com training programmes · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-22T07:31 UTC
+- url: https://www.lisbonaisafetyhub.org/fellowship
+- excerpt: Technical track For people comfortable with technical topics who want to work on technical AI safety research. - Topics such as interpretability, evaluations, scalable oversight and robustness. - Your project could be a small research result, a replication or a LessWrong post.
 
 ## 21 December 2026 Departmental update New foresight report explores future of dual-use research
 - id: 4dbcfd235e82 · source: WHO news · layer: Government · published: 2026-12-21 · first seen: 2026-12-22T04:42 UTC
