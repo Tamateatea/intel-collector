@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-22 04:42 UTC. Items first seen in the last 72 hours, newest first: 110.
+Generated 2026-12-22 05:38 UTC. Items first seen in the last 72 hours, newest first: 110.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## 21 December 2026 Departmental update New foresight report explores future of dual-use research
