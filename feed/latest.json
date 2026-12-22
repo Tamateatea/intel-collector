@@ -1,5 +1,38 @@
 [
  {
+  "id": "6b10ad831a00",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/p98y6zdNs36rsdQyY/was-running-now-walking-toward-helping-with-ai-safety",
+  "title": "Was Running, Now Walking Toward Helping with AI Safety",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-22T00:02:04.762645+00:00",
+  "summary": "Published on December 21, 2026 11:22 PM GMT When I read Claire Zabel's Run, don't walk, to a short-timelines-responsive AI safety role in late November, I'd spent the previous month running toward such a role. I've now slowed down and plan to walk or crawl: Learn more, volunteer, and think about how I can help. Still, I appreciate the post and encourage anyone who can to run. Given my experience and my view of the challenges we face, I especially agree with comments encouraging folks to consider things beyond \"apply to jobs\" . I'm a software engineer in the Boston area (unwilling to relocate),",
+  "text_chars": 13505
+ },
+ {
+  "id": "02568edd5c6a",
+  "source": "Anthropic newsroom",
+  "layer": "AI lab",
+  "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "title": "Piloting a speed limit on AI self-improvement",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-22T00:02:04.762645+00:00",
+  "summary": "",
+  "text_chars": 13804
+ },
+ {
+  "id": "82dc2eb4035e",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-04177-7",
+  "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-22T00:02:04.762645+00:00",
+  "summary": "",
+  "text_chars": 4883
+ },
+ {
   "id": "87bbdfc59204",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",

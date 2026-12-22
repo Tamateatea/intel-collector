@@ -1,6 +1,21 @@
 # Intel collector feed
-Generated 2026-12-21 23:05 UTC. Items first seen in the last 72 hours, newest first: 108.
+Generated 2026-12-22 00:02 UTC. Items first seen in the last 72 hours, newest first: 111.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Was Running, Now Walking Toward Helping with AI Safety
+- id: 6b10ad831a00 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-22T00:02 UTC
+- url: https://forum.effectivealtruism.org/posts/p98y6zdNs36rsdQyY/was-running-now-walking-toward-helping-with-ai-safety
+- excerpt: Published on December 21, 2026 11:22 PM GMT When I read Claire Zabel's Run, don't walk, to a short-timelines-responsive AI safety role in late November, I'd spent the previous month running toward such a role. I've now slowed down and plan to walk or crawl: Learn more, volunteer, and think about how I can help. Still, I appreciate the post and encourage anyone who can to run. Given my experience and my view of the challenges we face, I especially agree with comments encouraging folks to consider things beyond "apply to jobs" . I'm a software engineer in the Boston area (unwilling to relocate),
+
+## Piloting a speed limit on AI self-improvement
+- id: 02568edd5c6a · source: Anthropic newsroom · layer: AI lab · published: 2026-12-21 · first seen: 2026-12-22T00:02 UTC
+- url: https://www.anthropic.com/news/piloting-a-speed-limit
+- excerpt: Introduction On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned. This pilot is part of a broader effort to keep humans in the loop as AI takes on more of its own development. The more capable AI models become at AI research and development, the faster they can build better models, creating a feedback loop called recursi
+
+## Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny
+- id: 82dc2eb4035e · source: Nature news · layer: News · published: 2026-12-21 · first seen: 2026-12-22T00:02 UTC
+- url: https://www.nature.com/articles/d41586-026-04177-7
+- excerpt: When Anthropic announced a catalogue of hundreds of biological “conjectures” on 17 December, the tech giant invited scientists to test those ideas — all derived from the company’s artificial-intelligence agents’ analysis of publicly available genomic and protein-structure data. The company also offered researchers grants of US$120,000 in cash to research the topics, plus $100,000 worth of credits on its Claude AI platform. But scientists are beginning to scrutinize a potential complication of working with the company: Anthropic’s intellectual-property (IP) interests. Eight of the 270 entries i
 
 ## Save Shrimps This Christmas
 - id: 87bbdfc59204 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-21T23:05 UTC
