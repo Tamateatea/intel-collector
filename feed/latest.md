@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-22 11:16 UTC. Items first seen in the last 72 hours, newest first: 110.
+Generated 2026-12-22 12:12 UTC. Items first seen in the last 72 hours, newest first: 108.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead
+- id: 4305c94a61b9 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-22 · first seen: 2026-12-22T12:12 UTC
+- url: https://forum.effectivealtruism.org/posts/Hr6ayzTiHrQPfioKQ/these-2-bills-are-the-best-ai-regulations-ever-proposed-to
+- excerpt: Published on December 22, 2026 12:00 PM GMT By Robert Wiblin and Nick Stockton | Published December 21, 2026 · Watch on Youtube | Listen on Spotify | Read transcript California lawmakers just introduced two bills that, if passed, would become the world’s strongest and best AI regulations by far. And the good news is they’ll probably pass. The Secure AI Project is cosponsoring both, so their founder Nick Beckstead joined host Rob Wiblin to explain how each bill aims to reduce the risk of losing control of advanced AI: SB 27 would give California a say over how rapidly AI companies can use their
+
+## Fixing a hole in vertebrate evolution
+- id: 4c1a0be03219 · source: Nature news · layer: News · published: 2026-12-22 · first seen: 2026-12-22T12:12 UTC
+- url: https://www.nature.com/articles/d41586-026-04097-6
+- excerpt: - NEWS AND VIEWS Fixing a hole in vertebrate evolution A prominent hole sits in the base of the vertebrate skull. Known in anatomy as the sella turcica (Turkish saddle) because of its shape, this cavity is called a hypophyseal fossa and houses the pituitary gland, which releases and regulates hormones. Writing in Nature, Vaškaninová et al.1 provide insights about the early evolution of pituitary anatomy in vertebrates. Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and 
 
 ## AI and equality for people living on $1-a-day
 - id: 098cc79ee48c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-22T11:16 UTC
@@ -531,23 +541,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: b89a28ea5ebc · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-18 · first seen: 2026-12-19T16:59 UTC
 - url: https://europepmc.org/article/PMC/PMC13883612
 - excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13883612' For more information check: https:/]
-
-## EA Blogging Prize Hackathon
-- id: f541cc179441 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-19 · first seen: 2026-12-19T11:57 UTC
-- url: https://forum.effectivealtruism.org/events/PY3ArGQxcoYbzGcvE/ea-blogging-prize-hackathon
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/events/PY3ArGQxcoYbzGcvE/ea-blogging-p]
-
-## Expression of Interest, Red Team
-- id: 4a13af2e811c · source: EA Opportunities Board · layer: Jobs · published: 2026-12-19 · first seen: 2026-12-19T11:57 UTC
-- url: https://www.effectivealtruism.org/opportunities/recAdoooJomLQ9oiW
-- excerpt: Expression of Interest, Red Team AI Security Institute (AISI)London, UK AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary £65,000–£145,000 per year Routes to impact Direct high impact on an important cause Description An open application for research engineers and scientists to stress test frontier AI systems across alignment, misuse, and control. - Alignment: detect and evaluate misalignment, including deceptive alignment, sabotage, and self-exfiltration attempts - Misuse: stress test safeguards for dangerous
-
-## Senior Program Associate, Peace and Security
-- id: 3b48551753a2 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-19 · first seen: 2026-12-19T11:57 UTC
-- url: https://www.effectivealtruism.org/opportunities/recB8gWEtMO7PSSij
-- excerpt: Senior Program Associate, Peace and Security Effective Institutions ProjectWashington, DC / Remote International security & cooperation AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time International security & cooperation AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Support the Program Director in sourcing, assessing and recommending peace and security grants for major donors working on technology and geopolitics. - Source and assess grant application
-
-## 🔮 AI opens science’s fourth era
-- id: 094f84e7f5f1 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-19 · first seen: 2026-12-19T11:57 UTC
-- url: https://www.exponentialview.co/p/fourth-era-science-ai
-- excerpt: This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. In 2026, artificial intelligence crossed a threshold in scientific discovery. Building on earlier milestones, AI systems working alongside leading researchers helped crack two of the hardest open problems in mathematics 
