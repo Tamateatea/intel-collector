@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-22 00:02 UTC. Items first seen in the last 72 hours, newest first: 111.
+Generated 2026-12-22 00:57 UTC. Items first seen in the last 72 hours, newest first: 104.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Was Running, Now Walking Toward Helping with AI Safety
@@ -521,38 +521,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 9f74d8ee7e0a · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-18 · first seen: 2026-12-19T06:09 UTC
 - url: https://europepmc.org/article/PPR/PPR1398040
 - excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1398040' For more information check: https://]
-
-## SIA favors quiet expansion
-- id: b9dea3dcfe8d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-18 · first seen: 2026-12-19T00:27 UTC
-- url: https://forum.effectivealtruism.org/posts/qQZ4suFxJrCqhwNoF/sia-favors-quiet-expansion
-- excerpt: Published on December 18, 2026 11:56 PM GMT Summary Based on an extended version of the grabby-aliens model that allows some fraction of expansionist aliens to be quiet, I present calculations suggesting that the Self-Indication Assumption (SIA) favors quiet expansion as the most likely strategy for alien expansion. In particular, these calculations indicate that scenarios with a large fraction of quiet expansionists have by far the largest expected number of observers like us: observers in a civilization at our stage who see empty skies at our cosmic date. The basic reason is that quiet expan
-
-## MATS Summer 2027 - Apply by January 10th
-- id: b8a37c684d6f · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-18 · first seen: 2026-12-19T00:27 UTC
-- url: https://forum.effectivealtruism.org/posts/3iadSPJChY7rqtrTx/mats-summer-2027-apply-by-january-10th
-- excerpt: Published on December 18, 2026 9:27 PM GMT TL;DR: MATS Summer 2027 applications are now open. MATS is a fully-funded, 12-week research fellowship (June 1 – August 20, 2027) in AI alignment, security, and governance, with mentorship from researchers at Anthropic, Apollo Research, UK AISI, Resolution, MIRI, and more. Fellows receive a $6,400/month stipend and a compute budget of up to $16,000/month as well as housing, meals, and travel. Apply by January 10, 2027 AoE at matsprogram.org/apply . Who we’re looking for Researchers who want to apply their experience to the most important problem of ou
-
-## Mox Offerings- Free Membership & More
-- id: 236c69c8c87e · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-18 · first seen: 2026-12-19T00:27 UTC
-- url: https://forum.effectivealtruism.org/posts/MHzyzuw24mWTDujcX/mox-offerings-free-membership-and-more
-- excerpt: Published on December 18, 2026 8:59 PM GMT Mox is a home for doers of good & masters of craft in the Mission, San Francisco, CA. We’ve got 40,000 sq. ft., with hundreds of desks, dozens of rooms, 3 kitchens, and more call-booths, beanbags, couches, and armchairs than we’ve recently counted; our upper floors are shoes-off. If you’ve been to an event hosted by EA SF, or AI Safety SF, you’ve probably been here! We have a lot to offer as the year comes to a close, so here’s a list: 1. Core memberships are free through January 31st, 2027 Apply at moxsf.com/apply . This is a critical moment for the 
-
-## Announcing the 2026 EA Student Blogging Prize
-- id: 67387fd2abdb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-18 · first seen: 2026-12-19T00:27 UTC
-- url: https://forum.effectivealtruism.org/posts/rhMzDD2QrrzrPT4NA/announcing-the-2026-ea-student-blogging-prize
-- excerpt: Published on December 18, 2026 8:40 PM GMT Our motivation EA students should blog more. That’s why we’re announcing a prize to recognize the best EA student blogging this year: $500 for the best post in each of seven categories. Submissions are due January 17th. Submit through our website: https://eastudentbloggingprize.com/. As a student, you’re at a unique time in your life where you get to choose what incentives to follow. Free of a career, a job, or even that much of a plan, and endowed with more time than you’ll have in the future, you can redirect your effort and attention more freely th
-
-## Mental health 101 for people experiencing shorter timelines
-- id: 14545c703b80 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-18 · first seen: 2026-12-19T00:27 UTC
-- url: https://forum.effectivealtruism.org/posts/MBs8gcJCKoKAkWeyx/mental-health-101-for-people-experiencing-shorter-timelines
-- excerpt: Published on December 18, 2026 5:31 PM GMT Weather forecast: rain (likely). [1] Pack an umbrella. This post is what I'd tell a friend in AI safety about mental health. You might be one of two possible readers: If you're struggling right now , skip to "If you've noticed warning signs" and "Getting help". Two good first steps are: Today, tell a person you trust. And then this week, book a doctor or therapist. I'm sorry that you’re not feeling well. You are in very good company. This is one of the more common things that happens to people in this field, including many people you wouldn’t guess, a
-
-## Building Trust, Strengthening Biomedical Research, and Protecting National Security
-- id: 506826922e82 · source: CSIS Global Health Policy Center · layer: Organisation · published: 2026-12-18 · first seen: 2026-12-19T00:27 UTC
-- url: https://www.csis.org/analysis/building-trust-strengthening-biomedical-research-and-protecting-national-security
-- excerpt: Available Downloads The Issue For more than 80 years, breakthroughs in biomedical science, supported by strong partnerships among the federal government, academic research institutions, and private industry, have strengthened national security, protecting people in the United States from deadly infectious disease outbreaks and facilitating rapid and effective responses to health crises. But the traditional U.S. biomedical research and development (R&D) model is under strain as rapidly advancing new technologies, including AI, offer the promise of life-saving discoveries and raise the prospect 
-
-## A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin
-- id: 211c12f0782f · source: Nature news · layer: News · published: 2026-12-18 · first seen: 2026-12-19T00:27 UTC
-- url: https://www.nature.com/articles/d41586-026-04162-0
-- excerpt: Some 100,000 years ago, people living in Dhofar, in what is now southern Oman, made pointed stone tools in a distinctive style. A few thousand years later, that technique disappeared from the region’s archaeological record, and scientists have been debating what happened to its creators. In a study published in Science1, a research team says the toolmakers might have formed part of an early human migration out of Africa that stalled as southern Arabia — which was once covered with grass — dried out. Groups of Homo sapiens left Africa several times before the most successful migration roughly 6

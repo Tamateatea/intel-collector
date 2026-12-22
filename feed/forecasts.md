@@ -1,5 +1,5 @@
 # Forecast watchlist
-Generated 2026-12-22 00:02 UTC. Change = points since the last value 7 or more days ago (blank until a week of data exists).
+Generated 2026-12-22 00:57 UTC. Change = points since the last value 7 or more days ago (blank until a week of data exists).
 
 | Platform | Question | Now | Change 7 days | Note |
 |---|---|---|---|---|
@@ -22,5 +22,5 @@ Generated 2026-12-22 00:02 UTC. Change = points since the last value 7 or more d
 | Metaculus | [Will the WHO declare an H5 virus a Public Health Emergency of International Concern before 2028?](https://www.metaculus.com/questions/45011/) |  |  | no community value returned (type binary; recency_weighted: latest=no history=0) |
 | Metaculus | [Will the WHO announce a H5N1 pandemic before 2030?](https://www.metaculus.com/questions/41677/) |  |  | no community value returned (type binary; recency_weighted: latest=no history=0) |
 | Metaculus | [Will the WHO announce a non-H5N1 pandemic before 2027?](https://www.metaculus.com/questions/40259/) |  |  | no community value returned (type binary; recency_weighted: latest=no history=0) |
-| Metaculus | [Will WHO declare hantavirus a PHEIC before 2027?]() |  |  | failed: HTTPStatusError 429 |
-| Metaculus | [Will the 2026 suspected pneumonic plague outbreak in Russia result in 10 fatalities before 2027?]() |  |  | failed: HTTPStatusError 429 |
+| Metaculus | [Will WHO declare hantavirus a Public Health Emergency of International Concern before 2027?](https://www.metaculus.com/questions/43468/) |  |  | no community value returned (type binary; recency_weighted: latest=no history=0) |
+| Metaculus | [Will the 2026 suspected pneumonic plague outbreak in Russia result in 10 fatalities before 2027?](https://www.metaculus.com/questions/45987/) |  |  | no community value returned (type binary; recency_weighted: latest=no history=0) |
