@@ -344,6 +344,8 @@ def run_forecasts(client: httpx.Client, src: dict) -> tuple[list[dict], dict]:
     rows, found, read, notes = [], [], 0, set()
     for m in src.get("markets", []):
         key = f"{m['platform']}:{m['id']}"
+        if m["platform"] == "metaculus":
+            time.sleep(3)  # Metaculus answered 429 (too many requests) without a pause
         try:
             title, url, prob, note = forecast_value(client, m)
         except Exception as e:  # noqa: BLE001
