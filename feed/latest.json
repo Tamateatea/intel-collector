@@ -1,5 +1,82 @@
 [
  {
+  "id": "e64dc3e3b48e",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-04180-y",
+  "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T17:08:43.423458+00:00",
+  "summary": "",
+  "text_chars": 2275
+ },
+ {
+  "id": "09fbf4660bd7",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-03924-0",
+  "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T17:08:43.423458+00:00",
+  "summary": "",
+  "text_chars": 1118
+ },
+ {
+  "id": "de09486a6f89",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-03957-5",
+  "title": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T17:08:43.423458+00:00",
+  "summary": "",
+  "text_chars": 1091
+ },
+ {
+  "id": "ebeb85cf9fad",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-03943-x",
+  "title": "Brain cells that insulate nerves can switch into a damaging state — and back again",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T17:08:43.423458+00:00",
+  "summary": "",
+  "text_chars": 1164
+ },
+ {
+  "id": "a3c593e6a14b",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-03863-w",
+  "title": "Poor outcomes in colon cancer when tissue and cell state change together",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T17:08:43.423458+00:00",
+  "summary": "",
+  "text_chars": 903
+ },
+ {
+  "id": "72098beef619",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-04105-9",
+  "title": "PubPeer to pay moderators as numbers of comments climb",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T17:08:43.423458+00:00",
+  "summary": "",
+  "text_chars": 2757
+ },
+ {
+  "id": "47a2fc0e5bc7",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/PMC/PMC13893575",
+  "title": "An Evidence-Based Approach in Enhancing Laboratory Adherence to Biosafety Frameworks in Low-Resource Settings",
+  "published": "2026-12-20",
+  "first_seen": "2026-12-23T17:08:43.423458+00:00",
+  "summary": "{\"journalTitle\": \"Applied biosafety : journal of the American Biological Safety Association\", \"pubType\": \"research-article; journal article\", \"authorString\": \"Samuelson B, Asthana S, Zhao C, Hag Hamed D, Sessou P, Glenn C, Kasule N, Naluyima P, Aruho H, Makoha C, Sorrell E.\"}",
+  "text_chars": 156
+ },
+ {
   "id": "75b040e28db7",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
