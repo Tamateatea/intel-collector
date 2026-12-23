@@ -1,6 +1,21 @@
 # Intel collector feed
-Generated 2026-12-23 09:42 UTC. Items first seen in the last 72 hours, newest first: 140.
+Generated 2026-12-23 10:38 UTC. Items first seen in the last 72 hours, newest first: 143.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Organizing Manager
+- id: 6bd2281ce597 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T10:38 UTC
+- url: https://www.effectivealtruism.org/opportunities/recuJDuJ6lXiupopP
+- excerpt: Organizing Manager Pause AIWashington, DC preferred / Remote (US) AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary $65,000 – $85,000/year Routes to impact Direct high impact on an important cause Description Manage nationwide volunteer organizing for AI-related grassroots lobbying, protest coordination, and relationships with Congressional offices. - Plan quarterly volunteer conferences and monthly workshops - Train volunteers, schedule Congressional meetings, and create briefing materials on AI news - Help s
+
+## State Director, South Carolina
+- id: 1cc693c103e7 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T10:38 UTC
+- url: https://www.effectivealtruism.org/opportunities/recu7VCiqCbWebD4u
+- excerpt: State Director, South Carolina Humans in ControlSouth Carolina AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary $60,000–$90,000 per year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Lead grassroots organizing in South Carolina, building volunteer teams, local leaders, and public campaigns on AI-related issues from the ground up. - Recruit, train, and develop volunteers and local leaders across the state - Build relationships with parents, stude
+
+## State Director, New Hampshire
+- id: ffb8720dc77a · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T10:38 UTC
+- url: https://www.effectivealtruism.org/opportunities/recJTNxmHFNDCXdLk
+- excerpt: State Director, New Hampshire Humans in ControlNew Hampshire AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary $60,000–$90,000 per year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Lead grassroots organizing in New Hampshire, building volunteer teams, local leaders, and public campaigns on AI-related issues from the ground up. - Recruit, train, and develop volunteers and local leaders across the state - Build relationships with parents, students
 
 ## 23 December 2026 Note for Media Update to COVID-19 vaccine composition
 - id: db5039cacdd8 · source: WHO news · layer: Government · published: 2026-12-23 · first seen: 2026-12-23T09:42 UTC
