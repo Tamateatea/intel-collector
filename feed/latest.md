@@ -1,6 +1,26 @@
 # Intel collector feed
-Generated 2026-12-23 11:33 UTC. Items first seen in the last 72 hours, newest first: 144.
+Generated 2026-12-23 12:29 UTC. Items first seen in the last 72 hours, newest first: 148.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Spectral observations of Earth as a habitable exoplanet analogue Article
+- id: 56aff9ac6c6e · source: Nature news · layer: News · published: 2026-12-16 · first seen: 2026-12-23T12:29 UTC
+- url: https://www.nature.com/articles/s41586-026-11395-6
+- excerpt: Abstract Earth is routinely monitored by satellites and observatories to constrain atmospheric reflectance models1,2, but it is rarely observed as a distant object. Broad spectral observations of Earth at high Sun–Earth–observer (phase) angles have not been available, yet such data are essential for properly interpreting reflections from unresolved extrasolar planets, or exoplanets, as is planned for the Habitable Worlds Observatory3. To address this, in 2025, NASA’s APEX spacecraft obtained spectra of Earth from visible to near-infrared wavelengths at several phase angles above 90°. Here we s
+
+## Origin of Earth’s volatiles from mercury isotopes in Ryugu and Bennu Article
+- id: 113d5f00901b · source: Nature news · layer: News · published: 2026-12-09 · first seen: 2026-12-23T12:29 UTC
+- url: https://www.nature.com/articles/s41586-026-11444-0
+- excerpt: Abstract The origin and delivery of Earth’s volatile elements remain central questions in planetary science1,2. Volatiles show substantial depletions in terrestrial planets relative to bulk Solar System composition, yet the relative importance of processes governing these patterns remains debated1,3,4,5. Isotopic anomalies of refractory elements define a non-carbonaceous–carbonaceous (NC–CC) dichotomy reflecting inner and outer Solar System reservoirs6,7,8,9,10,11. Determining NC–CC sources of volatile elements12,13 is therefore essential for understanding the origin(s) of Earth’s volatiles. M
+
+## Lost in the machine: what AI still can’t translate
+- id: f57f31f9fe20 · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T12:29 UTC
+- url: https://www.nature.com/articles/d41586-026-04021-y
+- excerpt: I have spent the past 15 years doing a job that, according to many in the field, no longer exists. I am a professional translator. With the explosion in translation-capable artificial intelligence, rumours of the demise of my profession have run rampant — but human translators are still here. AI is a valuable tool in my translation practice — enhancing efficiency and consistency without replacing the human judgement, cultural fluency and contextual discernment that remain indispensable. Yet through these tools, the shape of my work has changed almost beyond recognition. Technical texts prize c
+
+## An Evidence-Based Approach in Enhancing Laboratory Adherence to Biosafety Frameworks in Low-Resource Settings.
+- id: d770be95e197 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-20 · first seen: 2026-12-23T12:29 UTC
+- url: https://europepmc.org/article/MED/43229800
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43229800' For more information check: https://de]
 
 ## Digital Minds in 2026: A Year in Review - Digital Minds Newsletter #7
 - id: 8d5010555238 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T11:33 UTC

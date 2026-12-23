@@ -1,5 +1,49 @@
 [
  {
+  "id": "56aff9ac6c6e",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/s41586-026-11395-6",
+  "title": "Spectral observations of Earth as a habitable exoplanet analogue Article",
+  "published": "2026-12-16",
+  "first_seen": "2026-12-23T12:29:15.777634+00:00",
+  "summary": "",
+  "text_chars": 25000
+ },
+ {
+  "id": "113d5f00901b",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/s41586-026-11444-0",
+  "title": "Origin of Earth’s volatiles from mercury isotopes in Ryugu and Bennu Article",
+  "published": "2026-12-09",
+  "first_seen": "2026-12-23T12:29:15.777634+00:00",
+  "summary": "",
+  "text_chars": 15394
+ },
+ {
+  "id": "f57f31f9fe20",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-04021-y",
+  "title": "Lost in the machine: what AI still can’t translate",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T12:29:15.777634+00:00",
+  "summary": "",
+  "text_chars": 3131
+ },
+ {
+  "id": "d770be95e197",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/MED/43229800",
+  "title": "An Evidence-Based Approach in Enhancing Laboratory Adherence to Biosafety Frameworks in Low-Resource Settings.",
+  "published": "2026-12-20",
+  "first_seen": "2026-12-23T12:29:15.777634+00:00",
+  "summary": "{\"journalTitle\": \"Appl Biosaf\", \"pubType\": \"journal article\", \"authorString\": \"Samuelson BK, Asthana S, Zhao C, Hag Hamed D, Sessou P, Glenn C, Kasule NM, Naluyima P, Aruho HN, Makoha C, Sorrell EM.\"}",
+  "text_chars": 156
+ },
+ {
   "id": "8d5010555238",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
