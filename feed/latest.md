@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-23 21:50 UTC. Items first seen in the last 72 hours, newest first: 182.
+Generated 2026-12-23 22:45 UTC. Items first seen in the last 72 hours, newest first: 183.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## 🔮 The exponential gap in 2027
+- id: 4674a251d124 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-23 · first seen: 2026-12-23T22:45 UTC
+- url: https://www.exponentialview.co/p/the-exponential-gap-in-2027
+- excerpt: On the day that an AI system helped a mathematician prove the biggest conundrum in maths, the markets went down. Here’s why 2027 will be a showdown between technology, markets and politics: You can listen to this episode on Spotify and Apple Podcasts The talk, in full This is a lightly edited transcript of a spoken talk. We’ve kept Azeem’s conversational style, so some phrasing reads more like speech than prose. Paid Exponential View members get access to the full transcript. Subscribe now A key to understanding what we’re seeing today is a concept I introduced five years ago, called the expon
 
 ## Walking Away From Effective Altruism
 - id: b7b5dbe5668c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T21:50 UTC
