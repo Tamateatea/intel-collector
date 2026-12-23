@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-23 19:58 UTC. Items first seen in the last 72 hours, newest first: 180.
+Generated 2026-12-23 20:54 UTC. Items first seen in the last 72 hours, newest first: 181.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Our investment in Avartha
+- id: 77ad0266462a · source: Air Street Press · layer: Substack · published: 2026-12-23 · first seen: 2026-12-23T20:54 UTC
+- url: https://press.airstreet.com/p/our-investment-in-avartha
+- excerpt: This June, I got a DM on X from Amey Agrawal. He’d just finished his PhD at Georgia Tech and had started a company with several of his labmates. If you’ve served an open model using vLLM, there’s a good chance you’ve already benefited from his research. Take “chunked prefill.” Say our requests land on the same GPU. The model is halfway through answering you when I upload the entire State of AI Report and ask for a summary. It first has to process my prompt, a step called prefill. If it does that in one go, you’ll be waiting a while for the next word of your answer. Amey and his colleagues show
 
 ## Analyzing the Moral Judgments of ChatGPT, Claude, and other common AIs
 - id: 6d0cc926edf8 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T19:58 UTC
