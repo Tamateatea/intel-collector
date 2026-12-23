@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-23 10:38 UTC. Items first seen in the last 72 hours, newest first: 143.
+Generated 2026-12-23 11:33 UTC. Items first seen in the last 72 hours, newest first: 144.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Digital Minds in 2026: A Year in Review - Digital Minds Newsletter #7
+- id: 8d5010555238 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T11:33 UTC
+- url: https://forum.effectivealtruism.org/posts/BLKRZMfogAXrDKu9G/digital-minds-in-2026-a-year-in-review-digital-minds
+- excerpt: Published on December 23, 2026 10:57 AM GMT Welcome to the Digital Minds Newsletter’s 2026 year-in-review. In this edition, we look back at the year’s major developments in AI consciousness, digital minds, and AI moral status, alongside the research, organizations, and initiatives that shaped the field. If you enjoy this newsletter, please consider sharing it with others who might find it valuable, and send any suggestions or corrections to digitalminds@substack.com . Ria , Bradford , Will , and Lucius In this edition: Key highlights AI developers took visibly different positions on model welf
 
 ## Organizing Manager
 - id: 6bd2281ce597 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T10:38 UTC
