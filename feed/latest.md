@@ -1,6 +1,36 @@
 # Intel collector feed
-Generated 2026-12-23 15:16 UTC. Items first seen in the last 72 hours, newest first: 166.
+Generated 2026-12-23 16:12 UTC. Items first seen in the last 72 hours, newest first: 172.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Apply now for the Project Incubator from Effective Mental Health!
+- id: 75b040e28db7 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T16:12 UTC
+- url: https://forum.effectivealtruism.org/posts/fjuJbgizKMmd8SCdH/apply-now-for-the-project-incubator-from-effective-mental
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/fjuJbgizKMmd8SCdH/apply-now-for-]
+
+## Ancient teeth in southern China are from an unresolved hominin lineage
+- id: f940e1b03e94 · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T16:12 UTC
+- url: https://www.nature.com/articles/d41586-026-03609-8
+- excerpt: - RESEARCH BRIEFINGS Ancient teeth in southern China are from an unresolved hominin lineage This is a summary of: Xing, S. et al. Middle–Late Pleistocene Denisovans and unresolved Homo in southern China. Nature https://doi.org/10.1038/s41586-026-11341-6 (2026). Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi: https://doi.org
+
+## Robotic telesurgery brings surgical expertise across continents
+- id: 4435d5e7e5a3 · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T16:12 UTC
+- url: https://www.nature.com/articles/d41586-026-03946-8
+- excerpt: - CLINICAL BRIEFINGS Robotic telesurgery brings surgical expertise across continents This is a summary of: Patel, V. et al. Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial. Nature https://doi.org/10.1038/s41586-026-11441-3 (2026). Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi: https://doi.org/10.
+
+## AI can use smartwatch signals to detect high blood pressure
+- id: 9cb8f6bb74b3 · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T16:12 UTC
+- url: https://www.nature.com/articles/d41586-026-03871-w
+- excerpt: - CLINICAL BRIEFINGS AI can use smartwatch signals to detect high blood pressure This is a summary of: Di Achille, P. et al. Opportunistically detecting signs of hypertension on a consumer smartwatch. Nature https://doi.org/10.1038/s41586-026-11336-3 (2026). Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi: https://doi.org/10
+
+## ‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme
+- id: efc6dd339bb8 · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T16:12 UTC
+- url: https://www.nature.com/articles/d41586-026-04096-7
+- excerpt: - NEWS AND VIEWS ‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme The main enzyme responsible for the biological production of methane is methyl-coenzyme M reductase (MCR). Moreover, in certain microorganisms, MCR catalyses the breakdown of methane, making it a key component of the global cycle of this potent greenhouse gas. Its catalytic activity relies on a nickel ion that is sensitive to oxygen, and this sensitivity has posed a major challenge for structural biologists seeking to determine the structure of the enzyme in an active state. Writing in Nature, Ohmer e
+
+## The 2026 Transformer gift guide
+- id: 5d0c4fdb48bb · source: Transformer (Shakeel Hashim) · layer: Substack · published: 2026-12-23 · first seen: 2026-12-23T16:12 UTC
+- url: https://www.transformernews.ai/p/the-2026-transformer-ai-policy-gift-guide
+- excerpt: If you’re anything like us, you’ve been so busy dealing with the flurry of AI releases, bills and scandals this month that you’ve not even begun to start on your Christmas shopping. And despite the imminent arrival of AGI, Muse and Dots still aren’t very good shoppers. Never fear: the Transformer gift guide is here, with last minute choices at every price point for the lobbyists, AI CEOs or rogue agents in your life. Subscribe now Step2 Play and Store Sandbox with Cover $80.00, Walmart Dealing with rogue agents breaking out from their sandboxes? Try this fetching brown one, with a secure lid t
 
 ## Expression of Interest
 - id: 76932399df33 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
