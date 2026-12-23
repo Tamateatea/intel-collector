@@ -1,6 +1,66 @@
 # Intel collector feed
-Generated 2026-12-23 14:21 UTC. Items first seen in the last 72 hours, newest first: 156.
+Generated 2026-12-23 15:16 UTC. Items first seen in the last 72 hours, newest first: 166.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Expression of Interest
+- id: 76932399df33 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
+- url: https://www.effectivealtruism.org/opportunities/recskSlTbNcKjAVLp
+- excerpt: Expression of Interest Safe AI Forum (SAIF)London, UK / Remote (UK / Canada / US) International security & cooperation AI safety & policy Multiple experience levels Full-time International security & cooperation AI safety & policy Multiple experience levels Full-time Routes to impact Direct high impact on an important cause Description An open application for talented people interested in contributing across available or future roles. - Open to people whose skillset does not match current listed openings - For applicants passionate about the mission - Submitted through the expression of intere
+
+## Interns (Summer 2027)
+- id: 6bedb473a790 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
+- url: https://www.effectivealtruism.org/opportunities/recTxVaIH4trJgGZS
+- excerpt: Interns (Summer 2027) AI safety & policy International security & cooperation Entry-level Internship AI safety & policy International security & cooperation Entry-level Internship Deadline 2027-01-25 Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Support research, grant investigations, and operations for a summer 2027 internship in donor advising and funding. - Investigate grants across AI Governance, Peace and Security, and Institutional Resilience - Support operations on project management, risk, compliance, payments, and gran
+
+## Hiring Specialist
+- id: 31d05a680b2c · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
+- url: https://www.effectivealtruism.org/opportunities/recbHU8Mf7tzchDGL
+- excerpt: Hiring Specialist SteadRiseBay Area, CA / London, UK / Remote AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Part-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Part-time Salary £60,000 - £80,000 per year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Evaluate candidates and run hiring processes for AI safety organisations, from screening applications to improving assessment methods. - Grade applications against criteria and flag strong candidates - Draft application forms, work tests, questi
+
+## Operations Specialist
+- id: f3a583228c15 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
+- url: https://www.effectivealtruism.org/opportunities/recJbztFERIgX510a
+- excerpt: Operations Specialist SteadRiseSan Francisco Bay Area, CA / London, UK / Remote AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary £55,000 - £70,000 Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Run operations for a growing AI safety organisation, including onboarding, hiring coordination, and process improvement. - Onboard and offboard team members, including employment administration - Provide tool access and support across the team - Coordina
+
+## Chief, Policy Making Organ Secretariat Support Section
+- id: 916953c3a6a9 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
+- url: https://www.effectivealtruism.org/opportunities/recytJQDA7eXEq5pM
+- excerpt: Chief, Policy Making Organ Secretariat Support Section The Preparatory Commission for the Comprehensive Nuclear-Test-Ban Treaty Organization (CTBTO)Vienna, Austria International security & cooperation Nuclear security Senior (10+ years) Full-time International security & cooperation Nuclear security Senior (10+ years) Full-time Deadline 2027-01-17 Routes to impact Direct high impact on an important cause Description Lead the Secretariat support for policy-making bodies, managing meetings, documentation, procedures, and staff for the Preparatory Commission and its subsidiary bodies. - Plan, coo
+
+## Executive Associate / Deputy Chief of Staff
+- id: b89c334b7bcc · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
+- url: https://www.effectivealtruism.org/opportunities/recqTh1i6jKMUei0G
+- excerpt: Executive Associate / Deputy Chief of Staff QuorumRemote (US / UK) / San Francisco Bay Area, CA preferred AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary $80,000–92,000 Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Support the Executive Director by managing executive operations, follow-through, and special projects, with scope ranging from associate-level support to owning cross-team workstreams. - Manage inbox, calendar, scheduling, travel, me
+
+## Expression of Interest, Head of Special Projects
+- id: b2a253d6f4b4 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
+- url: https://www.effectivealtruism.org/opportunities/recHytuY3SHv5mLHS
+- excerpt: Expression of Interest, Head of Special Projects QuorumBay Area, CA AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $228,500–$270,000 Routes to impact Networking with peers around AI governance topics Direct high impact on an important cause Description Lead special projects in AI safety, deciding which convenings to run and owning research, analysis, and delivery. - Map AI safety and governance priorities and identify where convenings would be most useful - Research policy, technical, and regional issues to
+
+## Expression of Interest, Program Manager / Senior Program Manager
+- id: 909abe59dab3 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec8lfC0bigUd1LBp
+- excerpt: Expression of Interest, Program Manager / Senior Program Manager QuorumRemote (US / UK) / San Francisco Bay Area, CA preferred AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary $120,000–$138,000 Routes to impact Networking with peers around AI governance topics Direct high impact on an important cause Description Lead research, event strategy, and attendee selection for AI safety and governance convenings. - Research AI safety, governance, and policy topics to inform programs and invitations - Design events, a
+
+## Operations Generalist
+- id: 190688205f05 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec6hGjOjpeqZKhRF
+- excerpt: Operations Generalist Trajectory LabsToronto, Canada Building effective altruism AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Building effective altruism AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary $65,000-$85,000 CAD per year Routes to impact Skill-building & building career capital Direct/increased engagement with EA Description Operations generalist owning event planning, workspace operations, and member support for an in-person coworking and events community. - Plan, promote, and host talks, workshops, mixers, socials, and community lunches - M
+
+## Business Operations Associate
+- id: aa859263ab3c · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
+- url: https://www.effectivealtruism.org/opportunities/recMkXZk4jCZ3mKpG
+- excerpt: AI safety & policy Junior (1-4 years) Full-time Routes to impact Skill-building & building career capital Direct/increased engagement with EA Description Own finance operations and compliance processes, from payables and reimbursements to audit and operational improvements. - Review vendor bills and contractor invoices, resolve discrepancies, and flag cost or risk issues - Manage payables, staff reimbursements, monthly invoicing, and expense policy decisions within set limits - Support staff, fellows, and visiting researchers with finance requests and travel platform administration - Support t
+
+## Senior Events Coordinator
+- id: 02b2a741b3f1 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
+- url: https://www.effectivealtruism.org/opportunities/recUalbaI2MPM8Omf
+- excerpt: Senior Events Coordinator Centre for Long-Term ResilienceLondon, UK Biosecurity & pandemic preparedness AI safety & policy Mid (5-9 years) Full-time Biosecurity & pandemic preparedness AI safety & policy Mid (5-9 years) Full-time Deadline 2027-01-08 Routes to impact Direct high impact on an important cause Description A communications role supporting event coordination and related work. - Communications team role - Listed as a current opening - Involves senior-level events coordination This text was generated by AI. If you notice any inconsistencies, please let us know using this form.
+
+## IT Specialist
+- id: f040ec1be491 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
+- url: https://www.effectivealtruism.org/opportunities/recJ3x4bBYBeQDn9Q
+- excerpt: AI safety & policy Junior (1-4 years) Full-time Routes to impact Skill-building & building career capital Direct/increased engagement with EA Description Provide hands-on IT support and office operations assistance, maintaining devices, accounts, access systems, and event logistics for a shared workspace. - Manage support tickets, troubleshooting hardware, software, accounts, and device setup - Administer Google Workspace, including user provisioning, groups, Drive policies, and troubleshooting - Maintain IT inventory, equipment upkeep, supplies, and onboarding/offboarding logistics - Support 
 
 ## Toxic TDP-43 protein rewrites the Alzheimer’s script
 - id: 6259e9b71b52 · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T14:21 UTC
@@ -771,13 +831,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 43e28e786f7f · source: Air Street Press · layer: Substack · published: 2026-12-20 · first seen: 2026-12-20T19:18 UTC
 - url: https://press.airstreet.com/p/britain-sovereign-ai-cyber-defense
 - excerpt: I’m going to allow myself a small victory lap around page 53 of Hope for Britain , the ten-year plan Prime Minister Andy Burnham announced this week. It reads: Britain will only have control if we have our own home-grown AI sector, rather than just depending on the companies and technology of those in the USA and China. We can’t just make our own rules in the hope they will somehow regulate activity that is happening all across the world. We need real agency to shape our own future and that comes from having our own AI capacity. That starts with the models. On June 21, I wrote that Europe cann
-
-## Book Club: A Value-Seeking Cosmos by Sharon H. Rawlette
-- id: 34730f38b13d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-20 · first seen: 2026-12-20T14:29 UTC
-- url: https://forum.effectivealtruism.org/events/YbnosSHhx5Wy6N6z9/book-club-a-value-seeking-cosmos-by-sharon-h-rawlette
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/events/YbnosSHhx5Wy6N6z9/book-club-a-v]
-
-## Substitutions in the yeast Nrd1 RNA-binding domain have distinct effects on NNS terminator recognition.
-- id: 0d35293b4fe1 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-17 · first seen: 2026-12-20T14:29 UTC
-- url: https://europepmc.org/article/MED/42914533
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/42914533' For more information check: https://de]
