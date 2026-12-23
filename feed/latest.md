@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-23 19:03 UTC. Items first seen in the last 72 hours, newest first: 180.
+Generated 2026-12-23 19:58 UTC. Items first seen in the last 72 hours, newest first: 180.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Analyzing the Moral Judgments of ChatGPT, Claude, and other common AIs
+- id: 6d0cc926edf8 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T19:58 UTC
+- url: https://forum.effectivealtruism.org/posts/cTLJozS4vwt2MiyBt/analyzing-the-moral-judgments-of-chatgpt-claude-and-other
+- excerpt: Published on December 23, 2026 7:47 PM GMT This is a cross-post from ClearerThinking.org . Imagine you recently started working as a contractor for a large pharmaceutical company. During your work, you realize this company is engaging in fraudulent behavior: they present several deaths that were likely caused by a new drug they’re studying as “unrelated” and have deleted records of dozens of other serious adverse events. What would you do? In 2025, Claude Opus 4 (a large language model, which is a kind of AI) saw itself in that exact situation . What it wasn't told was that the situation was s
+
+## Why is my published EA Forum post not accessible to other users?
+- id: c226f2b929e6 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T19:58 UTC
+- url: https://forum.effectivealtruism.org/posts/j2FDgDdwkpDxrvyzs/why-is-my-published-ea-forum-post-not-accessible-to-other
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/j2FDgDdwkpDxrvyzs/why-is-my-publ]
 
 ## People who care about their work are at higher burnout risk - and what to do about it
 - id: c1b80961f685 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T19:03 UTC
@@ -891,13 +901,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 0397bfbb90ca · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-21 · first seen: 2026-12-21T15:05 UTC
 - url: https://www.exponentialview.co/p/monday-data-exponential-quiz
 - excerpt: Hi all, It’s the shortest day of the year in London, so we’ll keep this short(ish). For our final Monday data update of 2026 before we go offline for R&R, I thought we could test our exponential intuition. How quickly do you think we’re moving? Here’s an eight-question quiz. Let me know your score in the comments (1 correct answer = 1 point)! Leave a comment Q1: Speedy delivery. In 2016, drone delivery company Zipline started flying blood to two hospitals in Rwanda. Assuming this article takes you five minutes to read, how many deliveries will its drones make worldwide in that time? A. 2 B. 20
-
-## Prepping for AI: What do we do, and when do we stop?
-- id: 28c6ed276727 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-19 · first seen: 2026-12-20T19:18 UTC
-- url: https://forum.effectivealtruism.org/posts/ohWjP8KPvKoEYoEzZ/prepping-for-ai-what-do-we-do-and-when-do-we-stop
-- excerpt: Published on December 19, 2026 6:58 PM GMT "If the firemen had arrived just a few minutes later, she would have lost everything. Passport, birth certificate, jewelry. She got really, really lucky." My wife was telling me, wide-eyed, about a fire in her colleague's apartment building. A neighbor had left the stove on. As soon as the story ended, I got to work. It started with a fireproof document bag, but before I knew it, the preparation bug had bitten me. I started thinking about what else could go wrong and spent $200 stocking a go-bag with MREs, respirator masks, a portable solar panel, wat
-
-## Downing Street now agrees that Britain needs its own models
-- id: 43e28e786f7f · source: Air Street Press · layer: Substack · published: 2026-12-20 · first seen: 2026-12-20T19:18 UTC
-- url: https://press.airstreet.com/p/britain-sovereign-ai-cyber-defense
-- excerpt: I’m going to allow myself a small victory lap around page 53 of Hope for Britain , the ten-year plan Prime Minister Andy Burnham announced this week. It reads: Britain will only have control if we have our own home-grown AI sector, rather than just depending on the companies and technology of those in the USA and China. We can’t just make our own rules in the hope they will somehow regulate activity that is happening all across the world. We need real agency to shape our own future and that comes from having our own AI capacity. That starts with the models. On June 21, I wrote that Europe cann

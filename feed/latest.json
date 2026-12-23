@@ -1,5 +1,27 @@
 [
  {
+  "id": "6d0cc926edf8",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/cTLJozS4vwt2MiyBt/analyzing-the-moral-judgments-of-chatgpt-claude-and-other",
+  "title": "Analyzing the Moral Judgments of ChatGPT, Claude, and other common AIs",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T19:58:40.355094+00:00",
+  "summary": "Published on December 23, 2026 7:47 PM GMT This is a cross-post from ClearerThinking.org . Imagine you recently started working as a contractor for a large pharmaceutical company. During your work, you realize this company is engaging in fraudulent behavior: they present several deaths that were likely caused by a new drug they’re studying as “unrelated” and have deleted records of dozens of other serious adverse events. What would you do? In 2025, Claude Opus 4 (a large language model, which is a kind of AI) saw itself in that exact situation . What it wasn't told was that the situation was s",
+  "text_chars": 21812
+ },
+ {
+  "id": "c226f2b929e6",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/j2FDgDdwkpDxrvyzs/why-is-my-published-ea-forum-post-not-accessible-to-other",
+  "title": "Why is my published EA Forum post not accessible to other users?",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T19:58:40.355094+00:00",
+  "summary": "Published on December 23, 2026 7:32 PM GMT I recently noticed that one of my EA Forum posts, Does Caution Survive Translation? How AI Biosafety Advice Breaks Down in Nigerian Languages , is returning a 404 error for colleagues I have shared the link with. I have set the post to public, but the issue persists. Has anyone experienced something similar? Is there a setting I may have overlooked, or could this be a technical issue with the Forum? I would appreciate any guidance on how to resolve this. Discuss",
+  "text_chars": 156
+ },
+ {
   "id": "c1b80961f685",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
@@ -1956,27 +1978,5 @@
   "first_seen": "2026-12-21T15:05:07.959682+00:00",
   "summary": "Hi all, It’s the shortest day of the year in London, so we’ll keep this short(ish). For our final Monday data update of 2026 before we go offline for R&R, I thought we could test our exponential intuition. How quickly do you think we’re moving? Here’s an eight-question quiz. Let me know your score in the comments (1 correct answer = 1 point)! Leave a comment Q1: Speedy delivery. In 2016, drone delivery company Zipline started flying blood to two hospitals in Rwanda. Assuming this article takes you five minutes to read, how many deliveries will its drones make worldwide in that time? A. 2 B. 20",
   "text_chars": 1978
- },
- {
-  "id": "28c6ed276727",
-  "source": "EA Forum all posts (RSS)",
-  "layer": "Opportunity board",
-  "url": "https://forum.effectivealtruism.org/posts/ohWjP8KPvKoEYoEzZ/prepping-for-ai-what-do-we-do-and-when-do-we-stop",
-  "title": "Prepping for AI: What do we do, and when do we stop?",
-  "published": "2026-12-19",
-  "first_seen": "2026-12-20T19:18:55.240064+00:00",
-  "summary": "Published on December 19, 2026 6:58 PM GMT \"If the firemen had arrived just a few minutes later, she would have lost everything. Passport, birth certificate, jewelry. She got really, really lucky.\" My wife was telling me, wide-eyed, about a fire in her colleague's apartment building. A neighbor had left the stove on. As soon as the story ended, I got to work. It started with a fireproof document bag, but before I knew it, the preparation bug had bitten me. I started thinking about what else could go wrong and spent $200 stocking a go-bag with MREs, respirator masks, a portable solar panel, wat",
-  "text_chars": 10354
- },
- {
-  "id": "43e28e786f7f",
-  "source": "Air Street Press",
-  "layer": "Substack",
-  "url": "https://press.airstreet.com/p/britain-sovereign-ai-cyber-defense",
-  "title": "Downing Street now agrees that Britain needs its own models",
-  "published": "2026-12-20",
-  "first_seen": "2026-12-20T19:18:55.240064+00:00",
-  "summary": "I’m going to allow myself a small victory lap around page 53 of Hope for Britain , the ten-year plan Prime Minister Andy Burnham announced this week. It reads: Britain will only have control if we have our own home-grown AI sector, rather than just depending on the companies and technology of those in the USA and China. We can’t just make our own rules in the hope they will somehow regulate activity that is happening all across the world. We need real agency to shape our own future and that comes from having our own AI capacity. That starts with the models. On June 21, I wrote that Europe cann",
-  "text_chars": 14960
  }
 ]
