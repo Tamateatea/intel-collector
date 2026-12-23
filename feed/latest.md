@@ -1,6 +1,36 @@
 # Intel collector feed
-Generated 2026-12-23 12:29 UTC. Items first seen in the last 72 hours, newest first: 148.
+Generated 2026-12-23 13:25 UTC. Items first seen in the last 72 hours, newest first: 154.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Does caring about your work protect you from burnout?
+- id: e079139c2d49 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T13:25 UTC
+- url: https://forum.effectivealtruism.org/posts/HgmCzdZxJ4HxY9YCZ/does-caring-about-your-work-protect-you-from-burnout
+- excerpt: Published on December 23, 2026 1:12 PM GMT Crossposted from blog Many people believe that caring about your work helps sustain high workloads and protects from burnout. I don’t believe this is entirely true: some people in meaningful jobs seem energized by them; others burn out quickly. Overall, I reckon caring deeply about one’s work will increase rather than decrease the risk of burnout. Meaningful work has higher burnout rates In the general working population, the proportion of workers at risk or experiencing burnout is usually put in the mid-twenties: for example, Shanafelt (2019) puts ge
+
+## Help me understand AI scheming. I'm having trouble distinguishing it from paranoia
+- id: dceaf0174d0a · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T13:25 UTC
+- url: https://forum.effectivealtruism.org/posts/jjkYkxvc483a8Nqq7/help-me-understand-ai-scheming-i-m-having-trouble
+- excerpt: Published on December 23, 2026 10:40 AM GMT The recent 80,000 Hours episodes about the urgency of AI safety made me want to do a deep dive into the subject, so here I go. I've been following developments in AI casually for years, but this is my first time taking AI safety seriously. Over the next two weeks, I'm going to research this topic and decide, from my non-technical perspective, if I think the concerns about rogue AI are valid. I wanted to start by asking a question about scheming, or deceptive alignment. I've come across scheming in a number of influential scenarios about rogue AI, inc
+
+## Will fund a budgeting app subscription for GWWC pledgers
+- id: 6e1b25ce9dc2 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T13:25 UTC
+- url: https://forum.effectivealtruism.org/posts/TyeGCdofCwtN4Ct94/will-fund-a-budgeting-app-subscription-for-gwwc-pledgers
+- excerpt: Published on December 23, 2026 10:37 AM GMT [TLDR: I am looking to fund budgeting app/software subscriptions for GWWC 10% or trial pledgers. Apply by Jan 8th, 2027 at 6PM EST by sending me a message on the forum, or by commenting on this post.] Hi all! I am looking to fund YNAB and/or other budgeting software subscriptions for GWWC pledgers (both trial and 10% pledgers are eligible, as long as your pledge amount is at least $3700). Funding details You are eligible if you: haven taken either a GWWC 10% pledge or a trial pledge, and intend to continue that through to some part of 2027 are NOT a 
+
+## Scientists keep using the wrong antibodies: three ways to fix the problem
+- id: b02d82cef1a0 · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T13:25 UTC
+- url: https://www.nature.com/articles/d41586-026-03321-7
+- excerpt: The results of hundreds of studies have been called into question this year after research-integrity sleuths identified that incorrect antibodies were used in experiments, among other issues. Problems with antibodies aren’t new, but this latest spate of mistakes has attracted more attention. The incorrect use of antibodies is wasteful and can misdirect research, say scientists. So how can researchers, journals and funders ensure that these biological workhorses are being used properly? Off-target binding Researchers use antibodies to detect, quantify and isolate proteins in biological samples,
+
+## Improving our historical record
+- id: c57a079598e3 · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T13:25 UTC
+- url: https://www.nature.com/articles/d41586-026-04093-w
+- excerpt: There’s nothing to forgive. Don’t blame yourself. And more wine, please. … Now that we’re lost among the waves … Honestly, calling this boat Hope was no good omen. … OK, I’ll tell you my secret. But first, a story you’ll love. Eventually, a civilization discovers time travel. It requires moving around the Universe faster than light, consuming unending energy — stolen from the future heat death of the Universe, where nobody will miss it … Take my word: the elegant formula explaining it takes a computer the size of a sun to properly render. And we’re running out of time. Trouble started when phi
+
+## AMLA/TA/2026/35
+- id: cc9333f9db1d · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T13:25 UTC
+- url: https://eu-careers.europa.eu/jobs/head-unit_en
+- excerpt: Reference number: AMLA/TA/2026/35 Application deadline: Institution: EU Authority for Anti-Money Laundering and Countering the Financing of Terrorism (AMLA) Location: Frankfurt, Germany Domain: Anti-Money Laundering, Artificial intelligence Contract type: Temporary staff Grade: AD 10 - AD 14 Unit: Head of Data and AI Unit
 
 ## Spectral observations of Earth as a habitable exoplanet analogue Article
 - id: 56aff9ac6c6e · source: Nature news · layer: News · published: 2026-12-16 · first seen: 2026-12-23T12:29 UTC

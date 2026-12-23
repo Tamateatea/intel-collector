@@ -1,5 +1,71 @@
 [
  {
+  "id": "e079139c2d49",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/HgmCzdZxJ4HxY9YCZ/does-caring-about-your-work-protect-you-from-burnout",
+  "title": "Does caring about your work protect you from burnout?",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T13:25:10.640319+00:00",
+  "summary": "Published on December 23, 2026 1:12 PM GMT Crossposted from blog Many people believe that caring about your work helps sustain high workloads and protects from burnout. I don’t believe this is entirely true: some people in meaningful jobs seem energized by them; others burn out quickly. Overall, I reckon caring deeply about one’s work will increase rather than decrease the risk of burnout. Meaningful work has higher burnout rates In the general working population, the proportion of workers at risk or experiencing burnout is usually put in the mid-twenties: for example, Shanafelt (2019) puts ge",
+  "text_chars": 9773
+ },
+ {
+  "id": "dceaf0174d0a",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/jjkYkxvc483a8Nqq7/help-me-understand-ai-scheming-i-m-having-trouble",
+  "title": "Help me understand AI scheming. I'm having trouble distinguishing it from paranoia",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T13:25:10.640319+00:00",
+  "summary": "Published on December 23, 2026 10:40 AM GMT The recent 80,000 Hours episodes about the urgency of AI safety made me want to do a deep dive into the subject, so here I go. I've been following developments in AI casually for years, but this is my first time taking AI safety seriously. Over the next two weeks, I'm going to research this topic and decide, from my non-technical perspective, if I think the concerns about rogue AI are valid. I wanted to start by asking a question about scheming, or deceptive alignment. I've come across scheming in a number of influential scenarios about rogue AI, inc",
+  "text_chars": 3155
+ },
+ {
+  "id": "6e1b25ce9dc2",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/TyeGCdofCwtN4Ct94/will-fund-a-budgeting-app-subscription-for-gwwc-pledgers",
+  "title": "Will fund a budgeting app subscription for GWWC pledgers",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T13:25:10.640319+00:00",
+  "summary": "Published on December 23, 2026 10:37 AM GMT [TLDR: I am looking to fund budgeting app/software subscriptions for GWWC 10% or trial pledgers. Apply by Jan 8th, 2027 at 6PM EST by sending me a message on the forum, or by commenting on this post.] Hi all! I am looking to fund YNAB and/or other budgeting software subscriptions for GWWC pledgers (both trial and 10% pledgers are eligible, as long as your pledge amount is at least $3700). Funding details You are eligible if you: haven taken either a GWWC 10% pledge or a trial pledge, and intend to continue that through to some part of 2027 are NOT a ",
+  "text_chars": 4836
+ },
+ {
+  "id": "b02d82cef1a0",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-03321-7",
+  "title": "Scientists keep using the wrong antibodies: three ways to fix the problem",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T13:25:10.640319+00:00",
+  "summary": "",
+  "text_chars": 3958
+ },
+ {
+  "id": "c57a079598e3",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-04093-w",
+  "title": "Improving our historical record",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T13:25:10.640319+00:00",
+  "summary": "",
+  "text_chars": 3695
+ },
+ {
+  "id": "cc9333f9db1d",
+  "source": "EU Careers jobs feed",
+  "layer": "Jobs",
+  "url": "https://eu-careers.europa.eu/jobs/head-unit_en",
+  "title": "AMLA/TA/2026/35",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T13:25:10.640319+00:00",
+  "summary": "For more information, please consult the vacancy notice: https://amla.gestmax.eu/912/1/head-of-data-and-ai-unit",
+  "text_chars": 323
+ },
+ {
   "id": "56aff9ac6c6e",
   "source": "Nature news",
   "layer": "News",
