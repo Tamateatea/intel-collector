@@ -1,5 +1,27 @@
 [
  {
+  "id": "b4d50bfbfecf",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis",
+  "title": "22 December 2026 Note for Media IPC South Sudan food insecurity and malnutrition analysis",
+  "published": "2026-12-22",
+  "first_seen": "2026-12-23T08:46:49.521054+00:00",
+  "summary": "",
+  "text_chars": 4243
+ },
+ {
+  "id": "10168f7d707e",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-04157-x",
+  "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T08:46:49.521054+00:00",
+  "summary": "",
+  "text_chars": 4311
+ },
+ {
   "id": "efba096b9d18",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
@@ -1472,16 +1494,5 @@
   "first_seen": "2026-12-20T14:29:45.004972+00:00",
   "summary": "{\"journalTitle\": \"RNA\", \"pubType\": \"research-article; journal article\", \"authorString\": \"Zawisza KA, Goguen EC, Brow DA.\"}",
   "text_chars": 156
- },
- {
-  "id": "85c7a588df54",
-  "source": "Exponential View (Azeem Azhar)",
-  "layer": "Substack",
-  "url": "https://www.exponentialview.co/p/ev-615",
-  "title": "🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++",
-  "published": "2026-12-20",
-  "first_seen": "2026-12-20T08:03:35.669831+00:00",
-  "summary": "The level of deep insight you provide is unmatched. — Susan D. K., a paying member Subscribe now In this Sunday edition Azeem on the future of science: We’ve entered the fourth era of science. Will AI be our telescope or an oracle? Model 7 : the most powerful AI model in the world. And you can’t use it. Tokens as commodities : GPU-hours and tokens are starting to trade like commodities. Buyers that are building their own products could gain the most. Plus: Beware the (brain)worm, a quindecillion-dollar glitch, and the warmest superconductor yet. The future of science For decades, science has b",
-  "text_chars": 3586
  }
 ]
