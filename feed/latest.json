@@ -1,5 +1,49 @@
 [
  {
+  "id": "db5039cacdd8",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition",
+  "title": "23 December 2026 Note for Media Update to COVID-19 vaccine composition",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T09:42:40.227210+00:00",
+  "summary": "",
+  "text_chars": 1590
+ },
+ {
+  "id": "d9c1c711b8e0",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/news/item/22-12-2026-who-and-the-university-of-new-south-wales-strengthen-collaboration-to-improve-health-emergency-preparedness",
+  "title": "22 December 2026 Departmental update WHO and the University of New South Wales strengthen collaboration to improve health emergency preparedness",
+  "published": "2026-12-22",
+  "first_seen": "2026-12-23T09:42:40.227210+00:00",
+  "summary": "",
+  "text_chars": 1984
+ },
+ {
+  "id": "cd241a427f27",
+  "source": "POLITICO Europe health care",
+  "layer": "News",
+  "url": "https://www.politico.eu/sponsored-content/preventing-the-preventable-tackling-catheter-associated-utis",
+  "title": "Preventing the preventable: Tackling Catheter-Associated UTIs",
+  "published": "2026-12-22",
+  "first_seen": "2026-12-23T09:42:40.227210+00:00",
+  "summary": "",
+  "text_chars": 860
+ },
+ {
+  "id": "32f0c3632253",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recpAz0lkUB5oOcNG",
+  "title": "Operations Associate",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T09:42:40.227210+00:00",
+  "summary": "ControlAI London, UK · Today · AI safety & policy · Entry-level · Junior (1-4 years) · Full-time",
+  "text_chars": 770
+ },
+ {
   "id": "b4d50bfbfecf",
   "source": "WHO news",
   "layer": "Government",

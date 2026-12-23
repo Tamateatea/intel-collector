@@ -1,6 +1,26 @@
 # Intel collector feed
-Generated 2026-12-23 08:46 UTC. Items first seen in the last 72 hours, newest first: 136.
+Generated 2026-12-23 09:42 UTC. Items first seen in the last 72 hours, newest first: 140.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## 23 December 2026 Note for Media Update to COVID-19 vaccine composition
+- id: db5039cacdd8 · source: WHO news · layer: Government · published: 2026-12-23 · first seen: 2026-12-23T09:42 UTC
+- url: https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition
+- excerpt: The World Health Organization (WHO) Technical Advisory Group on COVID-19 Vaccine Composition (TAG-CO-VAC) continues to recommend the use of the monovalent LP.8.1 antigen in COVID-19 vaccines, following its latest consultation. Other antigens, such as XFG and NB.1.8.1, or approaches that demonstrate strong and broad neutralizing antibody responses or effectiveness against currently circulating variants could also be used. TAG-CO-VAC advises WHO on whether COVID-19 vaccine composition needs to be updated, informing guidance to vaccine manufacturers and regulatory authorities globally. The group 
+
+## 22 December 2026 Departmental update WHO and the University of New South Wales strengthen collaboration to improve health emergency preparedness
+- id: d9c1c711b8e0 · source: WHO news · layer: Government · published: 2026-12-22 · first seen: 2026-12-23T09:42 UTC
+- url: https://www.who.int/news/item/22-12-2026-who-and-the-university-of-new-south-wales-strengthen-collaboration-to-improve-health-emergency-preparedness
+- excerpt: The World Health Organization (WHO) and the University of New South Wales (UNSW) have entered a two-year collaboration to strengthen the generation and use of operational evidence for health emergency preparedness and response. The collaboration brings together WHO’s Risk Analytics and Action Reviews Unit within the Health Emergency Preparedness Department and UNSW’s International Centre for Future Health Systems. It will combine WHO’s technical and normative expertise in health emergency preparedness with UNSW’s interdisciplinary research expertise to generate evidence that can better inform 
+
+## Preventing the preventable: Tackling Catheter-Associated UTIs
+- id: cd241a427f27 · source: POLITICO Europe health care · layer: News · published: 2026-12-22 · first seen: 2026-12-23T09:42 UTC
+- url: https://www.politico.eu/sponsored-content/preventing-the-preventable-tackling-catheter-associated-utis
+- excerpt: The hidden toll of avoidable health care infections Every day, hospitals across the European Union provide millions of patients with medical care intended to save lives and support their recovery. Yet, for hundreds of thousands of people each year, routine medical interventions can also lead to avoidable, potentially life-threatening complications. Health care-associated infections (HAIs) remain one of the most common patient safety challenges in modern medicine, with the European Centre for Disease Prevention and Control (ECDC) estimating that 35-55 percent of these infections are preventable
+
+## Operations Associate
+- id: 32f0c3632253 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T09:42 UTC
+- url: https://www.effectivealtruism.org/opportunities/recpAz0lkUB5oOcNG
+- excerpt: AI safety & policy Junior (1-4 years) Full-time Salary £40,000 - £60,000 a year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Operations generalist owning office management, HR admin, IT systems support, travel, and events for a fast-growing team. - Manage the London office, workspace provider, catering, and supplies - Support onboarding, offboarding, internal policies, and private healthcare administration - Manage company devices, software subscriptions, vendor relationships, and user access across tools - Plan company retreats
 
 ## 22 December 2026 Note for Media IPC South Sudan food insecurity and malnutrition analysis
 - id: b4d50bfbfecf · source: WHO news · layer: Government · published: 2026-12-22 · first seen: 2026-12-23T08:46 UTC
