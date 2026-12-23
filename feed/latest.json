@@ -1,5 +1,27 @@
 [
  {
+  "id": "6259e9b71b52",
+  "source": "Nature news",
+  "layer": "News",
+  "url": "https://www.nature.com/articles/d41586-026-03858-7",
+  "title": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T14:21:08.943190+00:00",
+  "summary": "",
+  "text_chars": 3102
+ },
+ {
+  "id": "24cfcc79f77f",
+  "source": "EU Careers jobs feed",
+  "layer": "Jobs",
+  "url": "https://eu-careers.europa.eu/jobs/legal-and-policy-officer-2_en",
+  "title": "BUDG/COM/2026/2464",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T14:21:08.943190+00:00",
+  "summary": "We offer a challenging and rewarding post on key priority files of the DG and of the Commission. The successful candidate will contribute to the work of the unit in three areas: the Early Detection and Exclusion System (EDES), the general regime of conditionality, the review of the anti-fraud architecture. We look for a highly motivated and proactive candidate, who is a team player and can demonstrate an ability and a strong interest in the Unit’s mission, as well as a good understanding/overview of legal, financial and operational issues in the Commission, in the wider political context.",
+  "text_chars": 364
+ },
+ {
   "id": "e079139c2d49",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
