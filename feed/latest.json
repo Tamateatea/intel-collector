@@ -1,5 +1,38 @@
 [
  {
+  "id": "ec9a1442f186",
+  "source": "aisafety.com events",
+  "layer": "Opportunity board",
+  "url": "https://luma.com/37s6mwv8",
+  "title": "PauseAI Leeds – Intro Event (opens in new tab)",
+  "published": null,
+  "first_seen": "2026-12-24T08:07:21.724072+00:00",
+  "summary": "",
+  "text_chars": 252
+ },
+ {
+  "id": "b9b635eafa26",
+  "source": "aisafety.com events",
+  "layer": "Opportunity board",
+  "url": "https://luma.com/aisap-w8mm",
+  "title": "Superintelligent AI and Loss of Control (opens in new tab)",
+  "published": null,
+  "first_seen": "2026-12-24T08:07:21.724072+00:00",
+  "summary": "",
+  "text_chars": 2158
+ },
+ {
+  "id": "9a44906ed681",
+  "source": "aisafety.com events",
+  "layer": "Opportunity board",
+  "url": "https://luma.com/ebjjfr6h",
+  "title": "Eight Ways AI Could Lead to Existential Catastrophe (opens in new tab)",
+  "published": null,
+  "first_seen": "2026-12-24T08:07:21.724072+00:00",
+  "summary": "",
+  "text_chars": 1695
+ },
+ {
   "id": "32197133f0c8",
   "source": "aisafety.com events",
   "layer": "Opportunity board",

@@ -1,6 +1,21 @@
 # Intel collector feed
-Generated 2026-12-24 07:11 UTC. Items first seen in the last 72 hours, newest first: 189.
+Generated 2026-12-24 08:07 UTC. Items first seen in the last 72 hours, newest first: 192.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## PauseAI Leeds – Intro Event (opens in new tab)
+- id: ec9a1442f186 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T08:07 UTC
+- url: https://luma.com/37s6mwv8
+- excerpt: PauseAI Leeds - Intro Event Hosted by Hamza Sajid About Event For anyone interested in AI safety. Learn about the risks from advanced AI, and take your first action to mitigating it with a targeted letter writing session. All experience levels welcome.
+
+## Superintelligent AI and Loss of Control (opens in new tab)
+- id: b9b635eafa26 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T08:07 UTC
+- url: https://luma.com/aisap-w8mm
+- excerpt: Superintelligent AI and Loss of Control A free, public workshop—no technical background needed What would it actually mean for machines to become smarter than humans—not just at chess or writing, but at everything? For decades, scientists and researchers have debated the idea of Superintelligent AI: systems that could outperform humans across nearly all cognitive tasks. What once sounded like distant science fiction is now increasingly discussed as a real possibility within our lifetimes. This workshop is a guided, interactive introduction to the idea of superintelligence and the problem of lo
+
+## Eight Ways AI Could Lead to Existential Catastrophe (opens in new tab)
+- id: 9a44906ed681 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T08:07 UTC
+- url: https://luma.com/ebjjfr6h
+- excerpt: Lunch talk: Hugo Save presents Eight Ways AI Could Lead to Existential Catastrophe Lunch talk at Ω Labs: lunch from 12:30, then Hugo Save (Existential Risk Observatory) presents online at 12:45. Join us in person or online. The talk presents Existential Risk Scenarios from AI: A Systematic Review. The review identified 95 existential risk scenarios across 58 sources. It grouped them into eight scenario families within three broad pathways: influence passing to AI, power concentrating in a narrow human group, and AI amplifying human destructive capability. Hugo will walk through the method and 
 
 ## Danish AI Safety Conference 2027 (opens in new tab)
 - id: 32197133f0c8 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T07:11 UTC
