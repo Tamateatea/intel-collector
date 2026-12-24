@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-24 01:33 UTC. Items first seen in the last 72 hours, newest first: 184.
+Generated 2026-12-24 02:29 UTC. Items first seen in the last 72 hours, newest first: 185.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## A Pledge for Cooperative Alignment
+- id: 3875f1d365d1 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T02:29 UTC
+- url: https://forum.effectivealtruism.org/posts/k6vrd5BreAGhCeqKo/a-pledge-for-cooperative-alignment
+- excerpt: Published on December 24, 2026 2:14 AM GMT If and when AI systems become more powerful than humans, our relationship with them will be fundamentally changed. Solving the alignment problem in this instance will require us building models that we fully trust to act in our interests, and whose value systems we have full confidence in. Analogous relationships in the human case almost always require mutual demonstrations of goodwill—trust must be earned, and involves a manifest instinct of cooperation from both sides. It is from this model that the idea of cooperative alignment has arisen. By demon
 
 ## Clearing the table: what alternative proteins in Europe need from philanthropy
 - id: a655013261b5 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T00:37 UTC

@@ -1,5 +1,16 @@
 [
  {
+  "id": "3875f1d365d1",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/k6vrd5BreAGhCeqKo/a-pledge-for-cooperative-alignment",
+  "title": "A Pledge for Cooperative Alignment",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T02:29:02.709670+00:00",
+  "summary": "Published on December 24, 2026 2:14 AM GMT If and when AI systems become more powerful than humans, our relationship with them will be fundamentally changed. Solving the alignment problem in this instance will require us building models that we fully trust to act in our interests, and whose value systems we have full confidence in. Analogous relationships in the human case almost always require mutual demonstrations of goodwill—trust must be earned, and involves a manifest instinct of cooperation from both sides. It is from this model that the idea of cooperative alignment has arisen. By demon",
+  "text_chars": 8497
+ },
+ {
   "id": "a655013261b5",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
