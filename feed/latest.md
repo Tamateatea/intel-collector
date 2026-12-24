@@ -1,6 +1,31 @@
 # Intel collector feed
-Generated 2026-12-24 11:55 UTC. Items first seen in the last 72 hours, newest first: 194.
+Generated 2026-12-24 12:51 UTC. Items first seen in the last 72 hours, newest first: 199.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Data Research Analyst
+- id: f33bf9b70109 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-24 · first seen: 2026-12-24T12:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec9pMUrclkBXWncv
+- excerpt: Data Research Analyst Center for Security and Emerging Technology (CSET)Washington, DC AI safety & policy Junior (1-4 years) Full-time AI safety & policy Junior (1-4 years) Full-time Deadline 2027-02-01 Salary $85,000 and $95,000/year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Lead data-driven research and policy analysis on emerging technology, bridging quantitative work and research teams. - Collaborate with analysts and data scientists to develop research proposals and analytic products - Lead analytic support for a researc
+
+## IT and Security Lead
+- id: 2492bab0773d · source: EA Opportunities Board · layer: Jobs · published: 2026-12-24 · first seen: 2026-12-24T12:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recj0rxWlSHrTd6uG
+- excerpt: IT and Security Lead Geodesic ResearchBay Area, CA / London, UK / Cambridge, UK AI safety & policy Information security Mid (5-9 years) Full-time AI safety & policy Information security Mid (5-9 years) Full-time Salary $220,000 Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Lead IT and security end to end, from daily support and systems administration to security controls, certifications, and roadmap planning. - Run IT support, account recovery, access requests, and device troubleshooting - Administer Google Workspace, device mana
+
+## (Senior) Fellowship Manager
+- id: 5819b0600983 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-24 · first seen: 2026-12-24T12:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recRfdBTQRk36rLp1
+- excerpt: (Senior) Fellowship Manager Singapore AI Safety Hub (SASH)Singapore / Remote AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $125k-175k+ per year Routes to impact Networking with peers around AI governance topics Direct high impact on an important cause Description Lead and scale a technical AI safety fellowship, owning programme design, fellow and mentor selection, partnerships, and in-person cohort delivery. - Set cohort strategy, milestones, budgets, policies, and Singapore-based operations - Recruit 15-3
+
+## Associate / Senior Associate, Events and Operations
+- id: 1decc84025ef · source: EA Opportunities Board · layer: Jobs · published: 2026-12-24 · first seen: 2026-12-24T12:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/recNh04jsKOvfn8lq
+- excerpt: Associate / Senior Associate, Events and Operations Blueprint BiosecurityWashington, DC preferred / Remote (US) Biosecurity & pandemic preparedness Junior (1-4 years) Mid (5-9 years) Full-time Biosecurity & pandemic preparedness Junior (1-4 years) Mid (5-9 years) Full-time Deadline 2027-01-17 Salary $85,000-$115,000/year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Own logistics and operations for retreats, workshops, team weeks, and convenings, while supporting broader internal operations projects. - Plan and run events for app
+
+## Research Lead, AI Policy, Center on AI, Security, and Technology
+- id: 540ea5d51a89 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-24 · first seen: 2026-12-24T12:51 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec6fXTMfA8etpUfE
+- excerpt: Research Lead, AI Policy, Center on AI, Security, and Technology RANDWashington, DC preferred / San Francisco, CA / Santa Monica, CA / Pittsburgh, PA / Boston, MA / Remote (US) AI safety & policy Senior (10+ years) Full-time AI safety & policy Senior (10+ years) Full-time Deadline 2027-01-29 Salary $180,800 - $319,563 Routes to impact Direct high impact on an important cause Description Lead CAST’s AI policy portfolio, turning technical AI research into actionable recommendations for government and industry decision-makers. - Set research priorities across AI policy areas including governance,
 
 ## SAFL AI Research Symposium 2027 (opens in new tab)
 - id: ba23e94fe0bc · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T09:03 UTC

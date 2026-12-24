@@ -1,5 +1,60 @@
 [
  {
+  "id": "f33bf9b70109",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/rec9pMUrclkBXWncv",
+  "title": "Data Research Analyst",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T12:51:04.680985+00:00",
+  "summary": "Center for Security and Emerging Technology (CSET) Washington, DC · Today · AI safety & policy · Junior (1-4 years) · Full-time",
+  "text_chars": 1035
+ },
+ {
+  "id": "2492bab0773d",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recj0rxWlSHrTd6uG",
+  "title": "IT and Security Lead",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T12:51:04.680985+00:00",
+  "summary": "Geodesic Research Bay Area, CA / London, UK / Cambridge, UK · Today · AI safety & policy · Information security · Mid (5-9 years) · Full-time",
+  "text_chars": 1042
+ },
+ {
+  "id": "5819b0600983",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recRfdBTQRk36rLp1",
+  "title": "(Senior) Fellowship Manager",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T12:51:04.680985+00:00",
+  "summary": "Singapore AI Safety Hub (SASH) Singapore / Remote · Today · AI safety & policy · Mid (5-9 years) · Senior (10+ years) · Full-time",
+  "text_chars": 935
+ },
+ {
+  "id": "1decc84025ef",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recNh04jsKOvfn8lq",
+  "title": "Associate / Senior Associate, Events and Operations",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T12:51:04.680985+00:00",
+  "summary": "Blueprint Biosecurity Washington, DC preferred / Remote (US) · Today · Biosecurity & pandemic preparedness · Junior (1-4 years) · Mid (5-9 years) · Full-time",
+  "text_chars": 1187
+ },
+ {
+  "id": "540ea5d51a89",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/rec6fXTMfA8etpUfE",
+  "title": "Research Lead, AI Policy, Center on AI, Security, and Technology",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T12:51:04.680985+00:00",
+  "summary": "RAND Washington, DC preferred / San Francisco, CA / Santa Monica, CA / Pittsburgh, PA / Boston, MA / Remote (US) · Today · AI safety & policy · Senior (10+ years) · Full-time",
+  "text_chars": 1127
+ },
+ {
   "id": "ba23e94fe0bc",
   "source": "aisafety.com events",
   "layer": "Opportunity board",
