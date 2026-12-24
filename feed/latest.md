@@ -1,6 +1,31 @@
 # Intel collector feed
-Generated 2026-12-24 12:51 UTC. Items first seen in the last 72 hours, newest first: 199.
+Generated 2026-12-24 13:46 UTC. Items first seen in the last 72 hours, newest first: 204.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Senior Manager, AI Governance, Ethics and Compliance
+- id: a618e50b1def · source: EA Opportunities Board · layer: Jobs · published: 2026-12-24 · first seen: 2026-12-24T13:46 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec7wWvw83kHCVAOf
+- excerpt: Senior Manager, AI Governance, Ethics and Compliance Biosecurity & pandemic preparedness AI safety & policy Senior (10+ years) Full-time Biosecurity & pandemic preparedness AI safety & policy Senior (10+ years) Full-time Deadline 2027-01-10 Routes to impact Direct high impact on an important cause Description Lead day-to-day AI governance by triaging use cases, assessing risk, and maintaining ethics and compliance processes. - Triage new AI systems using the AI risk classification methodology - Develop and embed AI governance policies, workflows, controls, monitoring, and reporting - Coordinat
+
+## Technical Sourcer, Trust, Safety and Intelligence
+- id: 0b8e8a6b4e44 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-24 · first seen: 2026-12-24T13:46 UTC
+- url: https://www.effectivealtruism.org/opportunities/recPkk0611TkfDd0f
+- excerpt: Technical Sourcer, Trust, Safety and Intelligence 10a LabsRemote (US) AI safety & policy Mid (5-9 years) Full-time AI safety & policy Mid (5-9 years) Full-time Routes to impact Skill-building & building career capital Description Build candidate pipelines for hard-to-fill technical, trust and safety, and intelligence roles, from sourcing through initial screening and handoff. - Create sourcing plans with target companies, titles, keywords, and communities - Search proactively using LinkedIn Recruiter, GitHub, Boolean, and professional communities - Write careful outreach, including candid disc
+
+## Data and Tooling Analyst, Safety Data
+- id: bd04e39fc546 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-24 · first seen: 2026-12-24T13:46 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec9ouCvn1LAD0GlV
+- excerpt: Data and Tooling Analyst, Safety Data 10a LabsWashington, DC / New York, NY / San Francisco, CA AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Own data tools and quality checks that turn investigator reports into reliable research data for AI safety work. - Maintain submission tools, imports, dashboards, and automated checks using SQL and Python - Validate case eligibility, identifiers, timestamps, labels
+
+## Technical Program Manager (TPM), Safety Data
+- id: 7d8afed71f1d · source: EA Opportunities Board · layer: Jobs · published: 2026-12-24 · first seen: 2026-12-24T13:46 UTC
+- url: https://www.effectivealtruism.org/opportunities/recCmJaT1cfbxFp1m
+- excerpt: Technical Program Manager (TPM), Safety Data 10a LabsWashington, DC / New York, NY / San Francisco, CA AI safety & policy Mid (5-9 years) Full-time AI safety & policy Mid (5-9 years) Full-time Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Own a cross-team safety data-sharing program, coordinating researchers, engineers, and protection teams from system design through launch and maintenance. - Triage data requests and set priorities by research value, urgency, and effort - Coordinate new data projects, including requirements, sour
+
+## Misalignment Investigator, Agentic AI Safety
+- id: c9934e772926 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-24 · first seen: 2026-12-24T13:46 UTC
+- url: https://www.effectivealtruism.org/opportunities/recAozBUjDAuefJgO
+- excerpt: Misalignment Investigator, Agentic AI Safety 10a LabsWashington, DC / San Francisco, CA / New York, NY AI safety & policy Junior (1-4 years) Full-time AI safety & policy Junior (1-4 years) Full-time Routes to impact Direct high impact on an important cause Description Investigate AI agent incidents and potential misalignment by reconstructing behavior, analyzing evidence, and producing risk-focused reports. - Review agent session logs, execution traces, and internal data to understand incidents - Assess safety, privacy, and policy concerns using Python, SQL, and AI coding tools - Document find
 
 ## Data Research Analyst
 - id: f33bf9b70109 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-24 · first seen: 2026-12-24T12:51 UTC
