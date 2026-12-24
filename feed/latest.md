@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-24 19:27 UTC. Items first seen in the last 72 hours, newest first: 148.
+Generated 2026-12-24 20:25 UTC. Items first seen in the last 72 hours, newest first: 149.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## 24 December 2026 Statement Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus
+- id: 284c89bb3465 · source: WHO news · layer: Government · published: 2026-12-24 · first seen: 2026-12-24T20:25 UTC
+- url: https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus
+- excerpt: On 23 December 2026, WHO convened its Technical Advisory Group on Virus Evolution (TAG-VE) to review the latest scientific evidence following the recent detection of three laboratory-confirmed human cases of Middle East respiratory syndrome (MERS), caused by MERS-Coronavirus (MERS-CoV), in Urumqi, Xinjiang, China. The WHO TAG-VE is an independent group of experts that periodically evaluates the evolution of priority viruses with epidemic and pandemic potential and assesses whether specific mutations or combinations of mutations affect viral characteristics that are relevant to public health. T
 
 ## Cybersecurity checklist for normal people
 - id: 6eb371ad6719 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T16:35 UTC

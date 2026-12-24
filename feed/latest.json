@@ -1,5 +1,16 @@
 [
  {
+  "id": "284c89bb3465",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus",
+  "title": "24 December 2026 Statement Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T20:25:23.849591+00:00",
+  "summary": "",
+  "text_chars": 9780
+ },
+ {
   "id": "6eb371ad6719",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
