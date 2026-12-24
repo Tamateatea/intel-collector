@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-24 21:22 UTC. Items first seen in the last 72 hours, newest first: 130.
+Generated 2026-12-24 22:17 UTC. Items first seen in the last 72 hours, newest first: 131.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## We Neglected "Safety-First" Agents and Now Have "Danger-First" Agent Swarms
+- id: abe35ea91cf2 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T22:17 UTC
+- url: https://forum.effectivealtruism.org/posts/viqJaohRpjxWKJGXq/we-neglected-safety-first-agents-and-now-have-danger-first
+- excerpt: Published on December 24, 2026 9:53 PM GMT Epistemic effort : Spent 6 months part-time working on this area, including tracking the field in 2023, spent little time tracking the field since then, rushed this article out in a day while trying to get up to speed with relevant developments in AI/safety for the sake of posting it at all. Words 100% human authored, Claude for some research and feedback. Summary When I advocated for what I will simply call safety-first agents back in 2023, the field was pre-paradigmatic and correspondingly neglected. I got the impression the EA and AI safety communi
 
 ## 24 December 2026 Statement Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus
 - id: 284c89bb3465 · source: WHO news · layer: Government · published: 2026-12-24 · first seen: 2026-12-24T20:25 UTC
