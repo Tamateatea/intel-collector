@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-24 08:07 UTC. Items first seen in the last 72 hours, newest first: 192.
+Generated 2026-12-24 09:03 UTC. Items first seen in the last 72 hours, newest first: 194.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## SAFL AI Research Symposium 2027 (opens in new tab)
+- id: ba23e94fe0bc · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T09:03 UTC
+- url: https://luma.com/8qj4cthz
+- excerpt: SAFL AI Research Symposium 2027 Join us for a day of engaging deeply with the current trends and the future of AI. We will have talks, Q&As, presentations, and network sessions for the whole day. Date: Jan 16th, 2027, 10 am onwards. Venue: Secure AI Hub, Bengaluru (Location shared upon approval). Tentative day schedule 10:00-11:00 - Registration + tea/coffee + networking 11:00-12:00 - Talks session 1 (including Q&As) 12:00-13:00 - Lunch + networking 13:00-14:00 - Talks session 2 (including Q&As) 14:00-15:00 - Open discussion + networking Admission is free of cost. Spots are limited and subject
+
+## Olle Haggstrom: AI Professor on Advocacy & the Way Forward (opens in new tab)
+- id: b79df37e94b5 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T09:03 UTC
+- url: https://luma.com/8ee57pyu
+- excerpt: Olle Haggstrom: AI Professor On Advocacy & The way forward Olle Haggstrom : From (AI)Research To Advocacy Why Olle, long time researcher and professor of mathematics at Chalmers, feels now is the time to act and support pausing AI. A question that Olle Haggstrom is concerned about is: "If we want to prevent AI catastrophe, how much time do we have?". This talk is within THE WAY FORWARD talk series by Director, Naureen Nayyar of AI Safety Sweden. As AI Safety Sweden optimizes to promote AI safety research as well as take on creating our own AI safety & cybersecurity collaborations, what advice 
 
 ## PauseAI Leeds – Intro Event (opens in new tab)
 - id: ec9a1442f186 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T08:07 UTC
