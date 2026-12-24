@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-24 02:29 UTC. Items first seen in the last 72 hours, newest first: 185.
+Generated 2026-12-24 03:25 UTC. Items first seen in the last 72 hours, newest first: 186.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Post-hoc detection of AI-generated proteins from sequence alone
+- id: f4c4f12f2b8e · source: arXiv biosecurity papers · layer: Paper feed · published: 2026-12-23 · first seen: 2026-12-24T03:25 UTC
+- url: https://arxiv.org/abs/2612.38435v1
+- excerpt: Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concerns of this technology for bypassing biosecurity screening become increasingly relevant. These concerns motivate methods for assessing the provenance of protein sequences. Statistical watermarking, the main approach to provenance, requires cooperation during development of the generator model and is ineffective against the widespread open source ecosystem of design tools. Therefore, we present ALIBI, a post-hoc screening ense
 
 ## A Pledge for Cooperative Alignment
 - id: 3875f1d365d1 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T02:29 UTC

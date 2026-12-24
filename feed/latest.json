@@ -1,5 +1,16 @@
 [
  {
+  "id": "f4c4f12f2b8e",
+  "source": "arXiv biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://arxiv.org/abs/2612.38435v1",
+  "title": "Post-hoc detection of AI-generated proteins from sequence alone",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-24T03:25:08.563882+00:00",
+  "summary": "Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concerns of this technology for bypassing biosecurity screening become increasingly relevant. These concerns motivate methods for assessing the provenance of protein sequences. Statistical watermarking, the main approach to provenance, requires cooperation during development of the generator model and is ineffective against the widespread open source ecosystem of design tools. Therefore, we present ALIBI, a post-hoc screening ense",
+  "text_chars": 1773
+ },
+ {
   "id": "3875f1d365d1",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
