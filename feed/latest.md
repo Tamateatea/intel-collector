@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-23 23:41 UTC. Items first seen in the last 72 hours, newest first: 183.
+Generated 2026-12-24 00:37 UTC. Items first seen in the last 72 hours, newest first: 184.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Clearing the table: what alternative proteins in Europe need from philanthropy
+- id: a655013261b5 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T00:37 UTC
+- url: https://forum.effectivealtruism.org/posts/YmEzHEw4QXXkPFnHZ/clearing-the-table-what-alternative-proteins-in-europe-need
+- excerpt: Published on December 24, 2026 12:10 AM GMT Many of us are about to log off for the holidays. Before we do, we wanted to set up a ‘living room’ style discussion, similar to those which occur after big family dinners (when everyone remains seated as the chat proves so engaging) to explore issues around alternative proteins in Europe and identify ways to bring better proteins to more people’s plates. This post is made up of written answers from Jasmijn de Boo ( ProVeg International ), Alice Ravenscroft ( GFI Europe ), Pericle Raverta and Ravi Audichya ( Protein Diversification Academy ), and Tho
 
 ## 🔮 The exponential gap in 2027
 - id: 4674a251d124 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-23 · first seen: 2026-12-23T22:45 UTC
