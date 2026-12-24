@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-24 00:37 UTC. Items first seen in the last 72 hours, newest first: 184.
+Generated 2026-12-24 01:33 UTC. Items first seen in the last 72 hours, newest first: 184.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Clearing the table: what alternative proteins in Europe need from philanthropy
