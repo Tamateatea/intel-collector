@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-24 06:14 UTC. Items first seen in the last 72 hours, newest first: 188.
+Generated 2026-12-24 07:11 UTC. Items first seen in the last 72 hours, newest first: 189.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Danish AI Safety Conference 2027 (opens in new tab)
+- id: 32197133f0c8 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T07:11 UTC
+- url: https://aisafetyconference.dk/
+- excerpt: Loader Please wait while your request is being verified...
 
 ## AI Governance Taskforce: Spring 2027 (opens in new tab)
 - id: a7770cc00485 · source: aisafety.com training programmes · layer: Opportunity board · published: 2026-12-17 · first seen: 2026-12-24T06:14 UTC
