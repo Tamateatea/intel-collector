@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-24 22:17 UTC. Items first seen in the last 72 hours, newest first: 131.
+Generated 2026-12-24 23:13 UTC. Items first seen in the last 72 hours, newest first: 129.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## We Neglected "Safety-First" Agents and Now Have "Danger-First" Agent Swarms
@@ -646,13 +646,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 82dc2eb4035e · source: Nature news · layer: News · published: 2026-12-21 · first seen: 2026-12-22T00:02 UTC
 - url: https://www.nature.com/articles/d41586-026-04177-7
 - excerpt: When Anthropic announced a catalogue of hundreds of biological “conjectures” on 17 December, the tech giant invited scientists to test those ideas — all derived from the company’s artificial-intelligence agents’ analysis of publicly available genomic and protein-structure data. The company also offered researchers grants of US$120,000 in cash to research the topics, plus $100,000 worth of credits on its Claude AI platform. But scientists are beginning to scrutinize a potential complication of working with the company: Anthropic’s intellectual-property (IP) interests. Eight of the 270 entries i
-
-## Save Shrimps This Christmas
-- id: 87bbdfc59204 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-21T23:05 UTC
-- url: https://forum.effectivealtruism.org/posts/peECLwnByk7yqrjzm/save-shrimps-this-christmas
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/peECLwnByk7yqrjzm/save-shrimps-t]
-
-## Our Researchers Reflect on a Year of Grantmaking
-- id: 20284b441ec4 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-21T23:05 UTC
-- url: https://forum.effectivealtruism.org/posts/c7WFp5Xgh7isDQx4F/our-researchers-reflect-on-a-year-of-grantmaking
-- excerpt: Published on December 21, 2026 10:11 PM GMT This is a new episode of the GiveWell Conversations podcast. You can listen to the episode or read a summary of the conversation below. In 2026, we have made more than $1 billion in grants, up from around $420 million in 2025, and we expect to make millions more before the end of our metrics year in January 2027. We estimate that these grants will save more than 200,000 lives and have many other positive impacts, such as more children vaccinated, more families receiving cash, and fewer cases of disease. As a result of GiveWell’s growing capacity, our
