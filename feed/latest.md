@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-24 16:35 UTC. Items first seen in the last 72 hours, newest first: 148.
+Generated 2026-12-24 17:32 UTC. Items first seen in the last 72 hours, newest first: 148.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Cybersecurity checklist for normal people
