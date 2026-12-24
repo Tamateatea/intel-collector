@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-24 10:57 UTC. Items first seen in the last 72 hours, newest first: 194.
+Generated 2026-12-24 11:55 UTC. Items first seen in the last 72 hours, newest first: 194.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## SAFL AI Research Symposium 2027 (opens in new tab)
