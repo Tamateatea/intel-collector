@@ -1,5 +1,16 @@
 [
  {
+  "id": "fd128e809735",
+  "source": "Africa CDC news",
+  "layer": "Government",
+  "url": "https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response",
+  "title": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response 23 December 2026 | Press Releases",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T05:17:19.738731+00:00",
+  "summary": "",
+  "text_chars": 3174
+ },
+ {
   "id": "f4c4f12f2b8e",
   "source": "arXiv biosecurity papers",
   "layer": "Paper feed",

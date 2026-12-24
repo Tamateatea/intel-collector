@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-24 04:20 UTC. Items first seen in the last 72 hours, newest first: 186.
+Generated 2026-12-24 05:17 UTC. Items first seen in the last 72 hours, newest first: 187.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Kenya Ends Ebola Outbreak as Africa CDC Commends Response 23 December 2026 | Press Releases
+- id: fd128e809735 · source: Africa CDC news · layer: Government · published: 2026-12-24 · first seen: 2026-12-24T05:17 UTC
+- url: https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response
+- excerpt: Addis Ababa, Ethiopia, 23 December 2026 – Kenya has brought its Bundibugyo Ebola virus disease (BVD) outbreak to an end, with the Africa Centres for Disease Control and Prevention (Africa CDC) commending the country’s efforts to interrupt transmission, contain the outbreak to nine confirmed cases and prevent its wider spread. The official declaration follows a 42-day observation period with no new confirmed cases. The outbreak, which began with an imported case, resulted in eight additional infections among contacts, including four healthcare workers. Seven patients recovered, and two died, re
 
 ## Post-hoc detection of AI-generated proteins from sequence alone
 - id: f4c4f12f2b8e · source: arXiv biosecurity papers · layer: Paper feed · published: 2026-12-23 · first seen: 2026-12-24T03:25 UTC
