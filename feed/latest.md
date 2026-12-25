@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-25 11:24 UTC. Items first seen in the last 72 hours, newest first: 117.
+Generated 2026-12-25 12:20 UTC. Items first seen in the last 72 hours, newest first: 115.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Livestreaming, especially VTubing, is a neglected intervention for influencing public opinion
@@ -576,13 +576,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: ee5b93e53c27 · source: METR updates · layer: Organisation · published: 2026-12-22 · first seen: 2026-12-22T14:03 UTC
 - url: https://metr.org/blog/2026-12-22-amazon-ergo
 - excerpt: Note: Amazon reviewed this post prior to publication and provided feedback around our description of the engagement, which we incorporated. This did not involve redaction of any conclusions or key information. As part of a light touch, experimental engagement, Amazon provided METR with the following information relevant to loss-of-control risks from their new model, Amazon Ergo: - Scores on some capability benchmarks from Amazon Ergo and other public models; - Responses to a questionnaire about Amazon Ergo’s capabilities, alignment, and control factors. See Appendix A for the full set of quest
-
-## These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead
-- id: 4305c94a61b9 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-22 · first seen: 2026-12-22T12:12 UTC
-- url: https://forum.effectivealtruism.org/posts/Hr6ayzTiHrQPfioKQ/these-2-bills-are-the-best-ai-regulations-ever-proposed-to
-- excerpt: Published on December 22, 2026 12:00 PM GMT By Robert Wiblin and Nick Stockton | Published December 21, 2026 · Watch on Youtube | Listen on Spotify | Read transcript California lawmakers just introduced two bills that, if passed, would become the world’s strongest and best AI regulations by far. And the good news is they’ll probably pass. The Secure AI Project is cosponsoring both, so their founder Nick Beckstead joined host Rob Wiblin to explain how each bill aims to reduce the risk of losing control of advanced AI: SB 27 would give California a say over how rapidly AI companies can use their
-
-## Fixing a hole in vertebrate evolution
-- id: 4c1a0be03219 · source: Nature news · layer: News · published: 2026-12-22 · first seen: 2026-12-22T12:12 UTC
-- url: https://www.nature.com/articles/d41586-026-04097-6
-- excerpt: - NEWS AND VIEWS Fixing a hole in vertebrate evolution A prominent hole sits in the base of the vertebrate skull. Known in anatomy as the sella turcica (Turkish saddle) because of its shape, this cavity is called a hypophyseal fossa and houses the pituitary gland, which releases and regulates hormones. Writing in Nature, Vaškaninová et al.1 provide insights about the early evolution of pituitary anatomy in vertebrates. Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and 
