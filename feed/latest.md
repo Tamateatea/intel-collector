@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-25 18:53 UTC. Items first seen in the last 72 hours, newest first: 83.
+Generated 2026-12-25 19:51 UTC. Items first seen in the last 72 hours, newest first: 85.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Four states are suing AI companies for a slowdown. Under oath, ex-staff explain why | Luisa Rodriguez
+- id: 80653f30be2e · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-25 · first seen: 2026-12-25T19:51 UTC
+- url: https://forum.effectivealtruism.org/posts/JxAu2mbvgeQAqWeLk/four-states-are-suing-ai-companies-for-a-slowdown-under-oath
+- excerpt: Published on December 25, 2026 7:04 PM GMT By Luisa Rodriguez and Elizabeth Cox | Published December 23, 2026 Watch on Youtube | Listen on Spotify | Read transcript Seven former AI company staff have just described, under oath, what they saw inside frontier AI companies. Mrinank Sharma was earning millions of dollars in Anthropic equity each month. He quit in February, saying: “I could not look my parents in the eyes and tell them I was proud of my work.” His team built safeguards to prevent Claude being used to make biological or chemical weapons. Anthropic couldn’t rule that out for Claude O
+
+## Introducing Effective Altruism Kurdistan
+- id: da3c14b44a61 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-25 · first seen: 2026-12-25T19:51 UTC
+- url: https://forum.effectivealtruism.org/posts/Ra6ZoDKHR9HjpFfma/introducing-effective-altruism-kurdistan
+- excerpt: Published on December 25, 2026 6:52 PM GMT Hi everyone! We're Sharo Hawrami and Mo Hazhar, and we're starting Effective Altruism Kurdistan, a new group based in Erbil, in the Kurdistan Region of Iraq. As far as we know, it's the first EA group in Iraq and the Kurdistan Region. Kurdistan has a growing generation of curious students and skilled professionals who want their work to matter. But there is no resources about effective altruism in Kurdish, and no local community to explore these ideas with. We want to change that. What we're planning is Our first season starts in February 2027: 1- Int
 
 ## Livestreaming, especially VTubing, is a neglected intervention for influencing public opinion
 - id: 94c1609c1cfe · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-25 · first seen: 2026-12-25T05:48 UTC
