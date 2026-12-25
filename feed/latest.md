@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-25 13:17 UTC. Items first seen in the last 72 hours, newest first: 115.
+Generated 2026-12-25 14:13 UTC. Items first seen in the last 72 hours, newest first: 113.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Livestreaming, especially VTubing, is a neglected intervention for influencing public opinion
@@ -566,13 +566,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 3ed717803e88 · source: CEPI vacancies · layer: Jobs · published: not shown · first seen: 2026-12-22T14:59 UTC
 - url: https://cepi.my.salesforce-sites.com/careers/xcdrecruit__ExternalPositions#vac-0476
 - excerpt: CEPI vacancies Senior Manager AI Governance - Ethics and Compliance VAC-0476 Compliance, Risk and Assurance CEPI UK 10/01/2027 
-
-## Arbitrariness and the threshold for moral status
-- id: 4f253111b6c2 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-22 · first seen: 2026-12-22T14:03 UTC
-- url: https://forum.effectivealtruism.org/posts/mgjgh3eHNnZ4kWGdx/arbitrariness-and-the-threshold-for-moral-status
-- excerpt: Published on December 22, 2026 1:28 PM GMT This is a linkpost for Arbitrariness and the threshold for moral status by Giacomo Floris and Dick Timmer , which was published in Politics, Philosophy & Economics on 25 November 2025. A summary from Claude Opus 5.5 is below. The article argues that thresholds for moral status are arbitrary but unavoidable, and that this makes the moral equality of persons incompatible with their moral superiority over nonhuman animals. My views about the implications for moral weights of rejecting hard discontinuities are described in the last section . Overview Most
-
-## Summary of METR's review of evidence regarding Amazon Ergo December 22, 2026 A summary of METR's review of Amazon's evidence on loss-of-control risks posed by Amazon Ergo Read more
-- id: ee5b93e53c27 · source: METR updates · layer: Organisation · published: 2026-12-22 · first seen: 2026-12-22T14:03 UTC
-- url: https://metr.org/blog/2026-12-22-amazon-ergo
-- excerpt: Note: Amazon reviewed this post prior to publication and provided feedback around our description of the engagement, which we incorporated. This did not involve redaction of any conclusions or key information. As part of a light touch, experimental engagement, Amazon provided METR with the following information relevant to loss-of-control risks from their new model, Amazon Ergo: - Scores on some capability benchmarks from Amazon Ergo and other public models; - Responses to a questionnaire about Amazon Ergo’s capabilities, alignment, and control factors. See Appendix A for the full set of quest
