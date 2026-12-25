@@ -1,5 +1,5 @@
 # Forecast watchlist
-Generated 2026-12-25 09:33 UTC. Change = points since the last value 7 or more days ago (blank until a week of data exists).
+Generated 2026-12-25 10:29 UTC. Change = points since the last value 7 or more days ago (blank until a week of data exists).
 
 | Platform | Question | Now | Change 7 days | Note |
 |---|---|---|---|---|
