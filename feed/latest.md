@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-25 06:44 UTC. Items first seen in the last 72 hours, newest first: 122.
+Generated 2026-12-25 07:41 UTC. Items first seen in the last 72 hours, newest first: 120.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Livestreaming, especially VTubing, is a neglected intervention for influencing public opinion
@@ -601,13 +601,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 748cb416f079 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T09:23 UTC
 - url: https://eu-careers.europa.eu/jobs/programme-assistant-2_en
 - excerpt: Reference number: HOME/COM/2026/2336 Application deadline: Institution: European Commission Location: Brussels, Belgium Domain: Crisis management and Internal security Contract type: Temporary staff Grade: AST 1 - AST 3 Unit: HOME.E.3 - France, Italy, Malta, Spain, Portugal, Ireland and Schengen Associated Countries Directorate-General or Department: DG HOME - Migration and Home Affairs Vacancy notice HOME/COM/2026/2336 Single application form HOME/COM/2026/2336
-
-## Mediterranean AI Multi-Agent Security Fellowship (MedMAS) (opens in new tab)
-- id: 793c0f5ab907 · source: aisafety.com training programmes · layer: Opportunity board · published: 2026-12-18 · first seen: 2026-12-22T07:31 UTC
-- url: https://euromedai.org/en/medmas
-- excerpt: Multilingual agent security Collusion, injection and manipulation between agents working in Arabic dialects, French, Greek, Turkish, Albanian and other regional languages. MedMAS 2027 · EuroMedAI The Mediterranean lacks specialist AI safety talent. With the Cooperative AI Foundation as knowledge partner, MedMAS builds the next generation of it on both shores: researchers who can guide how the region tests, governs and secures AI agents. Sixteen weeks, part-time and remote, with an experienced mentor. - Fellows · apply by 15 January 2027 - Mentors · apply by 15 January 2027 - Dates - Late Jan o
-
-## LAISH AI Safety Fellowship: Winter 2027 (opens in new tab)
-- id: cdec331bbf18 · source: aisafety.com training programmes · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-22T07:31 UTC
-- url: https://www.lisbonaisafetyhub.org/fellowship
-- excerpt: Technical track For people comfortable with technical topics who want to work on technical AI safety research. - Topics such as interpretability, evaluations, scalable oversight and robustness. - Your project could be a small research result, a replication or a LessWrong post.
