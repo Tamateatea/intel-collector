@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-25 14:13 UTC. Items first seen in the last 72 hours, newest first: 113.
+Generated 2026-12-25 15:09 UTC. Items first seen in the last 72 hours, newest first: 110.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Livestreaming, especially VTubing, is a neglected intervention for influencing public opinion
@@ -551,18 +551,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 1eb7c3cc32d9 · source: Nature news · layer: News · published: 2026-12-22 · first seen: 2026-12-22T15:55 UTC
 - url: https://www.nature.com/articles/d41586-026-03980-6
 - excerpt: By late 2025, frontier artificial-intelligence laboratories at the technology firms Google, OpenAI and Anthropic had begun to use their advanced models to tackle unsolved mathematical questions. These were relatively obscure riddles in combinatorics, which is the mathematics of discrete sets of objects, and few people took note. But all that changed this May, when an OpenAI chatbot cracked an 80-year-old challenge posed by the late mathematician Paul Erdős. Since then, AI models have achieved breakthrough after breakthrough in maths, mathematical physics and computer science. And now researche
-
-## Registration - EUHPP Live Webinar: Info Session "EU4Health HERA Action Grants WP2026" (18 January 2026, 14.30-16.30 CET)
-- id: 9c44350c9ae5 · source: European Commission HERA · layer: Government · published: 2026-12-22 · first seen: 2026-12-22T14:59 UTC
-- url: https://health.ec.europa.eu/latest-updates/registration-euhpp-live-webinar-info-session-eu4health-hera-action-grants-wp2026-18-january-2026-2026-12-22_en
-- excerpt: We are pleased to invite you to join this #EUHPP Live Webinar - online information session on the EU4Health Call for Proposals covering two crisis preparedness topics outlined in the 2026 Work Programme and based on DG HERA policy priorities. This event is open to all potential applicants and stakeholders. It will highlight the key steps for preparing a successful proposal and provide valuable insights into the specific objectives and requirements for each topic. - Publication date - 22 December 2026 - Authors - Directorate-General for Health and Food Safety | Health Emergency Preparedness and
-
-## Spider bites in the spotlight
-- id: d7c86eeb2f8c · source: Nature news · layer: News · published: 2026-12-22 · first seen: 2026-12-22T14:59 UTC
-- url: https://www.nature.com/articles/d41586-026-03729-1
-- excerpt: - NEWS AND VIEWS Spider bites in the spotlight 100 years ago Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout Nature 660, 1005 (2026) doi: https://doi.org/10.1038/d41586-026-03729-1 This article features text from Nature’s archive. By its historical nature, the archive includes some images, articles and language that by twenty-fi
-
-## Senior Manager AI Governance - Ethics and Compliance
-- id: 3ed717803e88 · source: CEPI vacancies · layer: Jobs · published: not shown · first seen: 2026-12-22T14:59 UTC
-- url: https://cepi.my.salesforce-sites.com/careers/xcdrecruit__ExternalPositions#vac-0476
-- excerpt: CEPI vacancies Senior Manager AI Governance - Ethics and Compliance VAC-0476 Compliance, Risk and Assurance CEPI UK 10/01/2027 
