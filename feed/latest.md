@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-24 23:13 UTC. Items first seen in the last 72 hours, newest first: 129.
+Generated 2026-12-25 00:09 UTC. Items first seen in the last 72 hours, newest first: 127.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Non-political AI safety donation recommendations
+- id: c095721ca29b · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-25T00:09 UTC
+- url: https://forum.effectivealtruism.org/posts/yrvXGgNtpD5m6v4jp/non-political-ai-safety-donation-recommendations
+- excerpt: Published on December 24, 2026 11:30 PM GMT Summary: In an earlier LessWrong post , I recommended political donations to some (but not all) U.S. AI safety donors. This post is for anyone who don't want to make political donations, whether that's because you're not a U.S. citizens/permanent resident, have a sensitive job, or are concerned about privacy. The post details my non-political donation recommendations, with a focus on donors who don't work at frontier AI companies. Note: I advise donors on political and 501(c)(4) giving. I think this post more or less reflects a consensus view of the 
 
 ## We Neglected "Safety-First" Agents and Now Have "Danger-First" Agent Swarms
 - id: abe35ea91cf2 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T22:17 UTC
@@ -631,18 +636,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: d0f506ee3d2f · source: POLITICO Europe health care · layer: News · published: 2026-12-21 · first seen: 2026-12-22T03:46 UTC
 - url: https://www.politico.eu/article/china-job-recruiters-seek-brussels-insiders-the-mission-may-be-espionage
 - excerpt: BRUSSELS — The message usually arrives via LinkedIn or WhatsApp, from someone who says they work for a Chinese consultancy and is interested in your professional services. The proposition is appealing enough: a few hundred euros, sometimes considerably more, for writing assignments on subjects you already know inside and out. For those making a living navigating the intricacies of European policymaking, it could be a reasonable way to earn some extra income. But security experts warn the offer may not be — or may be more than — what it seems. Multiple Western security agencies have warned abou
-
-## Was Running, Now Walking Toward Helping with AI Safety
-- id: 6b10ad831a00 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-22T00:02 UTC
-- url: https://forum.effectivealtruism.org/posts/p98y6zdNs36rsdQyY/was-running-now-walking-toward-helping-with-ai-safety
-- excerpt: Published on December 21, 2026 11:22 PM GMT When I read Claire Zabel's Run, don't walk, to a short-timelines-responsive AI safety role in late November, I'd spent the previous month running toward such a role. I've now slowed down and plan to walk or crawl: Learn more, volunteer, and think about how I can help. Still, I appreciate the post and encourage anyone who can to run. Given my experience and my view of the challenges we face, I especially agree with comments encouraging folks to consider things beyond "apply to jobs" . I'm a software engineer in the Boston area (unwilling to relocate),
-
-## Piloting a speed limit on AI self-improvement
-- id: 02568edd5c6a · source: Anthropic newsroom · layer: AI lab · published: 2026-12-21 · first seen: 2026-12-22T00:02 UTC
-- url: https://www.anthropic.com/news/piloting-a-speed-limit
-- excerpt: Introduction On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned. This pilot is part of a broader effort to keep humans in the loop as AI takes on more of its own development. The more capable AI models become at AI research and development, the faster they can build better models, creating a feedback loop called recursi
-
-## Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny
-- id: 82dc2eb4035e · source: Nature news · layer: News · published: 2026-12-21 · first seen: 2026-12-22T00:02 UTC
-- url: https://www.nature.com/articles/d41586-026-04177-7
-- excerpt: When Anthropic announced a catalogue of hundreds of biological “conjectures” on 17 December, the tech giant invited scientists to test those ideas — all derived from the company’s artificial-intelligence agents’ analysis of publicly available genomic and protein-structure data. The company also offered researchers grants of US$120,000 in cash to research the topics, plus $100,000 worth of credits on its Claude AI platform. But scientists are beginning to scrutinize a potential complication of working with the company: Anthropic’s intellectual-property (IP) interests. Eight of the 270 entries i
