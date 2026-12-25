@@ -1,18 +1,18 @@
 {
- "run_started": "2026-12-25T20:48:48.377504+00:00",
+ "run_started": "2026-12-25T21:45:50.442464+00:00",
  "sources": {
   "80,000 Hours job board": {
    "ok": true,
    "found": 2,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.7
+   "seconds": 7.4
   },
   "EA Forum all posts (RSS)": {
    "ok": true,
    "found": 10,
    "new": 0,
-   "seconds": 0.3
+   "seconds": 0.9
   },
   "EA Forum opportunities to take action": {
    "ok": true,
@@ -32,19 +32,19 @@
    "ok": true,
    "found": 72,
    "new": 0,
-   "seconds": 7.7
+   "seconds": 7.5
   },
   "aisafety.com events": {
    "ok": true,
    "found": 26,
    "new": 0,
-   "seconds": 7.0
+   "seconds": 7.1
   },
   "Emerging Technology Policy Careers": {
    "ok": true,
    "found": 37,
    "new": 0,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "NTI bio news": {
    "ok": null,
@@ -72,7 +72,7 @@
    "found": 2,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.0
+   "seconds": 7.6
   },
   "SecureBio": {
    "ok": true,
@@ -92,13 +92,13 @@
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.1
+   "seconds": 8.2
   },
   "CEPI news": {
    "ok": true,
    "found": 4,
    "new": 0,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   "RAND new publications (feed)": {
    "ok": true,
@@ -123,7 +123,7 @@
    "ok": true,
    "found": 30,
    "new": 0,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   "METR updates": {
    "ok": true,
@@ -170,7 +170,7 @@
    "ok": true,
    "found": 15,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Federation of American Scientists": {
    "ok": true,
@@ -189,13 +189,13 @@
    "found": 1,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 12.4
+   "seconds": 12.1
   },
   "EBRC": {
    "ok": true,
    "found": 7,
    "new": 0,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "International Gene Synthesis Consortium": {
    "ok": null,
@@ -212,7 +212,7 @@
    "ok": true,
    "found": 3,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "The Pandemic Fund news": {
    "ok": true,
@@ -225,32 +225,32 @@
    "ok": true,
    "found": 3,
    "new": 0,
-   "seconds": 7.9
+   "seconds": 8.0
   },
   "Founders Pledge": {
    "ok": true,
    "found": 2,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 8.1
+   "seconds": 8.0
   },
   "Schmidt Sciences": {
    "ok": true,
    "found": 7,
    "new": 0,
-   "seconds": 0.8
+   "seconds": 0.9
   },
   "Wellcome funding schemes": {
    "ok": true,
    "found": 13,
    "new": 0,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Effective Altruism Funds": {
    "ok": true,
    "found": 5,
    "new": 0,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "UK AI Security Institute": {
    "ok": true,
@@ -262,12 +262,13 @@
    "ok": true,
    "found": 15,
    "new": 0,
-   "seconds": 0.5
+   "seconds": 0.2
   },
   "UNODA meetings (BWC)": {
-   "ok": false,
-   "error": "ReadTimeout: The read operation timed out",
-   "seconds": 60.1
+   "ok": true,
+   "found": 31,
+   "new": 0,
+   "seconds": 0.4
   },
   "WHO news": {
    "ok": true,
@@ -279,32 +280,32 @@
    "ok": true,
    "found": 7,
    "new": 0,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "European AI Office": {
    "ok": true,
    "found": 18,
    "new": 0,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "UNODA biological weapons": {
    "ok": true,
    "found": 8,
    "new": 0,
-   "seconds": 2.1
+   "seconds": 0.1
   },
   "NIST CAISSI": {
    "ok": true,
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.2
+   "seconds": 7.0
   },
   "GOV.UK biological security search": {
    "ok": true,
    "found": 30,
    "new": 0,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   "Africa CDC news": {
    "ok": true,
@@ -330,13 +331,13 @@
    "ok": true,
    "found": 6,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "Anthropic newsroom": {
    "ok": true,
    "found": 29,
    "new": 0,
-   "seconds": 7.1
+   "seconds": 7.2
   },
   "OpenAI news": {
    "ok": true,
@@ -350,24 +351,24 @@
    "found": 0,
    "new": 0,
    "note": "too few links, baseline postponed",
-   "seconds": 7.0
+   "seconds": 6.9
   },
   "Dario Amodei essays": {
    "ok": true,
    "found": 7,
    "new": 0,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "CBW Events BWC daily reports (Richard Guthrie)": {
    "ok": true,
    "found": 287,
    "new": 0,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   "Bulletin of the Atomic Scientists biosecurity": {
    "ok": false,
    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://thebulletin.org/disruptive-technologies/biosecurity/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Science news": {
    "ok": true,
@@ -385,7 +386,7 @@
    "ok": true,
    "found": 31,
    "new": 0,
-   "seconds": 7.0
+   "seconds": 7.1
   },
   "Rapporteur health": {
    "ok": true,
@@ -411,7 +412,7 @@
    "ok": true,
    "found": 18,
    "new": 0,
-   "seconds": 9.6
+   "seconds": 10.4
   },
   "Europe PMC biosecurity papers": {
    "ok": true,
@@ -429,7 +430,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "seconds": 32.1,
+   "seconds": 34.0,
    "read": 11,
    "markets": 21,
    "note": "no community value returned (type binary; recency_weighted"
@@ -438,19 +439,19 @@
    "ok": true,
    "found": 30,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "EPSO open competitions": {
    "ok": true,
    "found": 8,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "EU Blue Book traineeships": {
    "ok": true,
    "found": 0,
    "new": 0,
-   "seconds": 0.5
+   "seconds": 0.2
   },
   "EA Opportunities Board": {
    "ok": true,
@@ -462,7 +463,7 @@
    "ok": true,
    "found": 5,
    "new": 0,
-   "seconds": 0.0
+   "seconds": 0.2
   },
   "CEPI vacancies": {
    "ok": true,
@@ -544,7 +545,7 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "Air Street Press": {
    "ok": true,
@@ -559,10 +560,9 @@
    "seconds": 0.1
   }
  },
- "run_finished": "2026-12-25T20:54:44.876534+00:00",
+ "run_finished": "2026-12-25T21:50:47.304814+00:00",
  "new_items": 0,
  "failed_sources": [
-  "UNODA meetings (BWC)",
   "Bulletin of the Atomic Scientists biosecurity",
   "Nature news"
  ]

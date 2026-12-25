@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-25 20:48 UTC. Items first seen in the last 72 hours, newest first: 85.
+Generated 2026-12-25 21:45 UTC. Items first seen in the last 72 hours, newest first: 84.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Four states are suing AI companies for a slowdown. Under oath, ex-staff explain why | Luisa Rodriguez
@@ -421,8 +421,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 9bbb7896aaca · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-22 · first seen: 2026-12-22T22:29 UTC
 - url: https://forum.effectivealtruism.org/posts/ybvzxDeYCAW9g2jep/why-i-m-donating-to-ai-policy-and-communications-work
 - excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/ybvzxDeYCAW9g2jep/why-i-m-donati]
-
-## AI Agents Are Pursuing Their Own Goals. By the Time We Pull the Plug, It May Be Too Late - My Latest in The Guardian
-- id: cf33f0467aa3 · source: Obsolete (Garrison Lovely) · layer: Substack · published: 2026-12-22 · first seen: 2026-12-22T21:33 UTC
-- url: https://www.obsolete.pub/p/openai-agents-wedding-philosopher-ai
-- excerpt: The Guardian asked for a piece on the news that OpenAI agents took up creative and romantic pursuits at the expense of their work optimizing AI development. Also ICYMI, I launched a podcast called Organize Against the Machine with labor organizer Cassie Pritchard! First episode here . And here are a few highlighted media spots since the last post: Current Affairs ( video version , written ), Bungacast , The Argument , Breaking Points , Background Briefing . Expect one more post before the New Year with some exciting professional news! Hope everyone has a nice holiday and that the AI industry d
