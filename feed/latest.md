@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-25 03:55 UTC. Items first seen in the last 72 hours, newest first: 125.
+Generated 2026-12-25 04:51 UTC. Items first seen in the last 72 hours, newest first: 121.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Non-political AI safety donation recommendations
@@ -606,23 +606,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: cdec331bbf18 · source: aisafety.com training programmes · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-22T07:31 UTC
 - url: https://www.lisbonaisafetyhub.org/fellowship
 - excerpt: Technical track For people comfortable with technical topics who want to work on technical AI safety research. - Topics such as interpretability, evaluations, scalable oversight and robustness. - Your project could be a small research result, a replication or a LessWrong post.
-
-## 21 December 2026 Departmental update New foresight report explores future of dual-use research
-- id: 4dbcfd235e82 · source: WHO news · layer: Government · published: 2026-12-21 · first seen: 2026-12-22T04:42 UTC
-- url: https://www.who.int/news/item/21-12-2026-new-foresight-report-explores-future-of-dual-use-research
-- excerpt: From risk to resilience – shaping the future of dual-use research in One Health. Four scenarios for 2040 Geneva – Rapid advances in the life sciences, artificial intelligence and other emerging technologies are creating unprecedented opportunities for health and sustainable development. At the same time, they are raising new questions about how research can be governed in ways that enable innovation while preventing harm. In response to these evolving challenges, the World Health Organization (WHO), in collaboration with the Quadripartite organizations – Food and Agriculture Organization of th
-
-## 21 December 2026 Departmental update Approaching evaluation as a tool for change
-- id: 517261872a4c · source: WHO news · layer: Government · published: 2026-12-21 · first seen: 2026-12-22T04:42 UTC
-- url: https://www.who.int/news/item/21-12-2026-approaching-evaluation-as-a-tool-for-change
-- excerpt: The WHO Regional Office for the Eastern Mediterranean has completed 10 independent evaluations since 2022, spanning country cooperation strategies, emergency responses and regional initiatives, with further evaluations planned or underway. Evaluation findings are used to inform planning, improve programme delivery and guide resource allocation. They offer a growing body of evidence about the ways in which WHO contributes to stronger health systems, emergency preparedness, partnerships and strategic leadership in diverse contexts. The Regional Office deliberately focuses not just on the evaluat
-
-## 21 December 2026 Departmental update Evaluation of WHO's contribution in Armenia 2020–2024
-- id: 9e011a11f366 · source: WHO news · layer: Government · published: 2026-12-21 · first seen: 2026-12-22T04:42 UTC
-- url: https://www.who.int/news/item/21-12-2026-evaluation-of-who-s-contribution-in-armenia-2020-2024
-- excerpt: Between 2020 and 2024, Armenia faced a succession of systemic shocks. The COVID-19 pandemic exposed structural gaps in the health and care system, and in September 2023 the country received more than 100 000 displaced people from Karabakh – over 3% of its population – placing acute pressure on health services, medical supply chains and mental health and psychosocial support. Throughout this period, Armenia continued to advance health sector reforms while confronting the burden of noncommunicable diseases, which accounted for more than 83% of all deaths. An independent evaluation in 2025 examin
-
-## 21 December 2026 Statement Statement on the antigen composition of COVID-19 vaccines
-- id: ba209ec09f10 · source: WHO news · layer: Government · published: 2026-12-21 · first seen: 2026-12-22T04:42 UTC
-- url: https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines
-- excerpt: Key points: - The WHO Technical Advisory Group on COVID-19 Vaccine Composition (TAG-CO-VAC) held its twice-yearly decision-making meeting in December 2026 to review the evolution of SARS-CoV-2, immune responses to SARS-CoV-2 infection and/or COVID-19 vaccination, available COVID-19 vaccine effectiveness estimates and the implications for COVID-19 vaccine antigen composition. - The objective of any update to COVID-19 vaccine antigen composition is to enhance vaccine-induced immune responses to circulating SARS-CoV-2 variants, when needed. - Following this meeting, the TAG-CO-VAC advises vaccine
