@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-25 17:57 UTC. Items first seen in the last 72 hours, newest first: 83.
+Generated 2026-12-25 18:53 UTC. Items first seen in the last 72 hours, newest first: 83.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Livestreaming, especially VTubing, is a neglected intervention for influencing public opinion
