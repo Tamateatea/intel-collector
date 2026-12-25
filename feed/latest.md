@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-25 21:45 UTC. Items first seen in the last 72 hours, newest first: 84.
+Generated 2026-12-25 22:41 UTC. Items first seen in the last 72 hours, newest first: 83.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Four states are suing AI companies for a slowdown. Under oath, ex-staff explain why | Luisa Rodriguez
@@ -416,8 +416,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: efba096b9d18 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-22 · first seen: 2026-12-23T04:05 UTC
 - url: https://forum.effectivealtruism.org/posts/WxH8FmQ42zpNCtDWo/how-i-got-into-ai-safety-without-being-in-the-circle
 - excerpt: Published on December 21, 2026 6:48 PM GMT How I got into AI safety without being "in the circle" This past summer, I'd made it to the final stage of 80,000 Hours' hiring round for a Web Product Manager position, but alas, they'd decided to invite one other candidate to the in-person work trial instead of me. The email was kind, with specific and thoughtful feedback. It ended with the line every company uses: if anything opens up, we'll reach out. I've received that line countless times at the end of rejection emails, and I knew what it usually means. But to my surprise, two weeks later, they 
-
-## Why I'm donating to AI policy and communications work
-- id: 9bbb7896aaca · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-22 · first seen: 2026-12-22T22:29 UTC
-- url: https://forum.effectivealtruism.org/posts/ybvzxDeYCAW9g2jep/why-i-m-donating-to-ai-policy-and-communications-work
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/ybvzxDeYCAW9g2jep/why-i-m-donati]
