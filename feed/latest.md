@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-25 10:29 UTC. Items first seen in the last 72 hours, newest first: 118.
+Generated 2026-12-25 11:24 UTC. Items first seen in the last 72 hours, newest first: 117.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Livestreaming, especially VTubing, is a neglected intervention for influencing public opinion
@@ -586,8 +586,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 4c1a0be03219 · source: Nature news · layer: News · published: 2026-12-22 · first seen: 2026-12-22T12:12 UTC
 - url: https://www.nature.com/articles/d41586-026-04097-6
 - excerpt: - NEWS AND VIEWS Fixing a hole in vertebrate evolution A prominent hole sits in the base of the vertebrate skull. Known in anatomy as the sella turcica (Turkish saddle) because of its shape, this cavity is called a hypophyseal fossa and houses the pituitary gland, which releases and regulates hormones. Writing in Nature, Vaškaninová et al.1 provide insights about the early evolution of pituitary anatomy in vertebrates. Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and 
-
-## AI and equality for people living on $1-a-day
-- id: 098cc79ee48c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-21 · first seen: 2026-12-22T11:16 UTC
-- url: https://forum.effectivealtruism.org/posts/3JeSYmBpThGy6NtuF/ai-and-equality-for-people-living-on-usd1-a-day
-- excerpt: Published on December 21, 2026 5:03 PM GMT Humanity stands at a crossroads for equality. Normally that would be a very dramatic thing to say, but with the advent of AI - and the prospect of Artificial General Intelligence (AGI) - it’s just factual. Globally, the largest equality gap is between the roughly 800 million people living in extreme poverty (“~$1-a-day” poverty) and the rest of the world. Most are children, who bear disproportionate rates of stunting, hunger, and preventable death. How we treat these members of the human family forms the greatest moral measure of this technology momen
