@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-25 15:09 UTC. Items first seen in the last 72 hours, newest first: 110.
+Generated 2026-12-25 16:05 UTC. Items first seen in the last 72 hours, newest first: 106.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Livestreaming, especially VTubing, is a neglected intervention for influencing public opinion
@@ -531,23 +531,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: ca201fce6e26 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-22 · first seen: 2026-12-22T16:51 UTC
 - url: https://www.exponentialview.co/p/family-guide-to-surviving-the-cyber-attacks
 - excerpt: I arrived in Australia this week to spend Christmas with my family. Australia’s had a rampage of cyberattacks recently – the biggest was on Woolworths, which accounts for about 38% of supermarket grocery sales. Staff have been working with clipboards, pens , and spreadsheets; dairy and fresh produce have run short (worst of all in Queensland). Banks and super funds have canceled holiday leave for their security staff, anxious that this is just the beginning . The systems are in chaos, but thankfully the people aren’t! What struck me was how my family took it all. They know it’s bad; they don’t
-
-## Why the 2024 Democrats lost & why EA is losing
-- id: ff537ba58c24 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-22 · first seen: 2026-12-22T15:55 UTC
-- url: https://forum.effectivealtruism.org/posts/ECTkyW8abzBRNJLzW/why-the-2024-democrats-lost-and-why-ea-is-losing
-- excerpt: Published on December 22, 2026 3:10 PM GMT Outline EA has a big messaging problem. There are a lot of parallels to the weaknesses of the Democratic Party during the 2024 election. First, I argue why EA needs to prioritize communication and outreach. Then, I outline the current problems by comparing them to the 2024 Democratic campaign. My suggestions for how to improve EA messaging are based on success in primaries. This movement has no motion We should not aspire to be a behind-the-scenes operation. For EA to grow and gain influence, we should aspire to be a household name and recognizable br
-
-## Another year in pursuit of global happiness
-- id: 1abadb23c62d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-22 · first seen: 2026-12-22T15:55 UTC
-- url: https://forum.effectivealtruism.org/posts/ouhJmubWowQCtFNL6/another-year-in-pursuit-of-global-happiness
-- excerpt: Published on December 22, 2026 3:05 PM GMT As 2026 nears its end, I wanted to share a few updates on the Happier Lives Institute’s work. For anyone unfamiliar with HLI, we look for the best ways globally to increase wellbeing, and recommend charities for donors focused on improving human lives. TL;DR StrongMinds is now our sole Top charity. A new RCT and falling delivery costs have raised its cost-effectiveness by about 70%. It averts a year of depression for roughly $19, about 9x more cost-effective than cash transfers. Kaya Guides becomes a Promising charity, joining Taimaka and Pure Earth .
-
-## Dr. Brendan Jackson, CDC: "Things get serious very quickly" with high-consequence pathogens
-- id: e09ad385099b · source: CSIS Global Health Policy Center · layer: Organisation · published: 2026-12-22 · first seen: 2026-12-22T15:55 UTC
-- url: https://www.csis.org/podcasts/commonhealth/dr-brendan-jackson-cdc-things-get-serious-very-quickly-high-consequence
-- excerpt: Podcast Episode by J. Stephen Morrison Published December 22, 2026 Dr. Brendan Jackson, Acting Director, CDC's Division of High-Consequence Pathogens and Pathology (DHCPP), reflects on the Division's lead role in biodefense and preparedness for Ebola, Marburg, Nipah, hantavirus, anthrax and dozens of other pathogenic threats. The Division oversees outbreak response, surveillance, high-containment laboratories, diagnostics and medical countermeasure development. Maintenance of existing capabilities is critical. Plus: " we need to modernize" to unearth threats earlier. Restoring trust remains a 
-
-## ‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science
-- id: 1eb7c3cc32d9 · source: Nature news · layer: News · published: 2026-12-22 · first seen: 2026-12-22T15:55 UTC
-- url: https://www.nature.com/articles/d41586-026-03980-6
-- excerpt: By late 2025, frontier artificial-intelligence laboratories at the technology firms Google, OpenAI and Anthropic had begun to use their advanced models to tackle unsolved mathematical questions. These were relatively obscure riddles in combinatorics, which is the mathematics of discrete sets of objects, and few people took note. But all that changed this May, when an OpenAI chatbot cracked an 80-year-old challenge posed by the late mathematician Paul Erdős. Since then, AI models have achieved breakthrough after breakthrough in maths, mathematical physics and computer science. And now researche
