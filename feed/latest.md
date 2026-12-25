@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-25 04:51 UTC. Items first seen in the last 72 hours, newest first: 121.
+Generated 2026-12-25 05:48 UTC. Items first seen in the last 72 hours, newest first: 122.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Livestreaming, especially VTubing, is a neglected intervention for influencing public opinion
+- id: 94c1609c1cfe · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-25 · first seen: 2026-12-25T05:48 UTC
+- url: https://forum.effectivealtruism.org/posts/rsXTaRSFi9fPRBDtM/livestreaming-especially-vtubing-is-a-neglected-intervention
+- excerpt: Published on December 25, 2026 5:21 AM GMT AI Usage Disclosure: AI was used to gather and compile data. I manually chose or verified all methodological claims. I also used simulators provided by ACS Infra to help explore ideas. Thanks to Tetraspace , Jade Zaslavsky, and the audience of my third practice stream (all 12+ of you!) for their help deciding what claims to cut, support, or rephrase. Livestreaming is a highly cost-effective way to influence public opinion compared to other forms of media because it disseminates non-superficial information in a high-engagement way. While short-form vid
 
 ## Non-political AI safety donation recommendations
 - id: c095721ca29b · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-25T00:09 UTC
