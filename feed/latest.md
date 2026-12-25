@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-25 08:37 UTC. Items first seen in the last 72 hours, newest first: 120.
+Generated 2026-12-25 09:33 UTC. Items first seen in the last 72 hours, newest first: 119.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Livestreaming, especially VTubing, is a neglected intervention for influencing public opinion
@@ -596,8 +596,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: d09f24965c64 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T10:20 UTC
 - url: https://eu-careers.europa.eu/jobs/administrative-assistant-26_en
 - excerpt: Reference number: EEAS 2026/235 HQ (AST) Application deadline: Institution: European External Action Service (EEAS) Location: Brussels, Belgium Domain: External Relations Contract type: Permanent official Grade: AST 1 - AST 9 Directorate-General or Department: DSG-POL Administrative Assistant to the Deputy Secretary General WE ARE: The European External Action Service (EEAS) is the European Union’s diplomatic service. Since 2011, the EEAS carries out the EU’s Common Foreign and Security Policy (CFSP) to promote peace, prosperity, security, and the interests of the EU across the globe. It bring
-
-## HOME/COM/2026/2336
-- id: 748cb416f079 · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-22 · first seen: 2026-12-22T09:23 UTC
-- url: https://eu-careers.europa.eu/jobs/programme-assistant-2_en
-- excerpt: Reference number: HOME/COM/2026/2336 Application deadline: Institution: European Commission Location: Brussels, Belgium Domain: Crisis management and Internal security Contract type: Temporary staff Grade: AST 1 - AST 3 Unit: HOME.E.3 - France, Italy, Malta, Spain, Portugal, Ireland and Schengen Associated Countries Directorate-General or Department: DG HOME - Migration and Home Affairs Vacancy notice HOME/COM/2026/2336 Single application form HOME/COM/2026/2336
