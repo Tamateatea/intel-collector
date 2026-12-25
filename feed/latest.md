@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-25 19:51 UTC. Items first seen in the last 72 hours, newest first: 85.
+Generated 2026-12-25 20:48 UTC. Items first seen in the last 72 hours, newest first: 85.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Four states are suing AI companies for a slowdown. Under oath, ex-staff explain why | Luisa Rodriguez
