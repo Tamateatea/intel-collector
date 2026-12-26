@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-26 10:58 UTC. Items first seen in the last 72 hours, newest first: 76.
+Generated 2026-12-26 11:53 UTC. Items first seen in the last 72 hours, newest first: 76.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## 🔮 Why AI might reverse the science slowdown
+- id: 62ecfcf78d05 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-26 · first seen: 2026-12-26T11:53 UTC
+- url: https://www.exponentialview.co/p/three-ways-ai-unjams-science
+- excerpt: This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. Last week, I argued that we’ve entered a fourth era of science , one where AI could become a telescope that helps us see further, or an oracle we take on faith. Today, I want to get a bit more practical. Science gets stu
 
 ## Dear EA - a small holiday wish from a rural farmer in eastern Uganda.
 - id: 27c4ef0414d4 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T07:13 UTC
@@ -376,8 +381,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: d770be95e197 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-20 · first seen: 2026-12-23T12:29 UTC
 - url: https://europepmc.org/article/MED/43229800
 - excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43229800' For more information check: https://de]
-
-## Digital Minds in 2026: A Year in Review - Digital Minds Newsletter #7
-- id: 8d5010555238 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T11:33 UTC
-- url: https://forum.effectivealtruism.org/posts/BLKRZMfogAXrDKu9G/digital-minds-in-2026-a-year-in-review-digital-minds
-- excerpt: Published on December 23, 2026 10:57 AM GMT Welcome to the Digital Minds Newsletter’s 2026 year-in-review. In this edition, we look back at the year’s major developments in AI consciousness, digital minds, and AI moral status, alongside the research, organizations, and initiatives that shaped the field. If you enjoy this newsletter, please consider sharing it with others who might find it valuable, and send any suggestions or corrections to digitalminds@substack.com . Ria , Bradford , Will , and Lucius In this edition: Key highlights AI developers took visibly different positions on model welf

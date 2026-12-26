@@ -1,5 +1,16 @@
 [
  {
+  "id": "62ecfcf78d05",
+  "source": "Exponential View (Azeem Azhar)",
+  "layer": "Substack",
+  "url": "https://www.exponentialview.co/p/three-ways-ai-unjams-science",
+  "title": "🔮 Why AI might reverse the science slowdown",
+  "published": "2026-12-26",
+  "first_seen": "2026-12-26T11:53:49.949363+00:00",
+  "summary": "This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. Last week, I argued that we’ve entered a fourth era of science , one where AI could become a telescope that helps us see further, or an oracle we take on faith. Today, I want to get a bit more practical. Science gets stu",
+  "text_chars": 9219
+ },
+ {
   "id": "27c4ef0414d4",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
@@ -823,16 +834,5 @@
   "first_seen": "2026-12-23T12:29:15.777634+00:00",
   "summary": "{\"journalTitle\": \"Appl Biosaf\", \"pubType\": \"journal article\", \"authorString\": \"Samuelson BK, Asthana S, Zhao C, Hag Hamed D, Sessou P, Glenn C, Kasule NM, Naluyima P, Aruho HN, Makoha C, Sorrell EM.\"}",
   "text_chars": 156
- },
- {
-  "id": "8d5010555238",
-  "source": "EA Forum all posts (RSS)",
-  "layer": "Opportunity board",
-  "url": "https://forum.effectivealtruism.org/posts/BLKRZMfogAXrDKu9G/digital-minds-in-2026-a-year-in-review-digital-minds",
-  "title": "Digital Minds in 2026: A Year in Review - Digital Minds Newsletter #7",
-  "published": "2026-12-23",
-  "first_seen": "2026-12-23T11:33:51.070136+00:00",
-  "summary": "Published on December 23, 2026 10:57 AM GMT Welcome to the Digital Minds Newsletter’s 2026 year-in-review. In this edition, we look back at the year’s major developments in AI consciousness, digital minds, and AI moral status, alongside the research, organizations, and initiatives that shaped the field. If you enjoy this newsletter, please consider sharing it with others who might find it valuable, and send any suggestions or corrections to digitalminds@substack.com . Ria , Bradford , Will , and Lucius In this edition: Key highlights AI developers took visibly different positions on model welf",
-  "text_chars": 25000
  }
 ]
