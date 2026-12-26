@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-26 20:17 UTC. Items first seen in the last 72 hours, newest first: 37.
+Generated 2026-12-26 21:13 UTC. Items first seen in the last 72 hours, newest first: 36.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Tibet
@@ -181,8 +181,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: b7b5dbe5668c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T21:50 UTC
 - url: https://forum.effectivealtruism.org/posts/TutMswtw5GQXvrKbE/walking-away-from-effective-altruism
 - excerpt: Published on December 23, 2026 9:07 PM GMT I don’t know why it took me so long to put it together, but once it clicked, it became clear to me that I could no longer be an Effective Altruist. The logic is simple. EA and EA-aligned people created Anthropic. Anthropic is now accelerating the race to ASI. By their own estimates, there is a >10% chance that ASI will extinguish humanity, and who knows what risk of locking in a bad future. Anthropic is therefore doing something very bad. By extension, EA has done something very bad. Again. At the same time, we’re talking about receiving a stupendousl
-
-## Our investment in Avartha
-- id: 77ad0266462a · source: Air Street Press · layer: Substack · published: 2026-12-23 · first seen: 2026-12-23T20:54 UTC
-- url: https://press.airstreet.com/p/our-investment-in-avartha
-- excerpt: This June, I got a DM on X from Amey Agrawal. He’d just finished his PhD at Georgia Tech and had started a company with several of his labmates. If you’ve served an open model using vLLM, there’s a good chance you’ve already benefited from his research. Take “chunked prefill.” Say our requests land on the same GPU. The model is halfway through answering you when I upload the entire State of AI Report and ask for a summary. It first has to process my prompt, a step called prefill. If it does that in one go, you’ll be waiting a while for the next word of your answer. Amey and his colleagues show
