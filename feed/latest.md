@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-26 18:25 UTC. Items first seen in the last 72 hours, newest first: 40.
+Generated 2026-12-26 19:21 UTC. Items first seen in the last 72 hours, newest first: 39.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Tibet
@@ -196,8 +196,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: c226f2b929e6 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T19:58 UTC
 - url: https://forum.effectivealtruism.org/posts/j2FDgDdwkpDxrvyzs/why-is-my-published-ea-forum-post-not-accessible-to-other
 - excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/j2FDgDdwkpDxrvyzs/why-is-my-publ]
-
-## People who care about their work are at higher burnout risk - and what to do about it
-- id: c1b80961f685 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T19:03 UTC
-- url: https://forum.effectivealtruism.org/posts/HgmCzdZxJ4HxY9YCZ/people-who-care-about-their-work-are-at-higher-burnout-risk
-- excerpt: Published on December 23, 2026 1:12 PM GMT Crossposted from blog Many people believe that caring about your work helps sustain high workloads and protects from burnout. I don’t believe this is true: some people in meaningful jobs seem energized by them; others burn out quickly. Overall, I find caring deeply about one’s work will increase rather than decrease the risk of burnout. I end by recommending ways of decreasing burnout risk. Meaningful work has higher burnout rates In the general working population, the proportion of workers at risk or experiencing burnout is usually put in the mid-twe
