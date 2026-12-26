@@ -1,5 +1,16 @@
 [
  {
+  "id": "0f02f41fb634",
+  "source": "ChinaTalk",
+  "layer": "Substack",
+  "url": "https://www.chinatalk.media/p/tibet",
+  "title": "Tibet",
+  "published": "2026-12-26",
+  "first_seen": "2026-12-26T12:49:34.739928+00:00",
+  "summary": "Tibet. What is it, why should you care, and what has happened there over the past 125 years? To discuss, we have the legendary Robbie Barnett , currently at SOAS in London, who founded the Modern Tibetan Studies Program at Columbia. Before that, he spent years reporting on modern Tibet. He’s also the author of a new book, free for anyone to download, cal… Read more",
+  "text_chars": 470
+ },
+ {
   "id": "62ecfcf78d05",
   "source": "Exponential View (Azeem Azhar)",
   "layer": "Substack",
@@ -790,49 +801,5 @@
   "first_seen": "2026-12-23T13:25:10.640319+00:00",
   "summary": "For more information, please consult the vacancy notice: https://amla.gestmax.eu/912/1/head-of-data-and-ai-unit",
   "text_chars": 323
- },
- {
-  "id": "56aff9ac6c6e",
-  "source": "Nature news",
-  "layer": "News",
-  "url": "https://www.nature.com/articles/s41586-026-11395-6",
-  "title": "Spectral observations of Earth as a habitable exoplanet analogue Article",
-  "published": "2026-12-16",
-  "first_seen": "2026-12-23T12:29:15.777634+00:00",
-  "summary": "",
-  "text_chars": 25000
- },
- {
-  "id": "113d5f00901b",
-  "source": "Nature news",
-  "layer": "News",
-  "url": "https://www.nature.com/articles/s41586-026-11444-0",
-  "title": "Origin of Earth’s volatiles from mercury isotopes in Ryugu and Bennu Article",
-  "published": "2026-12-09",
-  "first_seen": "2026-12-23T12:29:15.777634+00:00",
-  "summary": "",
-  "text_chars": 15394
- },
- {
-  "id": "f57f31f9fe20",
-  "source": "Nature news",
-  "layer": "News",
-  "url": "https://www.nature.com/articles/d41586-026-04021-y",
-  "title": "Lost in the machine: what AI still can’t translate",
-  "published": "2026-12-23",
-  "first_seen": "2026-12-23T12:29:15.777634+00:00",
-  "summary": "",
-  "text_chars": 3131
- },
- {
-  "id": "d770be95e197",
-  "source": "Europe PMC biosecurity papers",
-  "layer": "Paper feed",
-  "url": "https://europepmc.org/article/MED/43229800",
-  "title": "An Evidence-Based Approach in Enhancing Laboratory Adherence to Biosafety Frameworks in Low-Resource Settings.",
-  "published": "2026-12-20",
-  "first_seen": "2026-12-23T12:29:15.777634+00:00",
-  "summary": "{\"journalTitle\": \"Appl Biosaf\", \"pubType\": \"journal article\", \"authorString\": \"Samuelson BK, Asthana S, Zhao C, Hag Hamed D, Sessou P, Glenn C, Kasule NM, Naluyima P, Aruho HN, Makoha C, Sorrell EM.\"}",
-  "text_chars": 156
  }
 ]
