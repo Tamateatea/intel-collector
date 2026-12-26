@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-26 03:24 UTC. Items first seen in the last 72 hours, newest first: 85.
+Generated 2026-12-26 04:21 UTC. Items first seen in the last 72 hours, newest first: 84.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## I Will Pay You Up To $100 To Read My EA Forum Post on AI Safety
@@ -421,8 +421,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 10168f7d707e · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T08:46 UTC
 - url: https://www.nature.com/articles/d41586-026-04157-x
 - excerpt: New York City In the past few months, artificial intelligence has upended conventional ways of doing science. In October, technology giant OpenAI in San Francisco, California, posted hundreds of mathematical proofs online, swamping the research community with results. On 17 December, a similar event occurred in biology, when AI firm Anthropic, also in San Francisco, released hundreds of AI-derived ‘conjectures’ — plausible biological mechanisms found by AI agents scanning public data sets — and called on human researchers to help verify the findings. ‘Almost all important scientific discoverie
-
-## How I got into AI safety without being "in the circle"
-- id: efba096b9d18 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-22 · first seen: 2026-12-23T04:05 UTC
-- url: https://forum.effectivealtruism.org/posts/WxH8FmQ42zpNCtDWo/how-i-got-into-ai-safety-without-being-in-the-circle
-- excerpt: Published on December 21, 2026 6:48 PM GMT How I got into AI safety without being "in the circle" This past summer, I'd made it to the final stage of 80,000 Hours' hiring round for a Web Product Manager position, but alas, they'd decided to invite one other candidate to the in-person work trial instead of me. The email was kind, with specific and thoughtful feedback. It ended with the line every company uses: if anything opens up, we'll reach out. I've received that line countless times at the end of rejection emails, and I knew what it usually means. But to my surprise, two weeks later, they 
