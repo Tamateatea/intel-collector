@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-26 17:29 UTC. Items first seen in the last 72 hours, newest first: 40.
+Generated 2026-12-26 18:25 UTC. Items first seen in the last 72 hours, newest first: 40.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Tibet
