@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-26 06:16 UTC. Items first seen in the last 72 hours, newest first: 84.
+Generated 2026-12-26 07:13 UTC. Items first seen in the last 72 hours, newest first: 85.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Dear EA - a small holiday wish from a rural farmer in eastern Uganda.
+- id: 27c4ef0414d4 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T07:13 UTC
+- url: https://forum.effectivealtruism.org/posts/4mvp3DZXu8rWybrs8/dear-ea-a-small-holiday-wish-from-a-rural-farmer-in-eastern
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/4mvp3DZXu8rWybrs8/dear-ea-a-smal]
 
 ## I Will Pay You Up To $100 To Read My EA Forum Post on AI Safety
 - id: 5e601ecbf6de · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T03:24 UTC
