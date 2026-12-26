@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-26 07:13 UTC. Items first seen in the last 72 hours, newest first: 85.
+Generated 2026-12-26 08:10 UTC. Items first seen in the last 72 hours, newest first: 85.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Dear EA - a small holiday wish from a rural farmer in eastern Uganda.
