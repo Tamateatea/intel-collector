@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-26 21:13 UTC. Items first seen in the last 72 hours, newest first: 36.
+Generated 2026-12-26 22:09 UTC. Items first seen in the last 72 hours, newest first: 35.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Tibet
@@ -176,8 +176,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 4674a251d124 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-23 · first seen: 2026-12-23T22:45 UTC
 - url: https://www.exponentialview.co/p/the-exponential-gap-in-2027
 - excerpt: On the day that an AI system helped a mathematician prove the biggest conundrum in maths, the markets went down. Here’s why 2027 will be a showdown between technology, markets and politics: You can listen to this episode on Spotify and Apple Podcasts The talk, in full This is a lightly edited transcript of a spoken talk. We’ve kept Azeem’s conversational style, so some phrasing reads more like speech than prose. Paid Exponential View members get access to the full transcript. Subscribe now A key to understanding what we’re seeing today is a concept I introduced five years ago, called the expon
-
-## Walking Away From Effective Altruism
-- id: b7b5dbe5668c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T21:50 UTC
-- url: https://forum.effectivealtruism.org/posts/TutMswtw5GQXvrKbE/walking-away-from-effective-altruism
-- excerpt: Published on December 23, 2026 9:07 PM GMT I don’t know why it took me so long to put it together, but once it clicked, it became clear to me that I could no longer be an Effective Altruist. The logic is simple. EA and EA-aligned people created Anthropic. Anthropic is now accelerating the race to ASI. By their own estimates, there is a >10% chance that ASI will extinguish humanity, and who knows what risk of locking in a bad future. Anthropic is therefore doing something very bad. By extension, EA has done something very bad. Again. At the same time, we’re talking about receiving a stupendousl
