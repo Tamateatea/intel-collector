@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-26 19:21 UTC. Items first seen in the last 72 hours, newest first: 39.
+Generated 2026-12-26 20:17 UTC. Items first seen in the last 72 hours, newest first: 37.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Tibet
@@ -186,13 +186,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 77ad0266462a · source: Air Street Press · layer: Substack · published: 2026-12-23 · first seen: 2026-12-23T20:54 UTC
 - url: https://press.airstreet.com/p/our-investment-in-avartha
 - excerpt: This June, I got a DM on X from Amey Agrawal. He’d just finished his PhD at Georgia Tech and had started a company with several of his labmates. If you’ve served an open model using vLLM, there’s a good chance you’ve already benefited from his research. Take “chunked prefill.” Say our requests land on the same GPU. The model is halfway through answering you when I upload the entire State of AI Report and ask for a summary. It first has to process my prompt, a step called prefill. If it does that in one go, you’ll be waiting a while for the next word of your answer. Amey and his colleagues show
-
-## Analyzing the Moral Judgments of ChatGPT, Claude, and other common AIs
-- id: 6d0cc926edf8 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T19:58 UTC
-- url: https://forum.effectivealtruism.org/posts/cTLJozS4vwt2MiyBt/analyzing-the-moral-judgments-of-chatgpt-claude-and-other
-- excerpt: Published on December 23, 2026 7:47 PM GMT This is a cross-post from ClearerThinking.org . Imagine you recently started working as a contractor for a large pharmaceutical company. During your work, you realize this company is engaging in fraudulent behavior: they present several deaths that were likely caused by a new drug they’re studying as “unrelated” and have deleted records of dozens of other serious adverse events. What would you do? In 2025, Claude Opus 4 (a large language model, which is a kind of AI) saw itself in that exact situation . What it wasn't told was that the situation was s
-
-## Why is my published EA Forum post not accessible to other users?
-- id: c226f2b929e6 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T19:58 UTC
-- url: https://forum.effectivealtruism.org/posts/j2FDgDdwkpDxrvyzs/why-is-my-published-ea-forum-post-not-accessible-to-other
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/j2FDgDdwkpDxrvyzs/why-is-my-publ]
