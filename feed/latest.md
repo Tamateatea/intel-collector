@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-26 22:09 UTC. Items first seen in the last 72 hours, newest first: 35.
+Generated 2026-12-26 23:05 UTC. Items first seen in the last 72 hours, newest first: 35.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Apply to build grassroots support for the California AI safety bills!
+- id: 80f5aa68ba6c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T23:05 UTC
+- url: https://forum.effectivealtruism.org/posts/6Zn9gJp5sDpQGJsYs/apply-to-build-grassroots-support-for-the-california-ai
+- excerpt: Published on December 26, 2026 10:24 PM GMT Tl;dr: Californians who can spend 20-40hr/wk helping with outreach to civic groups are badly needed to help support the passage of the strongest AI safety legislation in the US. Apply here ! As you may have heard, the California state legislature has introduced two bills sponsored by the AI safety policy organizations SAIP and Encode . AB 1 , the ASSURE Act, would require embedded auditors, expand reporting requirements, provide for emergency orders in the case of safety risks, and more. SB 27 would pace the frontier by implementing a compute cap on 
 
 ## Tibet
 - id: 0f02f41fb634 · source: ChinaTalk · layer: Substack · published: 2026-12-26 · first seen: 2026-12-26T12:49 UTC
@@ -171,8 +176,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: a655013261b5 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T00:37 UTC
 - url: https://forum.effectivealtruism.org/posts/YmEzHEw4QXXkPFnHZ/clearing-the-table-what-alternative-proteins-in-europe-need
 - excerpt: Published on December 24, 2026 12:10 AM GMT Many of us are about to log off for the holidays. Before we do, we wanted to set up a ‘living room’ style discussion, similar to those which occur after big family dinners (when everyone remains seated as the chat proves so engaging) to explore issues around alternative proteins in Europe and identify ways to bring better proteins to more people’s plates. This post is made up of written answers from Jasmijn de Boo ( ProVeg International ), Alice Ravenscroft ( GFI Europe ), Pericle Raverta and Ravi Audichya ( Protein Diversification Academy ), and Tho
-
-## 🔮 The exponential gap in 2027
-- id: 4674a251d124 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-23 · first seen: 2026-12-23T22:45 UTC
-- url: https://www.exponentialview.co/p/the-exponential-gap-in-2027
-- excerpt: On the day that an AI system helped a mathematician prove the biggest conundrum in maths, the markets went down. Here’s why 2027 will be a showdown between technology, markets and politics: You can listen to this episode on Spotify and Apple Podcasts The talk, in full This is a lightly edited transcript of a spoken talk. We’ve kept Azeem’s conversational style, so some phrasing reads more like speech than prose. Paid Exponential View members get access to the full transcript. Subscribe now A key to understanding what we’re seeing today is a concept I introduced five years ago, called the expon
