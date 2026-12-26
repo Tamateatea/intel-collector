@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-26 02:28 UTC. Items first seen in the last 72 hours, newest first: 84.
+Generated 2026-12-26 03:24 UTC. Items first seen in the last 72 hours, newest first: 85.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## I Will Pay You Up To $100 To Read My EA Forum Post on AI Safety
+- id: 5e601ecbf6de · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T03:24 UTC
+- url: https://forum.effectivealtruism.org/posts/HG8dHsdGgWNjBdtMd/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai-1
+- excerpt: Published on December 26, 2026 2:51 AM GMT Why Am I Doing This? I posted a lengthy article I spent ~10 hours writing on Christmas Eve. Perhaps due to the dense nature and the holiday timing, the post received zero positive or negative engagement (no upvotes or downvotes, no comments), so it quickly slipped from the front page and I was unable to gain any information from posting it to inform my model of the world and people's opinions in the EA community. Unfortunately, today is Christmas Day, and that is not any better for engagement. I think my post's contents are very important for those co
 
 ## I Will Pay You Up To $100 To Read My EA Forum Post on AI
 - id: 8d1656678896 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T02:28 UTC
