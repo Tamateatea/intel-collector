@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-26 16:34 UTC. Items first seen in the last 72 hours, newest first: 47.
+Generated 2026-12-26 17:29 UTC. Items first seen in the last 72 hours, newest first: 40.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Tibet
@@ -201,38 +201,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: c1b80961f685 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-23 · first seen: 2026-12-23T19:03 UTC
 - url: https://forum.effectivealtruism.org/posts/HgmCzdZxJ4HxY9YCZ/people-who-care-about-their-work-are-at-higher-burnout-risk
 - excerpt: Published on December 23, 2026 1:12 PM GMT Crossposted from blog Many people believe that caring about your work helps sustain high workloads and protects from burnout. I don’t believe this is true: some people in meaningful jobs seem energized by them; others burn out quickly. Overall, I find caring deeply about one’s work will increase rather than decrease the risk of burnout. I end by recommending ways of decreasing burnout risk. Meaningful work has higher burnout rates In the general working population, the proportion of workers at risk or experiencing burnout is usually put in the mid-twe
-
-## Climate change is causing more clouds to form at night — amplifying global warming
-- id: e64dc3e3b48e · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T17:08 UTC
-- url: https://www.nature.com/articles/d41586-026-04180-y
-- excerpt: As the planet warms, high-altitude clouds in the tropics seem to be forming less often during the day and more often at night, reducing the amount of sunlight they reflect away from the planet. This shift represents a previously unrecognized climate feedback mechanism that could accelerate global warming, according to a study published in Nature Geoscience on 15 December1. “You warm the surface and then you get the change in this [night and day] cycle,” says Jakob Deutloff, a climate scientist at the University of Hamburg in Germany. Clouds have a big influence on Earth’s climate, both reflect
-
-## Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026
-- id: 09fbf4660bd7 · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T17:08 UTC
-- url: https://www.nature.com/articles/d41586-026-03924-0
-- excerpt: Download the Nature Podcast 23 December 2026 In this episode 00:40 ‘Holy grail’ of naked mole-rat research reveals how queens rule Nature Podcast: 15 July 2026 Research Article: Khallaf et al. 08:52 How your brain chemistry rewards hard work Nature Podcast: 28 January 2026 Research Article: Touponse et al. 20:56 How earthquakes and lightning help explain squeaky sneakers Nature Podcast: 25 February 2026 Research Article: Djellouli et al. YouTube: Why do shoes squeak on hard floors? 29:49 The biggest ‘Schrödinger’s cat’ yet — physicists put 7,000 atoms in superposition Nature Podcast: 21 Januar
-
-## An increasing number of papers are citing articles that don’t exist — and AI is to blame
-- id: de09486a6f89 · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T17:08 UTC
-- url: https://www.nature.com/articles/d41586-026-03957-5
-- excerpt: - NEWS AND VIEWS An increasing number of papers are citing articles that don’t exist — and AI is to blame A rise in the number of hallucinated citations reveals the widespread use of AI in scientific papers, and shows that journals and moderators can’t keep up. Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi: https://doi.org
-
-## Brain cells that insulate nerves can switch into a damaging state — and back again
-- id: ebeb85cf9fad · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T17:08 UTC
-- url: https://www.nature.com/articles/d41586-026-03943-x
-- excerpt: - RESEARCH BRIEFINGS Brain cells that insulate nerves can switch into a damaging state — and back again This is a summary of: Weigel, M. K. et al. FGF induces reversible oligodendrocyte disease states and myelin damage. Nature https://doi.org/10.1038/s41586-026-11415-5 (2026). Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi:
-
-## Poor outcomes in colon cancer when tissue and cell state change together
-- id: a3c593e6a14b · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T17:08 UTC
-- url: https://www.nature.com/articles/d41586-026-03863-w
-- excerpt: - RESEARCH BRIEFINGS Poor outcomes in colon cancer when tissue and cell state change together This is a summary of: Bertillot, F. et al. Heterogeneity co-evolves with architecture to determine colon cancer outcome. Nature https://doi.org/10.1038/s41586-026-11301-0 (2026). Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi: http
-
-## PubPeer to pay moderators as numbers of comments climb
-- id: 72098beef619 · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T17:08 UTC
-- url: https://www.nature.com/articles/d41586-026-04105-9
-- excerpt: The creators of PubPeer — a platform that enables researchers to comment publicly on papers after publication — have tripled the number of moderators on the site and say that they intend to start paying them. These moves are part of a series of changes to the platform that were initiated in November, amid growing concerns that the volume of comments was overwhelming moderators. The site has expanded rapidly in the past few years, growing from 200,000 cumulative comments in 2022, ten years after its launch, to more than 500,000 in 2026. The plan to pay moderators through the PubPeer Foundation 
-
-## An Evidence-Based Approach in Enhancing Laboratory Adherence to Biosafety Frameworks in Low-Resource Settings
-- id: 47a2fc0e5bc7 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-20 · first seen: 2026-12-23T17:08 UTC
-- url: https://europepmc.org/article/PMC/PMC13893575
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PMC/PMC13893575' For more information check: https:/]
