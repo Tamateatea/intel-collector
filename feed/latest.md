@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-26 13:45 UTC. Items first seen in the last 72 hours, newest first: 67.
+Generated 2026-12-26 14:41 UTC. Items first seen in the last 72 hours, newest first: 65.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Tibet
@@ -326,13 +326,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: f040ec1be491 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T15:16 UTC
 - url: https://www.effectivealtruism.org/opportunities/recJ3x4bBYBeQDn9Q
 - excerpt: AI safety & policy Junior (1-4 years) Full-time Routes to impact Skill-building & building career capital Direct/increased engagement with EA Description Provide hands-on IT support and office operations assistance, maintaining devices, accounts, access systems, and event logistics for a shared workspace. - Manage support tickets, troubleshooting hardware, software, accounts, and device setup - Administer Google Workspace, including user provisioning, groups, Drive policies, and troubleshooting - Maintain IT inventory, equipment upkeep, supplies, and onboarding/offboarding logistics - Support 
-
-## Toxic TDP-43 protein rewrites the Alzheimer’s script
-- id: 6259e9b71b52 · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T14:21 UTC
-- url: https://www.nature.com/articles/d41586-026-03858-7
-- excerpt: - NEWS AND VIEWS Toxic TDP-43 protein rewrites the Alzheimer’s script Toxic aggregates formed by two proteins, amyloid-β and tau, have been the dominant focus of research into Alzheimer’s disease for decades. Yet in around half of people with Alzheimer’s disease, a third protein, TDP-43, leaves the nuclei of brain cells and forms clumps in the cytoplasm1,2. Evidence that nuclear loss of TDP-43 drives disease is strong3, but whether the clumps themselves contribute to neurodegeneration is debated. Writing in Nature, van Zuiden et al.4 report that this abnormal distribution and aggregation of TD
-
-## BUDG/COM/2026/2464
-- id: 24cfcc79f77f · source: EU Careers jobs feed · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T14:21 UTC
-- url: https://eu-careers.europa.eu/jobs/legal-and-policy-officer-2_en
-- excerpt: Reference number: BUDG/COM/2026/2464 Application deadline: Institution: European Commission Location: Brussels, Belgium Domain: Budget and Finances, Law Contract type: Temporary staff Grade: AD 5 - AD 7 Unit: Unit D.1.001 EDES and relations with OLAF and EPPO Directorate-General or Department: Directorate General for BUDGET Vacancy Notice Single Application Form
