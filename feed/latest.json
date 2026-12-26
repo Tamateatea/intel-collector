@@ -911,27 +911,5 @@
   "first_seen": "2026-12-23T09:42:40.227210+00:00",
   "summary": "ControlAI London, UK · Today · AI safety & policy · Entry-level · Junior (1-4 years) · Full-time",
   "text_chars": 770
- },
- {
-  "id": "b4d50bfbfecf",
-  "source": "WHO news",
-  "layer": "Government",
-  "url": "https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis",
-  "title": "22 December 2026 Note for Media IPC South Sudan food insecurity and malnutrition analysis",
-  "published": "2026-12-22",
-  "first_seen": "2026-12-23T08:46:49.521054+00:00",
-  "summary": "",
-  "text_chars": 4243
- },
- {
-  "id": "10168f7d707e",
-  "source": "Nature news",
-  "layer": "News",
-  "url": "https://www.nature.com/articles/d41586-026-04157-x",
-  "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
-  "published": "2026-12-23",
-  "first_seen": "2026-12-23T08:46:49.521054+00:00",
-  "summary": "",
-  "text_chars": 4311
  }
 ]

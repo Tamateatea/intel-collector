@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-26 08:10 UTC. Items first seen in the last 72 hours, newest first: 85.
+Generated 2026-12-26 09:06 UTC. Items first seen in the last 72 hours, newest first: 83.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Dear EA - a small holiday wish from a rural farmer in eastern Uganda.
@@ -416,13 +416,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 32f0c3632253 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-23 · first seen: 2026-12-23T09:42 UTC
 - url: https://www.effectivealtruism.org/opportunities/recpAz0lkUB5oOcNG
 - excerpt: AI safety & policy Junior (1-4 years) Full-time Salary £40,000 - £60,000 a year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Operations generalist owning office management, HR admin, IT systems support, travel, and events for a fast-growing team. - Manage the London office, workspace provider, catering, and supplies - Support onboarding, offboarding, internal policies, and private healthcare administration - Manage company devices, software subscriptions, vendor relationships, and user access across tools - Plan company retreats
-
-## 22 December 2026 Note for Media IPC South Sudan food insecurity and malnutrition analysis
-- id: b4d50bfbfecf · source: WHO news · layer: Government · published: 2026-12-22 · first seen: 2026-12-23T08:46 UTC
-- url: https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis
-- excerpt: The Integrated Food Security Phase Classification (IPC), of which WHO is a member, released its latest acute food insecurity and malnutrition analysis for South Sudan, warning that famine is projected in parts of Jonglei and Upper Nile amid a rapid deterioration in food security and nutrition. Key highlights Famine (IPC Phase 5) is projected in Nyirol, Uror and Akobo West in Jonglei State by March 2027, while Akobo East faces a risk of famine. Displaced populations in Luakpiny/Nasir and Ulang (Upper Nile State) are also at risk of famine during April–July 2027. Nearly 7.3 million people (48% o
-
-## ‘Everybody could become a PI’: Google research chief on how AI is changing science
-- id: 10168f7d707e · source: Nature news · layer: News · published: 2026-12-23 · first seen: 2026-12-23T08:46 UTC
-- url: https://www.nature.com/articles/d41586-026-04157-x
-- excerpt: New York City In the past few months, artificial intelligence has upended conventional ways of doing science. In October, technology giant OpenAI in San Francisco, California, posted hundreds of mathematical proofs online, swamping the research community with results. On 17 December, a similar event occurred in biology, when AI firm Anthropic, also in San Francisco, released hundreds of AI-derived ‘conjectures’ — plausible biological mechanisms found by AI agents scanning public data sets — and called on human researchers to help verify the findings. ‘Almost all important scientific discoverie
