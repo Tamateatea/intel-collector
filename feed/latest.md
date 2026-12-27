@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-27 05:44 UTC. Items first seen in the last 72 hours, newest first: 32.
+Generated 2026-12-27 06:40 UTC. Items first seen in the last 72 hours, newest first: 31.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## AI Safety Poland End of 2026 Updates
@@ -156,8 +156,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 32197133f0c8 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T07:11 UTC
 - url: https://aisafetyconference.dk/
 - excerpt: Loader Please wait while your request is being verified...
-
-## AI Governance Taskforce: Spring 2027 (opens in new tab)
-- id: a7770cc00485 · source: aisafety.com training programmes · layer: Opportunity board · published: 2026-12-17 · first seen: 2026-12-24T06:14 UTC
-- url: https://www.arcadiaimpact.org/aigt
-- excerpt: training programme AI Governance Taskforce The AI Governance Taskforce (AIGT) is a governance policy research programme focussed on reducing catastrophic risk from frontier AI. 12 weeks 29 Mar – 18 Jun 2027 Remote, global Part time, 8h/week Applications for our Spring 2027 cohort are open. The deadline is Monday 25 January 2027. 61% of alumni work in AI safety 27 of 44 · as of Nov 2026 4 papers at the ICML 2026 Technical AI Governance workshop, including a best paper award We help experienced professionals transition into the field by building portfolio pieces remotely and part-time from anywh
