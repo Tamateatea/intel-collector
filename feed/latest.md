@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-27 16:07 UTC. Items first seen in the last 72 hours, newest first: 18.
+Generated 2026-12-27 17:03 UTC. Items first seen in the last 72 hours, newest first: 17.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Chicago Symposium on AI Alignment (opens in new tab)
@@ -86,8 +86,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 284c89bb3465 · source: WHO news · layer: Government · published: 2026-12-24 · first seen: 2026-12-24T20:25 UTC
 - url: https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus
 - excerpt: On 23 December 2026, WHO convened its Technical Advisory Group on Virus Evolution (TAG-VE) to review the latest scientific evidence following the recent detection of three laboratory-confirmed human cases of Middle East respiratory syndrome (MERS), caused by MERS-Coronavirus (MERS-CoV), in Urumqi, Xinjiang, China. The WHO TAG-VE is an independent group of experts that periodically evaluates the evolution of priority viruses with epidemic and pandemic potential and assesses whether specific mutations or combinations of mutations affect viral characteristics that are relevant to public health. T
-
-## Cybersecurity checklist for normal people
-- id: 6eb371ad6719 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T16:35 UTC
-- url: https://forum.effectivealtruism.org/posts/eeqBG7sbzXFdkodgi/cybersecurity-checklist-for-normal-people-1
-- excerpt: Published on December 24, 2026 4:19 PM GMT Hacking is getting worse and will keep getting worse; here are some useful things to do. How much to trust this: I'm not a cybersecurity expert. I've spent the last few months reading a lot about this while doing security at work. This hasn't been reviewed by a security professional. (I'll update it when it has.) I work at CEA, but I'm writing this in a personal capacity; this is not CEA guidance. Ideally, a security expert would have written this for the Forum, but nobody has yet, as far as I could find. So: What's the quickest way to get the correct
