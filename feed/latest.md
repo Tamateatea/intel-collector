@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-27 17:03 UTC. Items first seen in the last 72 hours, newest first: 17.
+Generated 2026-12-27 17:59 UTC. Items first seen in the last 72 hours, newest first: 18.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Unilateral Pause/Slowdown Is Fine, Actually
+- id: 23a5fa0e82cb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T17:59 UTC
+- url: https://forum.effectivealtruism.org/posts/9aDM8GAZbzCSHruyG/unilateral-pause-slowdown-is-fine-actually
+- excerpt: Published on December 27, 2026 4:24 PM GMT A billion years ago in March of this year, Scott Alexander wrote a post called Every Debate On Pausing AI : SUPPORTER: America needs to start talking to China to come up with a bilateral agreement to pause AI. The agreement would need to be transparent, mutually enforceable, and… OPPONENT: We can’t unilaterally pause AI! China would destroy us! SUPPORTER: As I said, we need to start negotiating a bilateral agreement so that both sides will… OPPONENT: You fool! Don’t you know that while we unilaterally pause AI, China will be racing ahead and using the
 
 ## Chicago Symposium on AI Alignment (opens in new tab)
 - id: e3a8fee020e0 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-27T14:14 UTC
