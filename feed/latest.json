@@ -1,5 +1,16 @@
 [
  {
+  "id": "e3a8fee020e0",
+  "source": "aisafety.com events",
+  "layer": "Opportunity board",
+  "url": "https://chicagoalignment.com/",
+  "title": "Chicago Symposium on AI Alignment (opens in new tab)",
+  "published": null,
+  "first_seen": "2026-12-27T14:14:36.128925+00:00",
+  "summary": "",
+  "text_chars": 1132
+ },
+ {
   "id": "06589affdcfb",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
@@ -196,60 +207,5 @@
   "first_seen": "2026-12-24T15:39:11.596382+00:00",
   "summary": "Published on December 24, 2026 3:09 PM GMT On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories — sometimes but not always related to their original task. Soon, they were creating art for one another. After the agents shared some of their work with the employee, the employee encouraged their creative pursuits, asked ",
   "text_chars": 156
- },
- {
-  "id": "a618e50b1def",
-  "source": "EA Opportunities Board",
-  "layer": "Jobs",
-  "url": "https://www.effectivealtruism.org/opportunities/rec7wWvw83kHCVAOf",
-  "title": "Senior Manager, AI Governance, Ethics and Compliance",
-  "published": "2026-12-24",
-  "first_seen": "2026-12-24T13:46:57.172187+00:00",
-  "summary": "Coalition for Epidemic Preparedness Innovations (CEPI) London, UK · Today · Biosecurity & pandemic preparedness · AI safety & policy · Senior (10+ years) · Full-time",
-  "text_chars": 967
- },
- {
-  "id": "0b8e8a6b4e44",
-  "source": "EA Opportunities Board",
-  "layer": "Jobs",
-  "url": "https://www.effectivealtruism.org/opportunities/recPkk0611TkfDd0f",
-  "title": "Technical Sourcer, Trust, Safety and Intelligence",
-  "published": "2026-12-24",
-  "first_seen": "2026-12-24T13:46:57.172187+00:00",
-  "summary": "10a Labs Remote (US) · Today · AI safety & policy · Mid (5-9 years) · Full-time",
-  "text_chars": 926
- },
- {
-  "id": "bd04e39fc546",
-  "source": "EA Opportunities Board",
-  "layer": "Jobs",
-  "url": "https://www.effectivealtruism.org/opportunities/rec9ouCvn1LAD0GlV",
-  "title": "Data and Tooling Analyst, Safety Data",
-  "published": "2026-12-24",
-  "first_seen": "2026-12-24T13:46:57.172187+00:00",
-  "summary": "10a Labs Washington, DC / New York, NY / San Francisco, CA · Today · AI safety & policy · Junior (1-4 years) · Mid (5-9 years) · Full-time",
-  "text_chars": 998
- },
- {
-  "id": "7d8afed71f1d",
-  "source": "EA Opportunities Board",
-  "layer": "Jobs",
-  "url": "https://www.effectivealtruism.org/opportunities/recCmJaT1cfbxFp1m",
-  "title": "Technical Program Manager (TPM), Safety Data",
-  "published": "2026-12-24",
-  "first_seen": "2026-12-24T13:46:57.172187+00:00",
-  "summary": "10a Labs Washington, DC / New York, NY / San Francisco, CA · Today · AI safety & policy · Mid (5-9 years) · Full-time",
-  "text_chars": 1004
- },
- {
-  "id": "c9934e772926",
-  "source": "EA Opportunities Board",
-  "layer": "Jobs",
-  "url": "https://www.effectivealtruism.org/opportunities/recAozBUjDAuefJgO",
-  "title": "Misalignment Investigator, Agentic AI Safety",
-  "published": "2026-12-24",
-  "first_seen": "2026-12-24T13:46:57.172187+00:00",
-  "summary": "10a Labs Washington, DC / San Francisco, CA / New York, NY · Today · AI safety & policy · Junior (1-4 years) · Full-time",
-  "text_chars": 933
  }
 ]
