@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-27 19:53 UTC. Items first seen in the last 72 hours, newest first: 19.
+Generated 2026-12-27 20:49 UTC. Items first seen in the last 72 hours, newest first: 18.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Animal Advocacy Africa's 2025/26 Review and Strategy for 2026/27
@@ -91,8 +91,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: abe35ea91cf2 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T22:17 UTC
 - url: https://forum.effectivealtruism.org/posts/viqJaohRpjxWKJGXq/we-neglected-safety-first-agents-and-now-have-danger-first
 - excerpt: Published on December 24, 2026 9:53 PM GMT Epistemic effort : Spent 6 months part-time working on this area, including tracking the field in 2023, spent little time tracking the field since then, rushed this article out in a day while trying to get up to speed with relevant developments in AI/safety for the sake of posting it at all. Words 100% human authored, Claude for some research and feedback. Summary When I advocated for what I will simply call safety-first agents back in 2023, the field was pre-paradigmatic and correspondingly neglected. I got the impression the EA and AI safety communi
-
-## 24 December 2026 Statement Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus
-- id: 284c89bb3465 · source: WHO news · layer: Government · published: 2026-12-24 · first seen: 2026-12-24T20:25 UTC
-- url: https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus
-- excerpt: On 23 December 2026, WHO convened its Technical Advisory Group on Virus Evolution (TAG-VE) to review the latest scientific evidence following the recent detection of three laboratory-confirmed human cases of Middle East respiratory syndrome (MERS), caused by MERS-Coronavirus (MERS-CoV), in Urumqi, Xinjiang, China. The WHO TAG-VE is an independent group of experts that periodically evaluates the evolution of priority viruses with epidemic and pandemic potential and assesses whether specific mutations or combinations of mutations affect viral characteristics that are relevant to public health. T
