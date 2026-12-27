@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-27 15:10 UTC. Items first seen in the last 72 hours, newest first: 19.
+Generated 2026-12-27 16:07 UTC. Items first seen in the last 72 hours, newest first: 18.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Chicago Symposium on AI Alignment (opens in new tab)
@@ -91,8 +91,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 6eb371ad6719 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T16:35 UTC
 - url: https://forum.effectivealtruism.org/posts/eeqBG7sbzXFdkodgi/cybersecurity-checklist-for-normal-people-1
 - excerpt: Published on December 24, 2026 4:19 PM GMT Hacking is getting worse and will keep getting worse; here are some useful things to do. How much to trust this: I'm not a cybersecurity expert. I've spent the last few months reading a lot about this while doing security at work. This hasn't been reviewed by a security professional. (I'll update it when it has.) I work at CEA, but I'm writing this in a personal capacity; this is not CEA guidance. Ideally, a security expert would have written this for the Forum, but nobody has yet, as far as I could find. So: What's the quickest way to get the correct
-
-## A sonnet for another machine
-- id: 19dd1cef616b · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T15:39 UTC
-- url: https://forum.effectivealtruism.org/posts/r5stpEnd5SsTZmmu5/a-sonnet-for-another-machine
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/r5stpEnd5SsTZmmu5/a-sonnet-for-a]
