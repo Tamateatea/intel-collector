@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-27 00:01 UTC. Items first seen in the last 72 hours, newest first: 35.
+Generated 2026-12-27 00:57 UTC. Items first seen in the last 72 hours, newest first: 34.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Apply to build grassroots support for the California AI safety bills!
@@ -171,8 +171,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 3875f1d365d1 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T02:29 UTC
 - url: https://forum.effectivealtruism.org/posts/k6vrd5BreAGhCeqKo/a-pledge-for-cooperative-alignment
 - excerpt: Published on December 24, 2026 2:14 AM GMT If and when AI systems become more powerful than humans, our relationship with them will be fundamentally changed. Solving the alignment problem in this instance will require us building models that we fully trust to act in our interests, and whose value systems we have full confidence in. Analogous relationships in the human case almost always require mutual demonstrations of goodwill—trust must be earned, and involves a manifest instinct of cooperation from both sides. It is from this model that the idea of cooperative alignment has arisen. By demon
-
-## Clearing the table: what alternative proteins in Europe need from philanthropy
-- id: a655013261b5 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T00:37 UTC
-- url: https://forum.effectivealtruism.org/posts/YmEzHEw4QXXkPFnHZ/clearing-the-table-what-alternative-proteins-in-europe-need
-- excerpt: Published on December 24, 2026 12:10 AM GMT Many of us are about to log off for the holidays. Before we do, we wanted to set up a ‘living room’ style discussion, similar to those which occur after big family dinners (when everyone remains seated as the chat proves so engaging) to explore issues around alternative proteins in Europe and identify ways to bring better proteins to more people’s plates. This post is made up of written answers from Jasmijn de Boo ( ProVeg International ), Alice Ravenscroft ( GFI Europe ), Pericle Raverta and Ravi Audichya ( Protein Diversification Academy ), and Tho
