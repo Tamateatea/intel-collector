@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-27 17:59 UTC. Items first seen in the last 72 hours, newest first: 18.
+Generated 2026-12-27 18:57 UTC. Items first seen in the last 72 hours, newest first: 19.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Animal Advocacy Africa's 2025/26 Review and Strategy for 2026/27
+- id: f06999b130b5 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T18:57 UTC
+- url: https://forum.effectivealtruism.org/posts/eps45KGFt4ZWf8pfr/animal-advocacy-africa-s-2025-26-review-and-strategy-for
+- excerpt: Published on December 27, 2026 6:53 PM GMT This review covers our 2025/26 fiscal year, October 2025 to September 2026. It's our first full year on the new model we described in last year's review , so a lot of what follows is about what we learned from testing new programmes. At the end, we summarise our plans for 2026/27. Our full strategy for 2026/27 is now public as well. As always, the main point of this review is accountability and learning. We're trying to be honest about what worked and what didn't, and we'd really appreciate your feedback (see the end of this post ). We used Claude to 
 
 ## Unilateral Pause/Slowdown Is Fine, Actually
 - id: 23a5fa0e82cb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T17:59 UTC
