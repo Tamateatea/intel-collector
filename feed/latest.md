@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-27 08:34 UTC. Items first seen in the last 72 hours, newest first: 29.
+Generated 2026-12-27 09:31 UTC. Items first seen in the last 72 hours, newest first: 28.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## p(Doom) Is Silly
+- id: 06589affdcfb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T09:31 UTC
+- url: https://forum.effectivealtruism.org/posts/Cr4hJKSdW92ZLv9c2/p-doom-is-silly
+- excerpt: Published on December 27, 2026 8:56 AM GMT [Subtitle.] Separating AI Safety from Science Fiction This is a crosspost for p(Doom) Is Stupid by Ted Nordhaus and Alex Trembath, which was published in The Ecomodernist on 18 November 2026. The development of broadly applicable large language models by frontier artificial intelligence companies has sparked a recursive debate about safety and existential risk that does not appear to be making us any smarter. Recent months have brought breathless new reports of agents behaving in unexpected and frightening ways, followed in short order by “debunkings”
 
 ## I do not consent
 - id: 3624252bc80d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T08:34 UTC
@@ -136,13 +141,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 540ea5d51a89 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-24 · first seen: 2026-12-24T12:51 UTC
 - url: https://www.effectivealtruism.org/opportunities/rec6fXTMfA8etpUfE
 - excerpt: Research Lead, AI Policy, Center on AI, Security, and Technology RANDWashington, DC preferred / San Francisco, CA / Santa Monica, CA / Pittsburgh, PA / Boston, MA / Remote (US) AI safety & policy Senior (10+ years) Full-time AI safety & policy Senior (10+ years) Full-time Deadline 2027-01-29 Salary $180,800 - $319,563 Routes to impact Direct high impact on an important cause Description Lead CAST’s AI policy portfolio, turning technical AI research into actionable recommendations for government and industry decision-makers. - Set research priorities across AI policy areas including governance,
-
-## SAFL AI Research Symposium 2027 (opens in new tab)
-- id: ba23e94fe0bc · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T09:03 UTC
-- url: https://luma.com/8qj4cthz
-- excerpt: SAFL AI Research Symposium 2027 Join us for a day of engaging deeply with the current trends and the future of AI. We will have talks, Q&As, presentations, and network sessions for the whole day. Date: Jan 16th, 2027, 10 am onwards. Venue: Secure AI Hub, Bengaluru (Location shared upon approval). Tentative day schedule 10:00-11:00 - Registration + tea/coffee + networking 11:00-12:00 - Talks session 1 (including Q&As) 12:00-13:00 - Lunch + networking 13:00-14:00 - Talks session 2 (including Q&As) 14:00-15:00 - Open discussion + networking Admission is free of cost. Spots are limited and subject
-
-## Olle Haggstrom: AI Professor on Advocacy & the Way Forward (opens in new tab)
-- id: b79df37e94b5 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T09:03 UTC
-- url: https://luma.com/8ee57pyu
-- excerpt: Olle Haggstrom: AI Professor On Advocacy & The way forward Olle Haggstrom : From (AI)Research To Advocacy Why Olle, long time researcher and professor of mathematics at Chalmers, feels now is the time to act and support pausing AI. A question that Olle Haggstrom is concerned about is: "If we want to prevent AI catastrophe, how much time do we have?". This talk is within THE WAY FORWARD talk series by Director, Naureen Nayyar of AI Safety Sweden. As AI Safety Sweden optimizes to promote AI safety research as well as take on creating our own AI safety & cybersecurity collaborations, what advice 
