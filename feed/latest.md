@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-27 06:40 UTC. Items first seen in the last 72 hours, newest first: 31.
+Generated 2026-12-27 07:37 UTC. Items first seen in the last 72 hours, newest first: 31.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## 🔮 The reads that shaped our 2026
+- id: 22646ee67d9d · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-27 · first seen: 2026-12-27T07:37 UTC
+- url: https://www.exponentialview.co/p/key-reads-2026
+- excerpt: The team and I have picked our key reads from the 160 we have covered in our Sunday wondermissives this year. Three themes emerge from our choices. The first is the nature of superintelligence. The second is the adolescence of the technology and of the labs themselves. And the third is the cost of having such abundant intelligence to us as individuals and as a society. Here they are, plus ten other essays we loved but couldn’t categorize. Many are by people who write on Substack (thanks, , Sethi and !). Subscribe now Three ways to unlock science Before we get into our three themes, here’s my l
 
 ## AI Safety Poland End of 2026 Updates
 - id: 138ebc329e0a · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-27T02:51 UTC
@@ -151,8 +156,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 9a44906ed681 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T08:07 UTC
 - url: https://luma.com/ebjjfr6h
 - excerpt: Lunch talk: Hugo Save presents Eight Ways AI Could Lead to Existential Catastrophe Lunch talk at Ω Labs: lunch from 12:30, then Hugo Save (Existential Risk Observatory) presents online at 12:45. Join us in person or online. The talk presents Existential Risk Scenarios from AI: A Systematic Review. The review identified 95 existential risk scenarios across 58 sources. It grouped them into eight scenario families within three broad pathways: influence passing to AI, power concentrating in a narrow human group, and AI amplifying human destructive capability. Hugo will walk through the method and 
-
-## Danish AI Safety Conference 2027 (opens in new tab)
-- id: 32197133f0c8 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T07:11 UTC
-- url: https://aisafetyconference.dk/
-- excerpt: Loader Please wait while your request is being verified...

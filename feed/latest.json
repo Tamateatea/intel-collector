@@ -1,5 +1,16 @@
 [
  {
+  "id": "22646ee67d9d",
+  "source": "Exponential View (Azeem Azhar)",
+  "layer": "Substack",
+  "url": "https://www.exponentialview.co/p/key-reads-2026",
+  "title": "🔮 The reads that shaped our 2026",
+  "published": "2026-12-27",
+  "first_seen": "2026-12-27T07:37:54.781156+00:00",
+  "summary": "The team and I have picked our key reads from the 160 we have covered in our Sunday wondermissives this year. Three themes emerge from our choices. The first is the nature of superintelligence. The second is the adolescence of the technology and of the labs themselves. And the third is the cost of having such abundant intelligence to us as individuals and as a society. Here they are, plus ten other essays we loved but couldn’t categorize. Many are by people who write on Substack (thanks, , Sethi and !). Subscribe now Three ways to unlock science Before we get into our three themes, here’s my l",
+  "text_chars": 4963
+ },
+ {
   "id": "138ebc329e0a",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
@@ -328,16 +339,5 @@
   "first_seen": "2026-12-24T08:07:21.724072+00:00",
   "summary": "",
   "text_chars": 1695
- },
- {
-  "id": "32197133f0c8",
-  "source": "aisafety.com events",
-  "layer": "Opportunity board",
-  "url": "https://aisafetyconference.dk/",
-  "title": "Danish AI Safety Conference 2027 (opens in new tab)",
-  "published": null,
-  "first_seen": "2026-12-24T07:11:01.075392+00:00",
-  "summary": "",
-  "text_chars": 58
  }
 ]
