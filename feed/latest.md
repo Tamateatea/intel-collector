@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-27 07:37 UTC. Items first seen in the last 72 hours, newest first: 31.
+Generated 2026-12-27 08:34 UTC. Items first seen in the last 72 hours, newest first: 29.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## I do not consent
+- id: 3624252bc80d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T08:34 UTC
+- url: https://forum.effectivealtruism.org/posts/GKjGAepLjvWMv8TfK/i-do-not-consent
+- excerpt: Published on December 27, 2026 8:33 AM GMT Crossposted from LessWrong Suppose a patient in a hospital is diagnosed with a severe form of cancer. The doctors estimate the odds of them dying within a year as 20%. There's a somewhat risky operation to remove the cancer completely that has a 10% chance of going wrong, killing the patient in the process. The doctors decide that this is worth the risk, especially since the 10% are more of a theoretical value; no patient so far has died in a similiar operation. Since the patient has expressed fear of surgery before, the doctors expect them to decline
 
 ## 🔮 The reads that shaped our 2026
 - id: 22646ee67d9d · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-27 · first seen: 2026-12-27T07:37 UTC
@@ -141,18 +146,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: b79df37e94b5 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T09:03 UTC
 - url: https://luma.com/8ee57pyu
 - excerpt: Olle Haggstrom: AI Professor On Advocacy & The way forward Olle Haggstrom : From (AI)Research To Advocacy Why Olle, long time researcher and professor of mathematics at Chalmers, feels now is the time to act and support pausing AI. A question that Olle Haggstrom is concerned about is: "If we want to prevent AI catastrophe, how much time do we have?". This talk is within THE WAY FORWARD talk series by Director, Naureen Nayyar of AI Safety Sweden. As AI Safety Sweden optimizes to promote AI safety research as well as take on creating our own AI safety & cybersecurity collaborations, what advice 
-
-## PauseAI Leeds – Intro Event (opens in new tab)
-- id: ec9a1442f186 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T08:07 UTC
-- url: https://luma.com/37s6mwv8
-- excerpt: PauseAI Leeds - Intro Event Hosted by Hamza Sajid About Event For anyone interested in AI safety. Learn about the risks from advanced AI, and take your first action to mitigating it with a targeted letter writing session. All experience levels welcome.
-
-## Superintelligent AI and Loss of Control (opens in new tab)
-- id: b9b635eafa26 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T08:07 UTC
-- url: https://luma.com/aisap-w8mm
-- excerpt: Superintelligent AI and Loss of Control A free, public workshop—no technical background needed What would it actually mean for machines to become smarter than humans—not just at chess or writing, but at everything? For decades, scientists and researchers have debated the idea of Superintelligent AI: systems that could outperform humans across nearly all cognitive tasks. What once sounded like distant science fiction is now increasingly discussed as a real possibility within our lifetimes. This workshop is a guided, interactive introduction to the idea of superintelligence and the problem of lo
-
-## Eight Ways AI Could Lead to Existential Catastrophe (opens in new tab)
-- id: 9a44906ed681 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-24T08:07 UTC
-- url: https://luma.com/ebjjfr6h
-- excerpt: Lunch talk: Hugo Save presents Eight Ways AI Could Lead to Existential Catastrophe Lunch talk at Ω Labs: lunch from 12:30, then Hugo Save (Existential Risk Observatory) presents online at 12:45. Join us in person or online. The talk presents Existential Risk Scenarios from AI: A Systematic Review. The review identified 95 existential risk scenarios across 58 sources. It grouped them into eight scenario families within three broad pathways: influence passing to AI, power concentrating in a narrow human group, and AI amplifying human destructive capability. Hugo will walk through the method and 

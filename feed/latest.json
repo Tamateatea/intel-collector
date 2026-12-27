@@ -1,5 +1,16 @@
 [
  {
+  "id": "3624252bc80d",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/GKjGAepLjvWMv8TfK/i-do-not-consent",
+  "title": "I do not consent",
+  "published": "2026-12-27",
+  "first_seen": "2026-12-27T08:34:58.432398+00:00",
+  "summary": "Published on December 27, 2026 8:33 AM GMT Crossposted from LessWrong Suppose  a patient in a hospital is diagnosed with a severe form of cancer. The doctors estimate the odds of them dying within a year as 20%. There's a somewhat risky operation to remove the cancer completely that has a 10% chance of going wrong, killing the patient in the process. The doctors decide that this is worth the risk, especially since the 10% are more of a theoretical value; no patient so far has died in a similiar operation. Since the patient has expressed fear of surgery before, the doctors expect them to declin",
+  "text_chars": 6163
+ },
+ {
   "id": "22646ee67d9d",
   "source": "Exponential View (Azeem Azhar)",
   "layer": "Substack",
@@ -306,38 +317,5 @@
   "first_seen": "2026-12-24T09:03:06.034555+00:00",
   "summary": "",
   "text_chars": 1032
- },
- {
-  "id": "ec9a1442f186",
-  "source": "aisafety.com events",
-  "layer": "Opportunity board",
-  "url": "https://luma.com/37s6mwv8",
-  "title": "PauseAI Leeds – Intro Event (opens in new tab)",
-  "published": null,
-  "first_seen": "2026-12-24T08:07:21.724072+00:00",
-  "summary": "",
-  "text_chars": 252
- },
- {
-  "id": "b9b635eafa26",
-  "source": "aisafety.com events",
-  "layer": "Opportunity board",
-  "url": "https://luma.com/aisap-w8mm",
-  "title": "Superintelligent AI and Loss of Control (opens in new tab)",
-  "published": null,
-  "first_seen": "2026-12-24T08:07:21.724072+00:00",
-  "summary": "",
-  "text_chars": 2158
- },
- {
-  "id": "9a44906ed681",
-  "source": "aisafety.com events",
-  "layer": "Opportunity board",
-  "url": "https://luma.com/ebjjfr6h",
-  "title": "Eight Ways AI Could Lead to Existential Catastrophe (opens in new tab)",
-  "published": null,
-  "first_seen": "2026-12-24T08:07:21.724072+00:00",
-  "summary": "",
-  "text_chars": 1695
  }
 ]
