@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-27 21:45 UTC. Items first seen in the last 72 hours, newest first: 18.
+Generated 2026-12-27 22:41 UTC. Items first seen in the last 72 hours, newest first: 17.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Animal Advocacy Africa's 2025/26 Review and Strategy for 2026/27
@@ -86,8 +86,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: c095721ca29b · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-25T00:09 UTC
 - url: https://forum.effectivealtruism.org/posts/yrvXGgNtpD5m6v4jp/non-political-ai-safety-donation-recommendations
 - excerpt: Published on December 24, 2026 11:30 PM GMT Summary: In an earlier LessWrong post , I recommended political donations to some (but not all) U.S. AI safety donors. This post is for anyone who don't want to make political donations, whether that's because you're not a U.S. citizens/permanent resident, have a sensitive job, or are concerned about privacy. The post details my non-political donation recommendations, with a focus on donors who don't work at frontier AI companies. Note: I advise donors on political and 501(c)(4) giving. I think this post more or less reflects a consensus view of the 
-
-## We Neglected "Safety-First" Agents and Now Have "Danger-First" Agent Swarms
-- id: abe35ea91cf2 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T22:17 UTC
-- url: https://forum.effectivealtruism.org/posts/viqJaohRpjxWKJGXq/we-neglected-safety-first-agents-and-now-have-danger-first
-- excerpt: Published on December 24, 2026 9:53 PM GMT Epistemic effort : Spent 6 months part-time working on this area, including tracking the field in 2023, spent little time tracking the field since then, rushed this article out in a day while trying to get up to speed with relevant developments in AI/safety for the sake of posting it at all. Words 100% human authored, Claude for some research and feedback. Summary When I advocated for what I will simply call safety-first agents back in 2023, the field was pre-paradigmatic and correspondingly neglected. I got the impression the EA and AI safety communi
