@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-27 02:51 UTC. Items first seen in the last 72 hours, newest first: 34.
+Generated 2026-12-27 03:48 UTC. Items first seen in the last 72 hours, newest first: 33.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## AI Safety Poland End of 2026 Updates
@@ -166,8 +166,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: fd128e809735 · source: Africa CDC news · layer: Government · published: 2026-12-24 · first seen: 2026-12-24T05:17 UTC
 - url: https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response
 - excerpt: Addis Ababa, Ethiopia, 23 December 2026 – Kenya has brought its Bundibugyo Ebola virus disease (BVD) outbreak to an end, with the Africa Centres for Disease Control and Prevention (Africa CDC) commending the country’s efforts to interrupt transmission, contain the outbreak to nine confirmed cases and prevent its wider spread. The official declaration follows a 42-day observation period with no new confirmed cases. The outbreak, which began with an imported case, resulted in eight additional infections among contacts, including four healthcare workers. Seven patients recovered, and two died, re
-
-## Post-hoc detection of AI-generated proteins from sequence alone
-- id: f4c4f12f2b8e · source: arXiv biosecurity papers · layer: Paper feed · published: 2026-12-23 · first seen: 2026-12-24T03:25 UTC
-- url: https://arxiv.org/abs/2612.38435v1
-- excerpt: Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concerns of this technology for bypassing biosecurity screening become increasingly relevant. These concerns motivate methods for assessing the provenance of protein sequences. Statistical watermarking, the main approach to provenance, requires cooperation during development of the generator model and is ineffective against the widespread open source ecosystem of design tools. Therefore, we present ALIBI, a post-hoc screening ense
