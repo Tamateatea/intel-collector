@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-27 01:54 UTC. Items first seen in the last 72 hours, newest first: 34.
+Generated 2026-12-27 02:51 UTC. Items first seen in the last 72 hours, newest first: 34.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## AI Safety Poland End of 2026 Updates
+- id: 138ebc329e0a · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-27T02:51 UTC
+- url: https://forum.effectivealtruism.org/posts/EMd2XBmkTF6ecKAhk/ai-safety-poland-end-of-2026-updates
+- excerpt: Published on December 26, 2026 4:36 PM GMT This is a crosspost for https://aisafetyorgpl.substack.com/p/ai-safety-poland-end-of-2026-updates Our last update went out in April and back then we were a group of volunteers fiscally sponsored by EA Poland, with a half-time unpaid ED and a $4,800 BlueDot grant for meetups. In the months since, we became a foundation, got our first general-support grant and watched quite a few people from our community land fellowships and roles. But we’re proudest of Warsaw AI Safety Day 🥹 It was the first time so many of us were in one place, and 12 months earlier 
 
 ## Apply to build grassroots support for the California AI safety bills!
 - id: 80f5aa68ba6c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T23:05 UTC
@@ -166,8 +171,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: f4c4f12f2b8e · source: arXiv biosecurity papers · layer: Paper feed · published: 2026-12-23 · first seen: 2026-12-24T03:25 UTC
 - url: https://arxiv.org/abs/2612.38435v1
 - excerpt: Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concerns of this technology for bypassing biosecurity screening become increasingly relevant. These concerns motivate methods for assessing the provenance of protein sequences. Statistical watermarking, the main approach to provenance, requires cooperation during development of the generator model and is ineffective against the widespread open source ecosystem of design tools. Therefore, we present ALIBI, a post-hoc screening ense
-
-## A Pledge for Cooperative Alignment
-- id: 3875f1d365d1 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-24T02:29 UTC
-- url: https://forum.effectivealtruism.org/posts/k6vrd5BreAGhCeqKo/a-pledge-for-cooperative-alignment
-- excerpt: Published on December 24, 2026 2:14 AM GMT If and when AI systems become more powerful than humans, our relationship with them will be fundamentally changed. Solving the alignment problem in this instance will require us building models that we fully trust to act in our interests, and whose value systems we have full confidence in. Analogous relationships in the human case almost always require mutual demonstrations of goodwill—trust must be earned, and involves a manifest instinct of cooperation from both sides. It is from this model that the idea of cooperative alignment has arisen. By demon
