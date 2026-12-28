@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-28 11:10 UTC. Items first seen in the last 72 hours, newest first: 20.
+Generated 2026-12-28 12:07 UTC. Items first seen in the last 72 hours, newest first: 21.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## 🔮 Solar after sunset
+- id: 648a7f832020 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-28 · first seen: 2026-12-28T12:07 UTC
+- url: https://www.exponentialview.co/p/solar-after-sunset
+- excerpt: This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. Earlier this year, we published an essay and an accompanying model explaining how solar’s learning curve creates a self-reinforcing loop, where every cost reduction opens a new market, and every new market funds the next
 
 ## 17 December 2026 Departmental update WHO launches new playbook on using behavioural insights to enhance social media health campaigns
 - id: 7cdf201d3305 · source: WHO news · layer: Government · published: 2026-12-17 · first seen: 2026-12-28T11:10 UTC
