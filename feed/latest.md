@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-28 15:57 UTC. Items first seen in the last 72 hours, newest first: 23.
+Generated 2026-12-28 16:54 UTC. Items first seen in the last 72 hours, newest first: 25.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## A research community under pressure: the Bletchley Park parallel
+- id: 4fb1f7853c9d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T16:54 UTC
+- url: https://forum.effectivealtruism.org/posts/fTT2b7ifkRnddezbu/a-research-community-under-pressure-the-bletchley-park
+- excerpt: Published on December 28, 2026 4:45 PM GMT Written in a personal capacity, cross-posted from Otherwise . I’ve been thinking about what can help the AI safety field do their best work during intense and stressful times. I dug into a research community that seems parallel to me: the UK’s codebreaking effort at Bletchley Park during WWII. It’s best known as the place where Alan Turing and others developed early computers, in order to crack German codes. I found some motivation and comfort in looking to these people who worked hard during a dangerous and frightening time. Unless otherwise cited, m
+
+## 52 Fun Facts We Learned Making ChinaTalk in 2026
+- id: cc917f43904e · source: ChinaTalk · layer: Substack · published: 2026-12-28 · first seen: 2026-12-28T16:54 UTC
+- url: https://www.chinatalk.media/p/52-fun-facts-we-learned-making-chinatalk
+- excerpt: Every ChinaTalk interview begins with an introduction of our guest, usually someone with a fairly intimidating set of credentials. In keeping with tradition: To wrap up 2026, we have ChinaTalk editor Phoebe Chow, a mom who works on transcripts whenever she’s not doing laundry or pestering her children to practice piano. She has a PhD in International His…
 
 ## EA Dublin is launching and looking for volunteers!
 - id: 1e61f5b1574b · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T14:03 UTC
