@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-28 00:34 UTC. Items first seen in the last 72 hours, newest first: 16.
+Generated 2026-12-28 01:33 UTC. Items first seen in the last 72 hours, newest first: 16.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Animal Advocacy Africa's 2025/26 Review and Strategy for 2026/27
