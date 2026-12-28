@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-28 06:20 UTC. Items first seen in the last 72 hours, newest first: 16.
+Generated 2026-12-28 07:25 UTC. Items first seen in the last 72 hours, newest first: 17.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## AI safety needs a political advocacy pipeline
+- id: c94030c88ada · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T07:25 UTC
+- url: https://forum.effectivealtruism.org/posts/8B7ZhFNnWMZkPprfu/ai-safety-needs-a-political-advocacy-pipeline
+- excerpt: Published on December 28, 2026 7:16 AM GMT Government action is a priority for AI safety, we need more people who are good at getting governments to do things (good at advocacy) and we therefore need to develop the talent infrastructure to upskill and get more people working on political advocacy as well as draw in experienced professionals. Government action on AI safety is important & there’s work to be done The AI safety community is increasingly worried about short timelines and how close we may be to recursive self improvement. We can’t rely on the labs to slow themselves down - either no
 
 ## Europe’s China hawks soften just as Brussels gets tough
 - id: 2b472b69a4c6 · source: POLITICO Europe health care · layer: News · published: 2026-12-15 · first seen: 2026-12-28T04:26 UTC
