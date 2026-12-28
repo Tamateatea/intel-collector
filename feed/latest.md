@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-28 09:17 UTC. Items first seen in the last 72 hours, newest first: 17.
+Generated 2026-12-28 10:13 UTC. Items first seen in the last 72 hours, newest first: 17.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## AI safety needs a political advocacy pipeline
