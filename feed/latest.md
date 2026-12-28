@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-28 19:43 UTC. Items first seen in the last 72 hours, newest first: 27.
+Generated 2026-12-28 20:38 UTC. Items first seen in the last 72 hours, newest first: 25.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## I used 8.8B tokens and 1,700 agents to aggregate 208 million public records about Congress’s position on pacing AI
@@ -126,13 +126,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 8d1656678896 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T02:28 UTC
 - url: https://forum.effectivealtruism.org/posts/ZAH3ffQKjCbqJHWFm/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai
 - excerpt: Published on December 26, 2026 2:17 AM GMT Why Am I Doing This? I posted a lengthy article I spent ~10 hours writing on Christmas Eve. Perhaps due to the dense nature and the holiday timing, the post received zero positive or negative engagement (no upvotes or downvotes, no comments), so it quickly slipped from the front page and I was unable to gain any information from posting it to inform my model of the world and people's opinions in the EA community. Unfortunately, today is Christmas Day, and that is not any better for engagement. I think my post's contents are very important for those co
-
-## Four states are suing AI companies for a slowdown. Under oath, ex-staff explain why | Luisa Rodriguez
-- id: 80653f30be2e · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-25 · first seen: 2026-12-25T19:51 UTC
-- url: https://forum.effectivealtruism.org/posts/JxAu2mbvgeQAqWeLk/four-states-are-suing-ai-companies-for-a-slowdown-under-oath
-- excerpt: Published on December 25, 2026 7:04 PM GMT By Luisa Rodriguez and Elizabeth Cox | Published December 23, 2026 Watch on Youtube | Listen on Spotify | Read transcript Seven former AI company staff have just described, under oath, what they saw inside frontier AI companies. Mrinank Sharma was earning millions of dollars in Anthropic equity each month. He quit in February, saying: “I could not look my parents in the eyes and tell them I was proud of my work.” His team built safeguards to prevent Claude being used to make biological or chemical weapons. Anthropic couldn’t rule that out for Claude O
-
-## Introducing Effective Altruism Kurdistan
-- id: da3c14b44a61 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-25 · first seen: 2026-12-25T19:51 UTC
-- url: https://forum.effectivealtruism.org/posts/Ra6ZoDKHR9HjpFfma/introducing-effective-altruism-kurdistan
-- excerpt: Published on December 25, 2026 6:52 PM GMT Hi everyone! We're Sharo Hawrami and Mo Hazhar, and we're starting Effective Altruism Kurdistan, a new group based in Erbil, in the Kurdistan Region of Iraq. As far as we know, it's the first EA group in Iraq and the Kurdistan Region. Kurdistan has a growing generation of curious students and skilled professionals who want their work to matter. But there is no resources about effective altruism in Kurdish, and no local community to explore these ideas with. We want to change that. What we're planning is Our first season starts in February 2027: 1- Int
