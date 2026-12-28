@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-28 18:47 UTC. Items first seen in the last 72 hours, newest first: 27.
+Generated 2026-12-28 19:43 UTC. Items first seen in the last 72 hours, newest first: 27.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## I used 8.8B tokens and 1,700 agents to aggregate 208 million public records about Congress’s position on pacing AI
