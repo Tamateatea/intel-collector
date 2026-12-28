@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-28 13:05 UTC. Items first seen in the last 72 hours, newest first: 22.
+Generated 2026-12-28 14:03 UTC. Items first seen in the last 72 hours, newest first: 23.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## EA Dublin is launching and looking for volunteers!
+- id: 1e61f5b1574b · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T14:03 UTC
+- url: https://forum.effectivealtruism.org/posts/yFfcGdBZhXePqYPYq/ea-dublin-is-launching-and-looking-for-volunteers
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/yFfcGdBZhXePqYPYq/ea-dublin-is-l]
 
 ## Their Recovery, His Greatest Victory 28 December 2026 | Impact Story, Stories of Impact
 - id: 4875849e0069 · source: Africa CDC news · layer: Government · published: 2026-12-28 · first seen: 2026-12-28T13:05 UTC
