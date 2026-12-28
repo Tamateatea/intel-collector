@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-28 05:23 UTC. Items first seen in the last 72 hours, newest first: 17.
+Generated 2026-12-28 06:20 UTC. Items first seen in the last 72 hours, newest first: 16.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Europe’s China hawks soften just as Brussels gets tough
@@ -81,8 +81,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: da3c14b44a61 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-25 · first seen: 2026-12-25T19:51 UTC
 - url: https://forum.effectivealtruism.org/posts/Ra6ZoDKHR9HjpFfma/introducing-effective-altruism-kurdistan
 - excerpt: Published on December 25, 2026 6:52 PM GMT Hi everyone! We're Sharo Hawrami and Mo Hazhar, and we're starting Effective Altruism Kurdistan, a new group based in Erbil, in the Kurdistan Region of Iraq. As far as we know, it's the first EA group in Iraq and the Kurdistan Region. Kurdistan has a growing generation of curious students and skilled professionals who want their work to matter. But there is no resources about effective altruism in Kurdish, and no local community to explore these ideas with. We want to change that. What we're planning is Our first season starts in February 2027: 1- Int
-
-## Livestreaming, especially VTubing, is a neglected intervention for influencing public opinion
-- id: 94c1609c1cfe · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-25 · first seen: 2026-12-25T05:48 UTC
-- url: https://forum.effectivealtruism.org/posts/rsXTaRSFi9fPRBDtM/livestreaming-especially-vtubing-is-a-neglected-intervention
-- excerpt: Published on December 25, 2026 5:21 AM GMT AI Usage Disclosure: AI was used to gather and compile data. I manually chose or verified all methodological claims. I also used simulators provided by ACS Infra to help explore ideas. Thanks to Tetraspace , Jade Zaslavsky, and the audience of my third practice stream (all 12+ of you!) for their help deciding what claims to cut, support, or rephrase. Livestreaming is a highly cost-effective way to influence public opinion compared to other forms of media because it disseminates non-superficial information in a high-engagement way. While short-form vid
