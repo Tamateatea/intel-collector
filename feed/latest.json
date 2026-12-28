@@ -1,5 +1,38 @@
 [
  {
+  "id": "7cdf201d3305",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/news/item/17-12-2026-who-launches-new-playbook-on-using-behavioural-insights-to-enhance-social-media-health-campaigns",
+  "title": "17 December 2026 Departmental update WHO launches new playbook on using behavioural insights to enhance social media health campaigns",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-28T11:10:48.736856+00:00",
+  "summary": "",
+  "text_chars": 2342
+ },
+ {
+  "id": "c10e64c49698",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/news/item/15-12-2026-new-publication--from-commitments-to-action-on-behavioural-sciences-in-public-health",
+  "title": "15 December 2026 Departmental update From commitments to action on behavioural sciences in public health",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-28T11:10:48.736856+00:00",
+  "summary": "",
+  "text_chars": 1041
+ },
+ {
+  "id": "9741b55129a2",
+  "source": "Bulletin of the Atomic Scientists biosecurity",
+  "layer": "News",
+  "url": "https://thebulletin.org/2026/12/outbreaks-ai-slop-and-budget-cuts-a-year-of-biosecurity-setbacks",
+  "title": "Outbreaks, AI slop, and budget cuts: A year of biosecurity setbacks",
+  "published": "2026-12-28",
+  "first_seen": "2026-12-28T11:10:48.736856+00:00",
+  "summary": "",
+  "text_chars": 4449
+ },
+ {
   "id": "c94030c88ada",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",

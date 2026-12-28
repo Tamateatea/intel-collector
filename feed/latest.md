@@ -1,6 +1,21 @@
 # Intel collector feed
-Generated 2026-12-28 10:13 UTC. Items first seen in the last 72 hours, newest first: 17.
+Generated 2026-12-28 11:10 UTC. Items first seen in the last 72 hours, newest first: 20.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## 17 December 2026 Departmental update WHO launches new playbook on using behavioural insights to enhance social media health campaigns
+- id: 7cdf201d3305 · source: WHO news · layer: Government · published: 2026-12-17 · first seen: 2026-12-28T11:10 UTC
+- url: https://www.who.int/news/item/17-12-2026-who-launches-new-playbook-on-using-behavioural-insights-to-enhance-social-media-health-campaigns
+- excerpt: The World Health Organization (WHO) has published a new tool, "Using behavioural insights to enhance social media health campaigns: a playbook", providing practical guidance on how behavioural sciences can inform the design and evaluation of social media health campaigns. Social media has become an important channel for reaching people with health information and informing about health risks. However, communicating health risks effectively requires more than providing accurate information. Understanding how people perceive risks, interpret messages and make decisions is essential to developing
+
+## 15 December 2026 Departmental update From commitments to action on behavioural sciences in public health
+- id: c10e64c49698 · source: WHO news · layer: Government · published: 2026-12-15 · first seen: 2026-12-28T11:10 UTC
+- url: https://www.who.int/news/item/15-12-2026-new-publication--from-commitments-to-action-on-behavioural-sciences-in-public-health
+- excerpt: A new commentary, "Integrating behavioral science into public health systems: from commitments to actions, authored by members of the WHO Behavioural Insights Technical Advisory Group (TAG) and published in the American Journal of Tropical Medicine and Hygiene, highlights the importance of systematically integrating behavioural sciences into public health systems. Building on World Health Assembly resolution WHA76.7 on behavioural sciences for better health, the article discusses how countries can translate global commitments into measurable action. It highlights WHO's monitoring framework and
+
+## Outbreaks, AI slop, and budget cuts: A year of biosecurity setbacks
+- id: 9741b55129a2 · source: Bulletin of the Atomic Scientists biosecurity · layer: News · published: 2026-12-28 · first seen: 2026-12-28T11:10 UTC
+- url: https://thebulletin.org/2026/12/outbreaks-ai-slop-and-budget-cuts-a-year-of-biosecurity-setbacks
+- excerpt: By Matt Field | Analysis | December 28, 2026 AI slop in science. Cuts to global health aid. And a mysterious death at a plague research center in Siberia. This past year included setbacks in the collective endeavor to maintain a sane information ecosystem, common decency, and international transparency and cooperation on biological risk. Throughout 2026, the Bulletin ought to make sense of it all. Here’s a look back at some of the stories we published in the biosecurity vertical. Overlooked clues in a 2020 Chinese study suggest the COVID virus was discovered earlier than said Questions about t
 
 ## AI safety needs a political advocacy pipeline
 - id: c94030c88ada · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T07:25 UTC
