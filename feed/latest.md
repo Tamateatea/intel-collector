@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-27 23:37 UTC. Items first seen in the last 72 hours, newest first: 17.
+Generated 2026-12-28 00:34 UTC. Items first seen in the last 72 hours, newest first: 16.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Animal Advocacy Africa's 2025/26 Review and Strategy for 2026/27
@@ -81,8 +81,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 94c1609c1cfe · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-25 · first seen: 2026-12-25T05:48 UTC
 - url: https://forum.effectivealtruism.org/posts/rsXTaRSFi9fPRBDtM/livestreaming-especially-vtubing-is-a-neglected-intervention
 - excerpt: Published on December 25, 2026 5:21 AM GMT AI Usage Disclosure: AI was used to gather and compile data. I manually chose or verified all methodological claims. I also used simulators provided by ACS Infra to help explore ideas. Thanks to Tetraspace , Jade Zaslavsky, and the audience of my third practice stream (all 12+ of you!) for their help deciding what claims to cut, support, or rephrase. Livestreaming is a highly cost-effective way to influence public opinion compared to other forms of media because it disseminates non-superficial information in a high-engagement way. While short-form vid
-
-## Non-political AI safety donation recommendations
-- id: c095721ca29b · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-24 · first seen: 2026-12-25T00:09 UTC
-- url: https://forum.effectivealtruism.org/posts/yrvXGgNtpD5m6v4jp/non-political-ai-safety-donation-recommendations
-- excerpt: Published on December 24, 2026 11:30 PM GMT Summary: In an earlier LessWrong post , I recommended political donations to some (but not all) U.S. AI safety donors. This post is for anyone who don't want to make political donations, whether that's because you're not a U.S. citizens/permanent resident, have a sensitive job, or are concerned about privacy. The post details my non-political donation recommendations, with a focus on donors who don't work at frontier AI companies. Note: I advise donors on political and 501(c)(4) giving. I think this post more or less reflects a consensus view of the 
