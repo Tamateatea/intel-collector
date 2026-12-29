@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-29 12:51 UTC. Items first seen in the last 72 hours, newest first: 43.
+Generated 2026-12-29 13:47 UTC. Items first seen in the last 72 hours, newest first: 44.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## [VASH] Vancouver AI Safety Weekly Meetup & Coworking (opens in new tab)
+- id: 026676955859 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-29T13:47 UTC
+- url: https://luma.com/52ihhv9g
+- excerpt: [VASH] Vancouver AI Safety Weekly Meetup & Coworking Come join the Vancouver AI Safety Hub (VASH) for a casual weekly meetup over coffee! ☕ Whether you're working in AI safety research, governance, or policy, exploring the field, or simply looking to connect with the local AI safety community, we'd love to see you. There's no formal agenda or preparation needed, just a friendly space to meet people, exchange ideas, and catch up with the community. Krystal, VASH's Co-Founder and Executive Director, will be there from 5:30 to 7:30 PM. Feel free to drop in whenever works for you and stay for as l
 
 ## ALTER Israel End-of-2026 Update
 - id: 5cb7c2ca9989 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T12:51 UTC
