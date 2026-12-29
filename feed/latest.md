@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-29 18:28 UTC. Items first seen in the last 72 hours, newest first: 47.
+Generated 2026-12-29 19:24 UTC. Items first seen in the last 72 hours, newest first: 47.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Why do people say there's 10 quintillion insects?
