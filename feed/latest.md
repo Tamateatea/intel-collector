@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-29 17:33 UTC. Items first seen in the last 72 hours, newest first: 46.
+Generated 2026-12-29 18:28 UTC. Items first seen in the last 72 hours, newest first: 47.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Why do people say there's 10 quintillion insects?
+- id: 93f9f2ba13a3 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T18:28 UTC
+- url: https://forum.effectivealtruism.org/posts/pfxNTgcA6ADcqYJEr/why-do-people-say-there-s-10-quintillion-insects
+- excerpt: Published on December 29, 2026 5:41 PM GMT Though perhaps less topical than many topics, I’ve gotten curious how insect populations are estimated. One of my first Google searches was: “how many insects are there?” The search results have a facade of tame certainty, but the underlying story is surprising and a little sad. When I perform this Google search in November 2026, Google’s AI overview says there’s “roughly 10 quintillion individual insects alive on Earth at any given time.” I’ve googled what 10 quintillion is a lot of times. (It’s 10 19 . I googled it again.) I found this number, or si
 
 ## Want more great grantmakers in your field? Offer donation matching as a staff benefit!
 - id: 7f24013948a9 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T17:33 UTC
