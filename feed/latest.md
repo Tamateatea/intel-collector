@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-29 00:31 UTC. Items first seen in the last 72 hours, newest first: 28.
+Generated 2026-12-29 01:28 UTC. Items first seen in the last 72 hours, newest first: 30.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Liv Boeree Interview—AI safety, EA & Video Games for Change.
+- id: ca6156afee3e · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T01:28 UTC
+- url: https://forum.effectivealtruism.org/posts/JxaBGvetG4yeN6Mzr/liv-boeree-interview-ai-safety-ea-and-video-games-for-change
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/JxaBGvetG4yeN6Mzr/liv-boeree-int]
+
+## The AI Girls Club: what we've learned bringing AI risk to women outside tech
+- id: 70b274083f32 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T01:28 UTC
+- url: https://forum.effectivealtruism.org/posts/Ft4RLirTSy7rNyqyt/the-ai-girls-club-what-we-ve-learned-bringing-ai-risk-to
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/Ft4RLirTSy7rNyqyt/the-ai-girls-c]
 
 ## The closing of the MSP and reflections on the Working Group decision
 - id: 5c3782f0d160 · source: CBW Events BWC daily reports (Richard Guthrie) · layer: Policy · published: not shown · first seen: 2026-12-29T00:31 UTC
