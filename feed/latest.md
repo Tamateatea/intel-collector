@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-29 07:03 UTC. Items first seen in the last 72 hours, newest first: 42.
+Generated 2026-12-29 08:00 UTC. Items first seen in the last 72 hours, newest first: 41.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## What Lever Foundation achieved over the past year, and how we calculated it
@@ -206,8 +206,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 62ecfcf78d05 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-26 · first seen: 2026-12-26T11:53 UTC
 - url: https://www.exponentialview.co/p/three-ways-ai-unjams-science
 - excerpt: This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. Last week, I argued that we’ve entered a fourth era of science , one where AI could become a telescope that helps us see further, or an oracle we take on faith. Today, I want to get a bit more practical. Science gets stu
-
-## Dear EA - a small holiday wish from a rural farmer in eastern Uganda.
-- id: 27c4ef0414d4 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T07:13 UTC
-- url: https://forum.effectivealtruism.org/posts/4mvp3DZXu8rWybrs8/dear-ea-a-small-holiday-wish-from-a-rural-farmer-in-eastern
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/4mvp3DZXu8rWybrs8/dear-ea-a-smal]
