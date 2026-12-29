@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-29 08:00 UTC. Items first seen in the last 72 hours, newest first: 41.
+Generated 2026-12-29 08:57 UTC. Items first seen in the last 72 hours, newest first: 41.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## What Lever Foundation achieved over the past year, and how we calculated it
