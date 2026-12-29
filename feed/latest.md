@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-29 21:16 UTC. Items first seen in the last 72 hours, newest first: 48.
+Generated 2026-12-29 22:12 UTC. Items first seen in the last 72 hours, newest first: 50.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## The best and the worst time to be alive?
+- id: 47418cf1d857 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T22:12 UTC
+- url: https://forum.effectivealtruism.org/posts/5KGoog53runWGHSwv/the-best-and-the-worst-time-to-be-alive
+- excerpt: Published on December 29, 2026 9:31 PM GMT TLDR: We're at a juncture where things might be the best they've ever been, yet there are dangerous signs. This could present good opportunities to do good. "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair. We had everything before us, we had nothing before us, we were all going direct to Heaven, we were all going dir
+
+## EA Monopoly
+- id: 126a6c5807bb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T22:12 UTC
+- url: https://forum.effectivealtruism.org/posts/6TkeZc6XtLnjHhXsY/ea-monopoly
+- excerpt: Published on December 29, 2026 7:12 PM GMT Summary: Using Monopoly as a metaphor, I illustrate why it’s best to stay flexible and well-rounded in times of high uncertainty. For EA, this means community building should be a higher priority. Imagine you’re playing Monopoly. There are a lot of strategies you can use. You can optimize: Money in your hand Number of properties owned Number of properties owned in a particular area Number of properties owned in diverse areas Number of property sets owned Number of railroads owned Number of houses built Number of hotels built Smart mortgages Outbidding
 
 ## Why I’m scared about AI, explained for the people I love
 - id: cf64f2b352fa · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T20:20 UTC
