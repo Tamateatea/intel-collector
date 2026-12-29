@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-29 22:12 UTC. Items first seen in the last 72 hours, newest first: 50.
+Generated 2026-12-29 23:08 UTC. Items first seen in the last 72 hours, newest first: 49.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## The best and the worst time to be alive?
@@ -246,8 +246,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 138ebc329e0a · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-27T02:51 UTC
 - url: https://forum.effectivealtruism.org/posts/EMd2XBmkTF6ecKAhk/ai-safety-poland-end-of-2026-updates
 - excerpt: Published on December 26, 2026 4:36 PM GMT This is a crosspost for https://aisafetyorgpl.substack.com/p/ai-safety-poland-end-of-2026-updates Our last update went out in April and back then we were a group of volunteers fiscally sponsored by EA Poland, with a half-time unpaid ED and a $4,800 BlueDot grant for meetups. In the months since, we became a foundation, got our first general-support grant and watched quite a few people from our community land fellowships and roles. But we’re proudest of Warsaw AI Safety Day 🥹 It was the first time so many of us were in one place, and 12 months earlier 
-
-## Apply to build grassroots support for the California AI safety bills!
-- id: 80f5aa68ba6c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T23:05 UTC
-- url: https://forum.effectivealtruism.org/posts/6Zn9gJp5sDpQGJsYs/apply-to-build-grassroots-support-for-the-california-ai
-- excerpt: Published on December 26, 2026 10:24 PM GMT Tl;dr: Californians who can spend 20-40hr/wk helping with outreach to civic groups are badly needed to help support the passage of the strongest AI safety legislation in the US. Apply here ! As you may have heard, the California state legislature has introduced two bills sponsored by the AI safety policy organizations SAIP and Encode . AB 1 , the ASSURE Act, would require embedded auditors, expand reporting requirements, provide for emergency orders in the case of safety risks, and more. SB 27 would pace the frontier by implementing a compute cap on 
