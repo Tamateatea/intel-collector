@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-29 19:24 UTC. Items first seen in the last 72 hours, newest first: 47.
+Generated 2026-12-29 20:20 UTC. Items first seen in the last 72 hours, newest first: 48.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Why I’m scared about AI, explained for the people I love
+- id: cf64f2b352fa · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T20:20 UTC
+- url: https://forum.effectivealtruism.org/posts/L6n5jHaZrv6D67JQc/why-i-m-scared-about-ai-explained-for-the-people-i-love
+- excerpt: Published on December 29, 2026 7:45 PM GMT I’m supposed to be at Stanford right now; instead, I work on AI risk full-time. This is my attempt to explain why to my family. I really hope I’m wrong about all of this. For an audio version of this post, read on Substack here . In this piece, I cover: Why do some experts believe AI might kill us all? The AIs are getting smarter When AI builds itself We are giving the AIs access to the military … and to biology labs … and to robots that build robots Humans are not inherently useful to AIs We might not see it coming Answers to common questions about A
 
 ## Why do people say there's 10 quintillion insects?
 - id: 93f9f2ba13a3 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T18:28 UTC
