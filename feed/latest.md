@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-28 23:26 UTC. Items first seen in the last 72 hours, newest first: 26.
+Generated 2026-12-29 00:31 UTC. Items first seen in the last 72 hours, newest first: 28.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## The closing of the MSP and reflections on the Working Group decision
+- id: 5c3782f0d160 · source: CBW Events BWC daily reports (Richard Guthrie) · layer: Policy · published: not shown · first seen: 2026-12-29T00:31 UTC
+- url: https://cbw-events.org.uk/BWC26-21.pdf
+- excerpt: report 2026-21 Monday 28th December 2026 The closing of the MSP and reflections on the Working Group decision Wednesday 16th December saw the conclusion of the annual Meeting of States Parties (MSP) for the 1972 Biological and Toxin Weapons Convention (BWC/BTWC). It was the first substantive meeting of an MSP since the Ninth Review Conference (2022). Preparations for the Tenth Review Conference The Chair of the MSP, Ambassador Kouadio Adjoumani (Côte d’Ivoire), noted that there were three sets of decisions that the MSP needed to take. The first was on dates and duration of the Review Conferenc
+
+## Inhibition of Virulence by Small-Molecule Activators of a Bacterial Two-Component System.
+- id: dbe9149b04d0 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-28 · first seen: 2026-12-29T00:31 UTC
+- url: https://europepmc.org/article/MED/43245378
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43245378' For more information check: https://de]
 
 ## Spreading AI safety debates to the public: Announcing my SPAR project results
 - id: 81a7f9034d8d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-28T21:34 UTC
