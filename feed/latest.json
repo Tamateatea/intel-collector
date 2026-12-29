@@ -1,5 +1,93 @@
 [
  {
+  "id": "cbc9ba66b993",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/rec9Vyl3vxlCUYeSw",
+  "title": "Expression of Interest",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T04:20:41.973133+00:00",
+  "summary": "Mieux Donner Remote · Today · Building effective altruism · Global priorities research · Multiple experience levels · Full-time · Part-time",
+  "text_chars": 1079
+ },
+ {
+  "id": "6418352ef5c3",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recd58xfNtEYTi6yf",
+  "title": "Executive Assistant to the Chief Scientist",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T04:20:41.973133+00:00",
+  "summary": "Resolution Oakland, CA · Today · AI safety & policy · Junior (1-4 years) · Mid (5-9 years) · Full-time",
+  "text_chars": 901
+ },
+ {
+  "id": "0a5a48b1bd1f",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/rechA3FFqzYQeiLZ3",
+  "title": "Senior Manager Philanthropy & Partnerships",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T04:20:41.973133+00:00",
+  "summary": "Power for Democracies Remote (Europe) / Berlin, Germany preferred · Today · International security & cooperation · Mid (5-9 years) · Full-time",
+  "text_chars": 995
+ },
+ {
+  "id": "1faae9d19551",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recTlzAyjbfW0Qh8l",
+  "title": "Assistant Laboratory Technician",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T04:20:41.973133+00:00",
+  "summary": "Hadrian Emeryville, CA · Today · Biosecurity & pandemic preparedness · Entry-level · Junior (1-4 years) · Full-time",
+  "text_chars": 970
+ },
+ {
+  "id": "f309801aae91",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recJfPTSumzpPuHSV",
+  "title": "Senior People Operations Specialist",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T04:20:41.973133+00:00",
+  "summary": "Hadrian Emeryville, CA · Today · Biosecurity & pandemic preparedness · Mid (5-9 years) · Full-time",
+  "text_chars": 934
+ },
+ {
+  "id": "266dff51f32d",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/reczM9OTwaul590Bo",
+  "title": "IT Lead",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T04:20:41.973133+00:00",
+  "summary": "Hadrian Emeryville, CA · Today · Biosecurity & pandemic preparedness · Mid (5-9 years) · Full-time",
+  "text_chars": 793
+ },
+ {
+  "id": "fd9bcbb75fba",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recYvadYYcOasQOjB",
+  "title": "Senior Recruiter",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T04:20:41.973133+00:00",
+  "summary": "Hadrian Emeryville, CA · Today · Biosecurity & pandemic preparedness · Mid (5-9 years) · Full-time",
+  "text_chars": 850
+ },
+ {
+  "id": "03fb9e877989",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/reclZAOrwhtJ1S9fS",
+  "title": "Operations Specialist",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T04:20:41.973133+00:00",
+  "summary": "SteadRise Remote / London, UK or San Francisco, CA preferred · Today · AI safety & policy · Junior (1-4 years) · Mid (5-9 years) · Full-time · Part-time",
+  "text_chars": 1065
+ },
+ {
   "id": "da7d0c0ddd3a",
   "source": "EA Opportunities Board",
   "layer": "Jobs",
@@ -361,16 +449,5 @@
   "first_seen": "2026-12-26T07:13:17.700288+00:00",
   "summary": "Published on December 26, 2026 6:39 AM GMT Dear EA, This is Anthony, the farmer in eastern Uganda (as always), and founder of the Uganda Community Farm (UCF), a nonprofit fighting extreme poverty. I just wanted to ask you to help me fulfill a small holiday wish: Converting the UCF's borehole from manual pumping to solar-powered pumping, so we can put our land to all-year-round use using irrigation. The UCF currently sits on 15 acres, and putting this land under irrigation will significantly enhance our internal income, and thus the ability to sustain our work of training and supporting other r",
   "text_chars": 156
- },
- {
-  "id": "5e601ecbf6de",
-  "source": "EA Forum all posts (RSS)",
-  "layer": "Opportunity board",
-  "url": "https://forum.effectivealtruism.org/posts/HG8dHsdGgWNjBdtMd/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai-1",
-  "title": "I Will Pay You Up To $100 To Read My EA Forum Post on AI Safety",
-  "published": "2026-12-26",
-  "first_seen": "2026-12-26T03:24:52.009928+00:00",
-  "summary": "Published on December 26, 2026 2:51 AM GMT Why Am I Doing This? I posted a lengthy article I spent ~10 hours writing on Christmas Eve. Perhaps due to the dense nature and the holiday timing, the post received zero positive or negative engagement (no upvotes or downvotes, no comments), so it quickly slipped from the front page and I was unable to gain any information from posting it to inform my model of the world and people's opinions in the EA community. Unfortunately, today is Christmas Day, and that is not any better for engagement. I think my post's contents are very important for those co",
-  "text_chars": 7893
  }
 ]
