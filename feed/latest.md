@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-29 01:28 UTC. Items first seen in the last 72 hours, newest first: 30.
+Generated 2026-12-29 02:26 UTC. Items first seen in the last 72 hours, newest first: 30.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Liv Boeree Interview—AI safety, EA & Video Games for Change.
