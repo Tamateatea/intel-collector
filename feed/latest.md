@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-29 10:00 UTC. Items first seen in the last 72 hours, newest first: 41.
+Generated 2026-12-29 10:57 UTC. Items first seen in the last 72 hours, newest first: 42.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Tibet, 1976-Present
+- id: e19f40582f73 · source: ChinaTalk · layer: Substack · published: 2026-12-29 · first seen: 2026-12-29T10:57 UTC
+- url: https://www.chinatalk.media/p/tibet-1976-present
+- excerpt: Our two-part Tibet series continues. Picking up in 1976, after Mao’s death, Robbie Barnett takes us from the false dawn of the 1980s to Beijing’s preparations for the death of the 14th Dalai Lama. Robbie founded the Modern Tibetan Studies Program at Columbia, is now at SOAS in London, and is the author of The Quiet State: Micro-Surveillance and Normalis… Tibet, 1976-Present A political history Subscribe for free to continue reading Enter your email and get every post from ChinaTalk.
 
 ## What Lever Foundation achieved over the past year, and how we calculated it
 - id: 3301ccfa05a1 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T07:03 UTC
