@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-29 15:39 UTC. Items first seen in the last 72 hours, newest first: 44.
+Generated 2026-12-29 16:34 UTC. Items first seen in the last 72 hours, newest first: 44.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## [VASH] Vancouver AI Safety Weekly Meetup & Coworking (opens in new tab)
