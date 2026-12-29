@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-29 11:53 UTC. Items first seen in the last 72 hours, newest first: 43.
+Generated 2026-12-29 12:51 UTC. Items first seen in the last 72 hours, newest first: 43.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## ALTER Israel End-of-2026 Update
+- id: 5cb7c2ca9989 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T12:51 UTC
+- url: https://forum.effectivealtruism.org/posts/muBzkWRSvJPeCirTE/alter-israel-end-of-2026-update
+- excerpt: Published on December 29, 2026 12:18 PM GMT We are once again providing a public update about our organization and its work, as we have previously . If you'd like to know more generally, feel free to check out our web site . Funding Thanks to support from Coefficient Giving and Speculation Grantors with the Survival and Flourishing Fund, we are fully funded for our core operations. The funding supports our work and gives us some flexibility, but is not enough to hire someone additional to work on AI policy and/or standards, or for field building, both of which we would be excited to expand. We
 
 ## Eight of our favorite Bulletin magazine articles of 2026
 - id: 89d081f74449 · source: Bulletin of the Atomic Scientists biosecurity · layer: News · published: 2026-12-29 · first seen: 2026-12-29T11:53 UTC
@@ -211,8 +216,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 80f5aa68ba6c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T23:05 UTC
 - url: https://forum.effectivealtruism.org/posts/6Zn9gJp5sDpQGJsYs/apply-to-build-grassroots-support-for-the-california-ai
 - excerpt: Published on December 26, 2026 10:24 PM GMT Tl;dr: Californians who can spend 20-40hr/wk helping with outreach to civic groups are badly needed to help support the passage of the strongest AI safety legislation in the US. Apply here ! As you may have heard, the California state legislature has introduced two bills sponsored by the AI safety policy organizations SAIP and Encode . AB 1 , the ASSURE Act, would require embedded auditors, expand reporting requirements, provide for emergency orders in the case of safety risks, and more. SB 27 would pace the frontier by implementing a compute cap on 
-
-## Tibet
-- id: 0f02f41fb634 · source: ChinaTalk · layer: Substack · published: 2026-12-26 · first seen: 2026-12-26T12:49 UTC
-- url: https://www.chinatalk.media/p/tibet
-- excerpt: Tibet. What is it, why should you care, and what has happened there over the past 125 years? To discuss, we have the legendary Robbie Barnett, currently at SOAS in London, who founded the Modern Tibetan Studies Program at Columbia. Before that, he spent years reporting on modern Tibet. He’s also the author of a new book, free for anyone to download, cal… Tibet A modern history Subscribe for free to continue reading Enter your email and get every post from ChinaTalk.
