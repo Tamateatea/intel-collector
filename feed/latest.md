@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-29 05:18 UTC. Items first seen in the last 72 hours, newest first: 41.
+Generated 2026-12-29 07:03 UTC. Items first seen in the last 72 hours, newest first: 42.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## What Lever Foundation achieved over the past year, and how we calculated it
+- id: 3301ccfa05a1 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T07:03 UTC
+- url: https://forum.effectivealtruism.org/posts/N5wcCg7EQPGsqgdk5/what-lever-foundation-achieved-over-the-past-year-and-how-we
+- excerpt: Published on December 29, 2026 5:27 AM GMT Over the past few weeks, some of the Lever Foundation’s team and I wrapped up a round of year-end meetings with supporters and others interested in learning more about the Foundation’s work. One common question many asked: how do you calculate impact? It’s a great question! Besides answering it in 1:1 conversation, the team thought it’s worth posting it here for any feedback others had or in case useful for other operating charities. The Numbers The numbers below were calculated for our recently published 2026 Yearly Review, which covers the period fr
 
 ## Expression of Interest
 - id: cbc9ba66b993 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T04:20 UTC
