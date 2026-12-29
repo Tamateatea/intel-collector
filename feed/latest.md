@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-29 10:57 UTC. Items first seen in the last 72 hours, newest first: 42.
+Generated 2026-12-29 11:53 UTC. Items first seen in the last 72 hours, newest first: 43.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Eight of our favorite Bulletin magazine articles of 2026
+- id: 89d081f74449 · source: Bulletin of the Atomic Scientists biosecurity · layer: News · published: 2026-12-29 · first seen: 2026-12-29T11:53 UTC
+- url: https://thebulletin.org/2026/12/eight-of-our-favorite-bulletin-magazine-articles-of-2026
+- excerpt: By Dan Drollette Jr | Article | December 29, 2026 What do the movies, health disinformation, data centers, the Ig Nobel Prizes, climate change research, and arms control all have in common? Give up? Each one was the subject of an article in the behind-a-paywall, six-times-per-year magazine of the Bulletin of the Atomic Scientists in 2026. And each made the short-list of the Bulletin’s favorite magazine articles of the year. So that non-subscribers can get a sense of why these pieces were chosen, the Bulletin made the articles below completely free, in their entirety, for the next few weeks. Of
+
+## Expression of Interest, CAISSI
+- id: 5633e4a922b3 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T11:53 UTC
+- url: https://www.effectivealtruism.org/opportunities/recymX58kBbRISDJV
+- excerpt: Expression of Interest, CAISSI National Institute of Standards and Technology (NIST)Washington, DC / San Francisco, CA AI safety & policy Information security Multiple experience levels Full-time AI safety & policy Information security Multiple experience levels Full-time Routes to impact Direct high impact on an important cause Description Explore expression-of-interest openings in superintelligence security, evaluation, standards, and partnerships work for U.S. citizens. - Agent Security: test and improve SI security, including red-teaming and risks like jailbreaking and data poisoning - App
 
 ## Tibet, 1976-Present
 - id: e19f40582f73 · source: ChinaTalk · layer: Substack · published: 2026-12-29 · first seen: 2026-12-29T10:57 UTC
@@ -206,8 +216,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 0f02f41fb634 · source: ChinaTalk · layer: Substack · published: 2026-12-26 · first seen: 2026-12-26T12:49 UTC
 - url: https://www.chinatalk.media/p/tibet
 - excerpt: Tibet. What is it, why should you care, and what has happened there over the past 125 years? To discuss, we have the legendary Robbie Barnett, currently at SOAS in London, who founded the Modern Tibetan Studies Program at Columbia. Before that, he spent years reporting on modern Tibet. He’s also the author of a new book, free for anyone to download, cal… Tibet A modern history Subscribe for free to continue reading Enter your email and get every post from ChinaTalk.
-
-## 🔮 Why AI might reverse the science slowdown
-- id: 62ecfcf78d05 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-26 · first seen: 2026-12-26T11:53 UTC
-- url: https://www.exponentialview.co/p/three-ways-ai-unjams-science
-- excerpt: This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. Last week, I argued that we’ve entered a fourth era of science , one where AI could become a telescope that helps us see further, or an oracle we take on faith. Today, I want to get a bit more practical. Science gets stu

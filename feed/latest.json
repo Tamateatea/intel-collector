@@ -1,5 +1,27 @@
 [
  {
+  "id": "89d081f74449",
+  "source": "Bulletin of the Atomic Scientists biosecurity",
+  "layer": "News",
+  "url": "https://thebulletin.org/2026/12/eight-of-our-favorite-bulletin-magazine-articles-of-2026",
+  "title": "Eight of our favorite Bulletin magazine articles of 2026",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T11:53:51.426772+00:00",
+  "summary": "",
+  "text_chars": 8856
+ },
+ {
+  "id": "5633e4a922b3",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recymX58kBbRISDJV",
+  "title": "Expression of Interest, CAISSI",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T11:53:51.426772+00:00",
+  "summary": "National Institute of Standards and Technology (NIST) Washington, DC / San Francisco, CA · Today · AI safety & policy · Information security · Multiple experience levels · Full-time",
+  "text_chars": 1155
+ },
+ {
   "id": "e19f40582f73",
   "source": "ChinaTalk",
   "layer": "Substack",
@@ -449,16 +471,5 @@
   "first_seen": "2026-12-26T12:49:34.739928+00:00",
   "summary": "Tibet. What is it, why should you care, and what has happened there over the past 125 years? To discuss, we have the legendary Robbie Barnett , currently at SOAS in London, who founded the Modern Tibetan Studies Program at Columbia. Before that, he spent years reporting on modern Tibet. He’s also the author of a new book, free for anyone to download, cal… Read more",
   "text_chars": 470
- },
- {
-  "id": "62ecfcf78d05",
-  "source": "Exponential View (Azeem Azhar)",
-  "layer": "Substack",
-  "url": "https://www.exponentialview.co/p/three-ways-ai-unjams-science",
-  "title": "🔮 Why AI might reverse the science slowdown",
-  "published": "2026-12-26",
-  "first_seen": "2026-12-26T11:53:49.949363+00:00",
-  "summary": "This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. Last week, I argued that we’ve entered a fourth era of science , one where AI could become a telescope that helps us see further, or an oracle we take on faith. Today, I want to get a bit more practical. Science gets stu",
-  "text_chars": 9219
  }
 ]
