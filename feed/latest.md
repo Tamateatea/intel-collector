@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-29 16:34 UTC. Items first seen in the last 72 hours, newest first: 44.
+Generated 2026-12-29 17:33 UTC. Items first seen in the last 72 hours, newest first: 46.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Want more great grantmakers in your field? Offer donation matching as a staff benefit!
+- id: 7f24013948a9 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T17:33 UTC
+- url: https://forum.effectivealtruism.org/posts/ptjYwqp6sP3ivexYL/want-more-great-grantmakers-in-your-field-offer-donation
+- excerpt: Published on December 29, 2026 5:15 PM GMT My reasoning We need more good grantmakers: Fieldshapers was started in large part to train up more grantmakers, as many foundations, research organizations and HNWIs would be keen to deploy more money if they had the support of someone who can vet and prioritize grantmaking opportunities. We got both a huge amount of talent applying (7,000+) and funders interested (10+) in this program, and the demand for good grantmakers will be far from filled by the 16 people we are training up. Grantmaking makes you better at grantmaking: One of the central mantr
+
+## FAS Press release Congressional Investigation Calls Out Corruption in U.S. Organ Donation System Today the House Ways & Means Committee issued an indictment of “failures and broken trust” in America’s
+- id: bfbc75d98b6e · source: Federation of American Scientists · layer: Organisation · published: 2026-12-29 · first seen: 2026-12-29T17:33 UTC
+- url: https://fas.org/publication/corruption-in-u-s-organ-donation-system
+- excerpt: Congressional Investigation Calls Out Corruption in U.S. Organ Donation System Urges Trump administration to Launch the Organ Donation Corruption Task Force Washington, D.C., December 29, 2026 —Today the House Ways & Means Committee issued an indictment of “failures and broken trust” in America’s organ donation system. The Committee’s report – titled “Following the Organ Money” – details findings and recommendations from an investigation it launched in 2025 into organ procurement organizations (OPOs), the federal contractors responsible for coordinating local organ donation services. The Commi
 
 ## [VASH] Vancouver AI Safety Weekly Meetup & Coworking (opens in new tab)
 - id: 026676955859 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-29T13:47 UTC
