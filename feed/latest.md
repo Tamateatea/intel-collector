@@ -1,6 +1,31 @@
 # Intel collector feed
-Generated 2026-12-29 02:26 UTC. Items first seen in the last 72 hours, newest first: 30.
+Generated 2026-12-29 03:23 UTC. Items first seen in the last 72 hours, newest first: 34.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Threat Modeling Lead, Harmful Manipulation
+- id: da7d0c0ddd3a · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T03:23 UTC
+- url: https://www.effectivealtruism.org/opportunities/recMZHVUZE9oHoUeL
+- excerpt: Threat Modeling Lead, Harmful Manipulation Google DeepMindNew York, NY / Mountain View, CA / London, UK AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $207000 - $300000 (USD) Routes to impact Direct high impact on an important cause Description Lead threat modeling and risk analysis for harmful manipulation, shaping evaluations, safeguards, and deployment thresholds for advanced AI models. - Refine threat modeling frameworks and integrate them into frontier safety risk determination processes - Design evalu
+
+## Associate Program Officer, Transformative AI Fund
+- id: 460080515589 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T03:23 UTC
+- url: https://www.effectivealtruism.org/opportunities/recw9rdyITiRURWgp
+- excerpt: Associate Program Officer, Transformative AI Fund AI safety & policy Junior (1-4 years) Full-time AI safety & policy Junior (1-4 years) Full-time Deadline 2027-01-18 Salary $138,242 Routes to impact Direct high impact on an important cause Description Evaluate and source early-stage AI safety and governance grants, helping decide which projects the fund backs and improving grantmaking systems. - Investigate applications, assess impact and team strength, and recommend grants - Source promising opportunities through networks, active grantmaking, and referrals - Turn around time-sensitive grants 
+
+## Special Projects Lead (Two Positions)
+- id: 9e5a24adef4d · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T03:23 UTC
+- url: https://www.effectivealtruism.org/opportunities/recn5lsx2BWdt52l6
+- excerpt: Special Projects Lead (Two Positions) Humans in ControlRemote (US) AI safety & policy Mid (5-9 years) Full-time AI safety & policy Mid (5-9 years) Full-time Salary $105,000–$124,500 per year Routes to impact Direct high impact on an important cause Description Lead time-bound, high-stakes projects from approval to finish line, owning the plan, budget, timeline, and delivery. - Build project plans with goals, milestones, budgets, and clear owners - Manage vendors, contractors, logistics, production, travel, and project budgets - Lead cross-team working groups and keep staff across functions on 
+
+## Digital Director
+- id: cf39cc650ab6 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T03:23 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec6u0TcJOriIJJmO
+- excerpt: Digital Director Humans in ControlRemote (US) AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $140,000–$165,000 per year Routes to impact Direct high impact on an important cause Description Lead a digital department to grow audiences across email, text, video, and social, and turn supporters into volunteers and local leaders. - Build and manage the digital team, starting with the Digital Campaigns Manager - Own digital strategy and budget, and recommend future hires as the work grows - Set and test list gro
+
+## People and Talent Manager
+- id: e60ff6a28193 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T03:23 UTC
+- url: https://www.effectivealtruism.org/opportunities/recbFPvWG15zaK36R
+- excerpt: AI safety & policy Mid (5-9 years) Full-time Salary $95,000–$114,500 per year Routes to impact Direct high impact on an important cause Description Own hiring and people operations for a fast-growing team, from recruitment and onboarding to benefits, policies, and annual reviews. - Run hiring searches end to end, from job posts and sourcing to offers - Build structured interviews and scoring rubrics used across teams - Own onboarding so each new hire has a clear first 90 days - Administer benefits, leave, HR policies, and keep the employee handbook current - Run annual reviews and compensation
 
 ## Liv Boeree Interview—AI safety, EA & Video Games for Change.
 - id: ca6156afee3e · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T01:28 UTC
@@ -146,8 +171,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 5e601ecbf6de · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T03:24 UTC
 - url: https://forum.effectivealtruism.org/posts/HG8dHsdGgWNjBdtMd/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai-1
 - excerpt: Published on December 26, 2026 2:51 AM GMT Why Am I Doing This? I posted a lengthy article I spent ~10 hours writing on Christmas Eve. Perhaps due to the dense nature and the holiday timing, the post received zero positive or negative engagement (no upvotes or downvotes, no comments), so it quickly slipped from the front page and I was unable to gain any information from posting it to inform my model of the world and people's opinions in the EA community. Unfortunately, today is Christmas Day, and that is not any better for engagement. I think my post's contents are very important for those co
-
-## I Will Pay You Up To $100 To Read My EA Forum Post on AI
-- id: 8d1656678896 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-26T02:28 UTC
-- url: https://forum.effectivealtruism.org/posts/ZAH3ffQKjCbqJHWFm/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai
-- excerpt: Published on December 26, 2026 2:17 AM GMT Why Am I Doing This? I posted a lengthy article I spent ~10 hours writing on Christmas Eve. Perhaps due to the dense nature and the holiday timing, the post received zero positive or negative engagement (no upvotes or downvotes, no comments), so it quickly slipped from the front page and I was unable to gain any information from posting it to inform my model of the world and people's opinions in the EA community. Unfortunately, today is Christmas Day, and that is not any better for engagement. I think my post's contents are very important for those co
