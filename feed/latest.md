@@ -1,6 +1,21 @@
 # Intel collector feed
-Generated 2026-12-30 22:32 UTC. Items first seen in the last 72 hours, newest first: 66.
+Generated 2026-12-30 23:27 UTC. Items first seen in the last 72 hours, newest first: 69.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Policy Entrepreneur, Research and Innovation Policy
+- id: 9d8e8809e8c8 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-30 · first seen: 2026-12-30T23:27 UTC
+- url: https://www.effectivealtruism.org/opportunities/rechc2mHylUg5AURl
+- excerpt: Policy Entrepreneur, Research and Innovation Policy Arq FoundationBrussels, Belgium AI safety & policy Junior (1-4 years) Full-time Deadline soon AI safety & policy Junior (1-4 years) Full-time Deadline soon Deadline 2027-01-05 Routes to impact Direct high impact on an important cause Description Lead analysis and advocacy on Europe’s research and innovation funding to strengthen resilience against AI-driven threats. - Identify resilience-critical technologies and the EU and national funders that could support them - Map who funds and builds critical technologies in Europe, and where gaps rema
+
+## Managing Director, Technology and Innovation Policy
+- id: 881caf7cb2da · source: EA Opportunities Board · layer: Jobs · published: 2026-12-30 · first seen: 2026-12-30T23:27 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec69CT5AZdhFU9kg
+- excerpt: Managing Director, Technology and Innovation Policy German Marshall FundWashington, DC International security & cooperation AI safety & policy Senior (10+ years) Full-time International security & cooperation AI safety & policy Senior (10+ years) Full-time Salary $155,900 - $194,900 Routes to impact Direct high impact on an important cause Description Lead a transatlantic technology policy program, setting research priorities, building teams, securing funding, and turning analysis into policy engagement. - Set the agenda on AI, digital governance, cybersecurity, semiconductors, telecoms, defen
+
+## Programme Officer
+- id: 775a8cbec405 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-30 · first seen: 2026-12-30T23:27 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec9AFlQFGYyIBlDr
+- excerpt: Programme Officer AI Security Institute (AISI)London, UK / Manchester, UK AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Deadline 2027-01-18 Salary £45,740 - £53,970 Routes to impact Direct high impact on an important cause Description Own AI security grant programmes from first idea to launch, directing funding to the research most likely to make advanced AI secure. - Identify, develop and prioritise candidate programmes with experts inside and outside the institute - Judge where funding adds most given other fun
 
 ## How 6G technology could end privacy as we know it
 - id: 39bbf44992c0 · source: POLITICO Europe health care · layer: News · published: 2026-12-24 · first seen: 2026-12-30T18:49 UTC
