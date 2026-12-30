@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-30 06:38 UTC. Items first seen in the last 72 hours, newest first: 62.
+Generated 2026-12-30 07:34 UTC. Items first seen in the last 72 hours, newest first: 62.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Weight-Space Programming as Compilation
