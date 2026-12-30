@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-30 16:00 UTC. Items first seen in the last 72 hours, newest first: 65.
+Generated 2026-12-30 16:57 UTC. Items first seen in the last 72 hours, newest first: 66.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## The extreme poverty line is $3 a day (up from $2.15)
+- id: 2953a2d9aed8 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-30T16:57 UTC
+- url: https://forum.effectivealtruism.org/posts/ZBg3LFu9Eu2fbDYKu/the-extreme-poverty-line-is-usd3-a-day-up-from-usd2-15
+- excerpt: Published on December 30, 2026 4:29 PM GMT TL;DR: I still see the $2.15 figure being used, and I confess it is cached in my head too, but $3.00 is the correct new figure. Prominent outlets (80,000 hours, GiveDirectly) are still using the old figure in places. Claudeslop below. If you have "about 700 million people live on less than $2.15 a day" in your head, it needs updating. In June 2025 the World Bank raised its international poverty line from $2.15 to $3.00 a day. Its latest data puts 811 million people below that line in 2026, or 9.8% of the world. About 72% of them live in Sub-Saharan Af
 
 ## PauseAI Stuttgart Meetup (opens in new tab)
 - id: 77b6403e10ec · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-30T15:04 UTC
