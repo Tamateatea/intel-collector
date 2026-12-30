@@ -1,6 +1,26 @@
 # Intel collector feed
-Generated 2026-12-30 13:10 UTC. Items first seen in the last 72 hours, newest first: 61.
+Generated 2026-12-30 14:08 UTC. Items first seen in the last 72 hours, newest first: 65.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Living human brain cells rented as cloud compute, and two open European consultations in January
+- id: e1e5254bf04d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-30T14:08 UTC
+- url: https://forum.effectivealtruism.org/posts/kBcXBTJJowDfS8LSS/living-human-brain-cells-rented-as-cloud-compute-and-two
+- excerpt: Published on December 29, 2026 11:59 AM GMT The National University of Singapore has had since August a computer rack available remotely which contains twenty units containing about sixteen million live human neurons derived from stem cells with the company intending to expand this approach worldwide alongside remote wetware systems in Switzerland and the United States. These computations could be done better and cheaper using normal computer chips and there is currently no way of independently detecting suffering in large scale live human neuronal systems trained with random electrical stimul
+
+## SF In-Person Meeting (opens in new tab)
+- id: d1c6b88ff270 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-30T14:08 UTC
+- url: https://luma.com/6r3cbgix
+- excerpt: SF In-Person Meeting Registration About Event [NOTE: DOORS CLOSE AT 6:15PM SHARP. PLEASE RSVP TO THE EVENT. WE RESERVE THE RIGHT TO TELL ANYONE TO LEAVE.] Marched with us on November 14? Want to get more involved with Stop The AI Race? Want to help with the Anthropic Hunger Strike? Let's meet in person and decide what comes next. Agenda: 6:00pm: Arrive, food and intros 6:20pm: What's Stop The AI Race? Current Projects 6:40pm: Working session in smaller group. 7:00pm: Hang and food 7:30pm: End Questions: michael@stoptherace.ai
+
+## Hidden-State Similarity Predicts Re-Elicitation After Inoculation Prompting (opens in new tab)
+- id: d9400780b668 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-30T14:08 UTC
+- url: https://luma.com/lz0lj3nc
+- excerpt: Expert talk: Rose Nayoung Kwon presents Hidden-State Similarity Predicts Re-Elicitation After Inoculation Prompting Expert talk at Ω Labs: arrival from 18:00, then Rose Nayoung Kwon (Université Laval, Mila) presents at 18:15. Join us in person or online. The talk covers the paper Hidden-State Similarity Predicts Re-Elicitation After Inoculation Prompting. Training a language model on a narrow harmful task can make it misbehave far more broadly. Inoculation prompting reduces this by asking for the unwanted behavior explicitly during training, but some prompts can bring the behavior back later. 
+
+## PauseAI UCL: Declaration of AI Emergency (opens in new tab)
+- id: edceb9125ae7 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-30T14:08 UTC
+- url: https://luma.com/lfkyhavs
+- excerpt: PauseAI UCL: Declaration of AI Emergency Registration Approval Required Your registration is subject to host approval. About Event Students across the UK are waking up to a hard truth: the companies racing to build superintelligent AI have no reliable way to control it. PauseAI is partnering with UCL students to call on the UCL Students' Union to declare an AI Emergency! This workshop gives students a chance to learn about AI safety, emerging threats, and what can be done about them. Students will learn how to make their voices heard on AI Safety to British politicians. The event shall begin w
 
 ## Shorter timelines don’t justify myopic planning
 - id: 7e08c65e7b4d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-30T09:26 UTC

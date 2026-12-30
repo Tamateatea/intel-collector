@@ -1,5 +1,49 @@
 [
  {
+  "id": "e1e5254bf04d",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/kBcXBTJJowDfS8LSS/living-human-brain-cells-rented-as-cloud-compute-and-two",
+  "title": "Living human brain cells rented as cloud compute, and two open European consultations in January",
+  "published": "2026-12-30",
+  "first_seen": "2026-12-30T14:08:28.919624+00:00",
+  "summary": "Published on December 29, 2026 11:59 AM GMT The National University of Singapore has had since August a computer rack available remotely which contains twenty units containing about sixteen million live human neurons derived from stem cells with the company intending to expand this approach worldwide alongside remote wetware systems in Switzerland and the United States. These computations could be done better and cheaper using normal computer chips and there is currently no way of independently detecting suffering in large scale live human neuronal systems trained with random electrical stimul",
+  "text_chars": 2366
+ },
+ {
+  "id": "d1c6b88ff270",
+  "source": "aisafety.com events",
+  "layer": "Opportunity board",
+  "url": "https://luma.com/6r3cbgix",
+  "title": "SF In-Person Meeting (opens in new tab)",
+  "published": null,
+  "first_seen": "2026-12-30T14:08:28.919624+00:00",
+  "summary": "",
+  "text_chars": 531
+ },
+ {
+  "id": "d9400780b668",
+  "source": "aisafety.com events",
+  "layer": "Opportunity board",
+  "url": "https://luma.com/lz0lj3nc",
+  "title": "Hidden-State Similarity Predicts Re-Elicitation After Inoculation Prompting (opens in new tab)",
+  "published": null,
+  "first_seen": "2026-12-30T14:08:28.919624+00:00",
+  "summary": "",
+  "text_chars": 1874
+ },
+ {
+  "id": "edceb9125ae7",
+  "source": "aisafety.com events",
+  "layer": "Opportunity board",
+  "url": "https://luma.com/lfkyhavs",
+  "title": "PauseAI UCL: Declaration of AI Emergency (opens in new tab)",
+  "published": null,
+  "first_seen": "2026-12-30T14:08:28.919624+00:00",
+  "summary": "",
+  "text_chars": 705
+ },
+ {
   "id": "7e08c65e7b4d",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
