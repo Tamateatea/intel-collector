@@ -1,5 +1,16 @@
 [
  {
+  "id": "77b6403e10ec",
+  "source": "aisafety.com events",
+  "layer": "Opportunity board",
+  "url": "https://luma.com/pr8jyr2a",
+  "title": "PauseAI Stuttgart Meetup (opens in new tab)",
+  "published": null,
+  "first_seen": "2026-12-30T15:04:40.912670+00:00",
+  "summary": "",
+  "text_chars": 425
+ },
+ {
   "id": "e1e5254bf04d",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
@@ -702,16 +713,5 @@
   "first_seen": "2026-12-27T17:59:52.469222+00:00",
   "summary": "Published on December 27, 2026 4:24 PM GMT A billion years ago in March of this year, Scott Alexander wrote a post called Every Debate On Pausing AI : SUPPORTER: America needs to start talking to China to come up with a bilateral agreement to pause AI. The agreement would need to be transparent, mutually enforceable, and… OPPONENT: We can’t unilaterally pause AI! China would destroy us! SUPPORTER: As I said, we need to start negotiating a bilateral agreement so that both sides will… OPPONENT: You fool! Don’t you know that while we unilaterally pause AI, China will be racing ahead and using the",
   "text_chars": 11341
- },
- {
-  "id": "e3a8fee020e0",
-  "source": "aisafety.com events",
-  "layer": "Opportunity board",
-  "url": "https://chicagoalignment.com/",
-  "title": "Chicago Symposium on AI Alignment (opens in new tab)",
-  "published": null,
-  "first_seen": "2026-12-27T14:14:36.128925+00:00",
-  "summary": "",
-  "text_chars": 1132
  }
 ]

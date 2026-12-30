@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-30 14:08 UTC. Items first seen in the last 72 hours, newest first: 65.
+Generated 2026-12-30 15:04 UTC. Items first seen in the last 72 hours, newest first: 65.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## PauseAI Stuttgart Meetup (opens in new tab)
+- id: 77b6403e10ec · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-30T15:04 UTC
+- url: https://luma.com/pr8jyr2a
+- excerpt: Pause-AI Stuttgart Meetup Hosted by Leroy Registration About Event Das erste Treffen von PauseAI Stuttgart! Wir lernen uns kennen. Für Personen, die neu dazukommen, gibt es eine kurze Einführung in KI-Risiken sowie in die Strategie, die PauseAI verfolgt. Dann besprechen wir gemeinsam erste lokale Aktionen. Jede:r ist willkommen, egal welcher Hintergrund oder Wissensstand! English speakers are welcome too! Gastgeber: Leroy
 
 ## Living human brain cells rented as cloud compute, and two open European consultations in January
 - id: e1e5254bf04d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-30T14:08 UTC
@@ -321,8 +326,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 23a5fa0e82cb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T17:59 UTC
 - url: https://forum.effectivealtruism.org/posts/9aDM8GAZbzCSHruyG/unilateral-pause-slowdown-is-fine-actually
 - excerpt: Published on December 27, 2026 4:24 PM GMT A billion years ago in March of this year, Scott Alexander wrote a post called Every Debate On Pausing AI : SUPPORTER: America needs to start talking to China to come up with a bilateral agreement to pause AI. The agreement would need to be transparent, mutually enforceable, and… OPPONENT: We can’t unilaterally pause AI! China would destroy us! SUPPORTER: As I said, we need to start negotiating a bilateral agreement so that both sides will… OPPONENT: You fool! Don’t you know that while we unilaterally pause AI, China will be racing ahead and using the
-
-## Chicago Symposium on AI Alignment (opens in new tab)
-- id: e3a8fee020e0 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-27T14:14 UTC
-- url: https://chicagoalignment.com/
-- excerpt: Alignment researchers spread across graduate programs, faculty appointments, AI labs, nonprofits, and independent work need a venue to find collaborators and accelerate their research. We need more researchers working on alignment today as a counterbalance to the race for capabilities. Our hosts, the Siebel School of Computing and Data Science and UChicago XLab, draw on complementary strengths in computer science, engineering, mathematics, physics and economics. By connecting that base with independent researchers, nonprofits, and labs, the symposium aims to catalyze alignment research ideas i
