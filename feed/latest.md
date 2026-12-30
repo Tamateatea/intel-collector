@@ -1,6 +1,61 @@
 # Intel collector feed
-Generated 2026-12-29 23:08 UTC. Items first seen in the last 72 hours, newest first: 49.
+Generated 2026-12-30 00:05 UTC. Items first seen in the last 72 hours, newest first: 60.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## AI Safety only cares about nerds
+- id: f8ec288e6dbc · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
+- url: https://forum.effectivealtruism.org/posts/4T4krPNZdaEAaJEnh/ai-safety-only-cares-about-nerds
+- excerpt: Published on December 29, 2026 11:04 PM GMT This field of ours is only as good as the sensors on the end of its tendrils. When we consistently prioritise certain voices or skill sets, and undervalue other kinds of work, we cannot see what is missing, and limit our problem solving to specific domains. It is no coincidence that we find ourselves constantly firefighting, throwing plasters on huge gaping holes, experiencing cyclical landslides pouring resources into one (generalists) and then another (communications) and then another (grassroots engagement) and then —. It is also not surprising to
+
+## Executive Assistant, Lab Oversight and Policy
+- id: 5a3830296c19 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
+- url: https://www.effectivealtruism.org/opportunities/recOMIrrbcTh1ienJ
+- excerpt: Executive Assistant, Lab Oversight and Policy TransluceSan Francisco, CA AI safety & policy Junior (1-4 years) Full-time AI safety & policy Junior (1-4 years) Full-time Salary $120,000 - $160,000/year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Provide executive support to two senior AI policy and lab oversight leaders, managing schedules, communications, travel, and high-priority coordination. - Manage both executives’ calendars, protect focus time, and resolve scheduling conflicts - Triage inboxes, draft replies, and handle r
+
+## Executive Assistant, CEO
+- id: 374467348cd8 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec98JVawtcpBCIhk
+- excerpt: AI safety & policy Junior (1-4 years) Full-time Salary $120,000 - $160,000/year Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Support the CEO’s scheduling, inbox, travel, and presentations while helping run day-to-day office operations in a fast-growing San Francisco team. - Triage inboxes and manage a high-volume, fast-changing calendar - Coordinate board meeting scheduling, logistics, and external presentation materials - Manage logistics for meetings, travel, events, and stakeholder coordination - Help manage the info@ inbox
+
+## Chief Operating Officer
+- id: f4dfd6b922ba · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
+- url: https://www.effectivealtruism.org/opportunities/recedrTFLQZkVgFCI
+- excerpt: AI safety & policy Senior (10+ years) Full-time Salary $450,000 - $550,000/year Routes to impact Direct high impact on an important cause Description Lead the full operations function, including people, finance, compliance, legal, cybersecurity, and executive support. - Build and lead operations, legal, and security teams through rapid growth - Design leadership planning, decision-making, and people processes across the organization - Own budget, runway, scenario planning, fundraising operations, and major procurement negotiations - Oversee nonprofit compliance, governance, insurance, security
+
+## Scientific Lead, Human Flourishing
+- id: 6e005e567ede · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
+- url: https://www.effectivealtruism.org/opportunities/recQsPm3AboJejcsR
+- excerpt: Scientific Lead, Human Flourishing TransluceSan Francisco, CA Mental health & wellbeing AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Mental health & wellbeing AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $400,000 - $600,000/year Routes to impact Direct high impact on an important cause Description Lead research and evaluations on how AI systems affect users’ wellbeing, decisions, relationships, and other aspects of human flourishing. - Define the research agenda and lead public reports on AI’s societal impacts - Design and run human-subject studies 
+
+## Director of State Policy
+- id: 3e4bab9400bf · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
+- url: https://www.effectivealtruism.org/opportunities/recmKp5eWrLRIYert
+- excerpt: Director of State Policy FathomWashington, DC / Remote (US) AI safety & policy Mid (5-9 years) Full-time AI safety & policy Mid (5-9 years) Full-time Salary $190,000–$220,000/year Routes to impact Direct high impact on an important cause Description Lead state legislative campaigns on AI governance, owning strategy, advocacy, and outcomes across a portfolio of priority states. - Run two to five state campaigns, including hearings, briefings, and legislative relationship-building - Develop state-specific policy positions, model legislation, testimony, and guidance on AI governance - Track state
+
+## Vice President, Regulatory and Policy Development
+- id: 374f381185f1 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
+- url: https://www.effectivealtruism.org/opportunities/reci03wpH4VfpIZLz
+- excerpt: Vice President, Regulatory and Policy Development FathomWashington, DC / Berkeley, CA AI safety & policy Senior (10+ years) Full-time AI safety & policy Senior (10+ years) Full-time Salary $300,000-$325,000/year Routes to impact Direct high impact on an important cause Description Lead new AI governance initiatives and turn them into legislative and regulatory language with the CEO and policy team. - Draft policy frameworks, bill text, amendments, comments, and implementation language for state and federal contexts - Review pending AI bills for gaps, ambiguity, unintended consequences, and enf
+
+## Growth Manager
+- id: bc76712b0699 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
+- url: https://www.effectivealtruism.org/opportunities/recv5T53UlCzr0h7j
+- excerpt: Growth Manager SuccessifRemote Building effective altruism AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Building effective altruism AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Deadline 2027-01-25 Salary £79,300 to £89,200 per year Routes to impact Direct high impact on an important cause Description Own growth and outreach to reach mid-career and senior professionals considering a move into AI risk reduction. - Build the outreach plan, audience personas, and overall positioning - Develop referral partnerships with talent programs, communities, and organiz
+
+## Advisor, US-Focused
+- id: ce45dfe1eddb · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
+- url: https://www.effectivealtruism.org/opportunities/recEgbxy7Ph99zinl
+- excerpt: Advisor, US-Focused SuccessifRemote (US preferred) Building effective altruism AI safety & policy Mid (5-9 years) Full-time Part-time Building effective altruism AI safety & policy Mid (5-9 years) Full-time Part-time Deadline 2027-01-25 Salary $130,000/year Routes to impact Direct high impact on an important cause Description Advise mid-career and senior professionals transitioning into AI risk reduction, while building relationships with US hiring organizations. - Run individual advising sessions and tailored follow-up support for US-based advisees - Help candidates identify strengths, explor
+
+## Director of Operations
+- id: cb04459f9b67 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
+- url: https://www.effectivealtruism.org/opportunities/recoUWbK61qSi0kLP
+- excerpt: AI safety & policy Senior (10+ years) Full-time Deadline 2027-01-25 Salary £100,400 to £112,900/year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Lead operations end to end, building scalable systems across hiring, HR, finance, legal, security, and team support. - Run the 2027 hiring plan, including playbooks, applicant tracking, work tests, and onboarding - Take over HR administration, manage a Recruitment and HR lead, and build onboarding and performance processes - Own monthly close, annual budgeting, grant compliance, and fi
+
+## Intern, Operations
+- id: 12cdc0904532 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec8iBw8txVBd1KW3
+- excerpt: AI safety & policy Entry-level Internship Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Run operations for an AI robotics R&D facility, from assembling robots and setting up sensors to tracking inventory and keeping the space running smoothly. - Take on new projects such as setting up sensors or building package-tracking systems - Maintain and improve facility systems, including cleanliness, stocking, and security - Support day-to-day operations so the team is well fed and flourishing - Flexible internship length of one to six 
 
 ## The best and the worst time to be alive?
 - id: 47418cf1d857 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T22:12 UTC

@@ -1,5 +1,126 @@
 [
  {
+  "id": "f8ec288e6dbc",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/4T4krPNZdaEAaJEnh/ai-safety-only-cares-about-nerds",
+  "title": "AI Safety only cares about nerds",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-30T00:05:14.765246+00:00",
+  "summary": "Published on December 29, 2026 11:04 PM GMT This field of ours is only as good as the sensors on the end of its tendrils. When we consistently prioritise certain voices or skill sets, and undervalue other kinds of work, we cannot see what is missing, and limit our problem solving to specific domains. It is no coincidence that we find ourselves constantly firefighting, throwing plasters on huge gaping holes, experiencing cyclical landslides pouring resources into one (generalists) and then another (communications) and then another (grassroots engagement) and then —. It is also not surprising to",
+  "text_chars": 3477
+ },
+ {
+  "id": "5a3830296c19",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recOMIrrbcTh1ienJ",
+  "title": "Executive Assistant, Lab Oversight and Policy",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-30T00:05:14.765246+00:00",
+  "summary": "Transluce San Francisco, CA · Yesterday · AI safety & policy · Junior (1-4 years) · Full-time",
+  "text_chars": 970
+ },
+ {
+  "id": "374467348cd8",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/rec98JVawtcpBCIhk",
+  "title": "Executive Assistant, CEO",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-30T00:05:14.765246+00:00",
+  "summary": "Transluce San Francisco, CA · Yesterday · AI safety & policy · Junior (1-4 years) · Full-time",
+  "text_chars": 823
+ },
+ {
+  "id": "f4dfd6b922ba",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recedrTFLQZkVgFCI",
+  "title": "Chief Operating Officer",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-30T00:05:14.765246+00:00",
+  "summary": "Transluce San Francisco, CA · Yesterday · AI safety & policy · Senior (10+ years) · Full-time",
+  "text_chars": 778
+ },
+ {
+  "id": "6e005e567ede",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recQsPm3AboJejcsR",
+  "title": "Scientific Lead, Human Flourishing",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-30T00:05:14.765246+00:00",
+  "summary": "Transluce San Francisco, CA · Yesterday · Mental health & wellbeing · AI safety & policy · Mid (5-9 years) · Senior (10+ years) · Full-time",
+  "text_chars": 949
+ },
+ {
+  "id": "3e4bab9400bf",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recmKp5eWrLRIYert",
+  "title": "Director of State Policy",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-30T00:05:14.765246+00:00",
+  "summary": "Fathom Washington, DC / Remote (US) · Yesterday · AI safety & policy · Mid (5-9 years) · Full-time",
+  "text_chars": 999
+ },
+ {
+  "id": "374f381185f1",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/reci03wpH4VfpIZLz",
+  "title": "Vice President, Regulatory and Policy Development",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-30T00:05:14.765246+00:00",
+  "summary": "Fathom Washington, DC / Berkeley, CA · Yesterday · AI safety & policy · Senior (10+ years) · Full-time",
+  "text_chars": 1039
+ },
+ {
+  "id": "bc76712b0699",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recv5T53UlCzr0h7j",
+  "title": "Growth Manager",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-30T00:05:14.765246+00:00",
+  "summary": "Successif Remote · Yesterday · Building effective altruism · AI safety & policy · Junior (1-4 years) · Mid (5-9 years) · Full-time",
+  "text_chars": 925
+ },
+ {
+  "id": "ce45dfe1eddb",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recEgbxy7Ph99zinl",
+  "title": "Advisor, US-Focused",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-30T00:05:14.765246+00:00",
+  "summary": "Successif Remote (US preferred) · Yesterday · Building effective altruism · AI safety & policy · Mid (5-9 years) · Full-time · Part-time",
+  "text_chars": 997
+ },
+ {
+  "id": "cb04459f9b67",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/recoUWbK61qSi0kLP",
+  "title": "Director of Operations",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-30T00:05:14.765246+00:00",
+  "summary": "Successif Remote · Yesterday · AI safety & policy · Senior (10+ years) · Full-time",
+  "text_chars": 957
+ },
+ {
+  "id": "12cdc0904532",
+  "source": "EA Opportunities Board",
+  "layer": "Jobs",
+  "url": "https://www.effectivealtruism.org/opportunities/rec8iBw8txVBd1KW3",
+  "title": "Intern, Operations",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-30T00:05:14.765246+00:00",
+  "summary": "Robocurve San Francisco, CA · Yesterday · AI safety & policy · Entry-level · Internship",
+  "text_chars": 764
+ },
+ {
   "id": "47418cf1d857",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
