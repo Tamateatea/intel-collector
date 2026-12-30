@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-30 08:30 UTC. Items first seen in the last 72 hours, newest first: 62.
+Generated 2026-12-30 09:26 UTC. Items first seen in the last 72 hours, newest first: 62.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Shorter timelines don’t justify myopic planning
+- id: 7e08c65e7b4d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-30T09:26 UTC
+- url: https://forum.effectivealtruism.org/posts/SPpfy6cLGJq5bFv23/shorter-timelines-don-t-justify-myopic-planning
+- excerpt: Published on December 30, 2026 9:23 AM GMT I’ll start with a brief story about a conversation I had with a grantmaker about funding work on AI alignment. They said that the project sounded interesting, but it was likely to take a year or more to bear fruit, and timelines are short so they want to focus on things that can help deal with that. I’ve been thinking about that a lot, because I think it’s not necessarily wrong, but it is emblematic of types of mistakes I’m seeing quite a lot. I agree timelines are plausibly short, and I still think the reactions I've seen make some strategic or conce
 
 ## 🔮 What to watch in the AI economy in 2027
 - id: 466ff60f987e · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-30 · first seen: 2026-12-30T08:30 UTC
@@ -306,8 +311,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 06589affdcfb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T09:31 UTC
 - url: https://forum.effectivealtruism.org/posts/Cr4hJKSdW92ZLv9c2/p-doom-is-silly
 - excerpt: Published on December 27, 2026 8:56 AM GMT [Subtitle.] Separating AI Safety from Science Fiction This is a crosspost for p(Doom) Is Stupid by Ted Nordhaus and Alex Trembath, which was published in The Ecomodernist on 18 November 2026. The development of broadly applicable large language models by frontier artificial intelligence companies has sparked a recursive debate about safety and existential risk that does not appear to be making us any smarter. Recent months have brought breathless new reports of agents behaving in unexpected and frightening ways, followed in short order by “debunkings”
-
-## I do not consent
-- id: 3624252bc80d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T08:34 UTC
-- url: https://forum.effectivealtruism.org/posts/GKjGAepLjvWMv8TfK/i-do-not-consent
-- excerpt: Published on December 27, 2026 8:33 AM GMT Crossposted from LessWrong Suppose a patient in a hospital is diagnosed with a severe form of cancer. The doctors estimate the odds of them dying within a year as 20%. There's a somewhat risky operation to remove the cancer completely that has a 10% chance of going wrong, killing the patient in the process. The doctors decide that this is worth the risk, especially since the 10% are more of a theoretical value; no patient so far has died in a similiar operation. Since the patient has expressed fear of surgery before, the doctors expect them to decline
