@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-30 01:59 UTC. Items first seen in the last 72 hours, newest first: 62.
+Generated 2026-12-30 02:56 UTC. Items first seen in the last 72 hours, newest first: 61.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Anyone at Emory? I'm helping start an EA group there Jan 11–15
@@ -306,8 +306,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 22646ee67d9d · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-27 · first seen: 2026-12-27T07:37 UTC
 - url: https://www.exponentialview.co/p/key-reads-2026
 - excerpt: The team and I have picked our key reads from the 160 we have covered in our Sunday wondermissives this year. Three themes emerge from our choices. The first is the nature of superintelligence. The second is the adolescence of the technology and of the labs themselves. And the third is the cost of having such abundant intelligence to us as individuals and as a society. Here they are, plus ten other essays we loved but couldn’t categorize. Many are by people who write on Substack (thanks, , Sethi and !). Subscribe now Three ways to unlock science Before we get into our three themes, here’s my l
-
-## AI Safety Poland End of 2026 Updates
-- id: 138ebc329e0a · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-26 · first seen: 2026-12-27T02:51 UTC
-- url: https://forum.effectivealtruism.org/posts/EMd2XBmkTF6ecKAhk/ai-safety-poland-end-of-2026-updates
-- excerpt: Published on December 26, 2026 4:36 PM GMT This is a crosspost for https://aisafetyorgpl.substack.com/p/ai-safety-poland-end-of-2026-updates Our last update went out in April and back then we were a group of volunteers fiscally sponsored by EA Poland, with a half-time unpaid ED and a $4,800 BlueDot grant for meetups. In the months since, we became a foundation, got our first general-support grant and watched quite a few people from our community land fellowships and roles. But we’re proudest of Warsaw AI Safety Day 🥹 It was the first time so many of us were in one place, and 12 months earlier 
