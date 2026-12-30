@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-30 01:02 UTC. Items first seen in the last 72 hours, newest first: 60.
+Generated 2026-12-30 01:59 UTC. Items first seen in the last 72 hours, newest first: 62.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Anyone at Emory? I'm helping start an EA group there Jan 11–15
+- id: 015efc058d9c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-30T01:59 UTC
+- url: https://forum.effectivealtruism.org/posts/Xsz9d2Qp3aNKdqDo9/anyone-at-emory-i-m-helping-start-an-ea-group-there-jan-11
+- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/Xsz9d2Qp3aNKdqDo9/anyone-at-emor]
+
+## Should you be vegan? Scrutinizing the four strongest arguments
+- id: f4ede45f70b8 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-30T01:59 UTC
+- url: https://forum.effectivealtruism.org/posts/qmdweMZcQ2ycu8Mp6/should-you-be-vegan-scrutinizing-the-four-strongest
+- excerpt: Published on December 30, 2026 1:10 AM GMT This is an adapted version of a post from my Substack . I used Claude minimally to make it appropriate for the EA forum - the original post is entirely human-written. Summary EAs are largely split as to whether they think it’s important to be vegan. Here I assess what I take to be the four strongest arguments for veganism: To decrease consumer demand for animal products. To influence others to become vegan, multiplying the consumer-demand effect. Internalizing the value of animal lives , to ensure that you have the right motivations and emotional reac
 
 ## AI Safety only cares about nerds
 - id: f8ec288e6dbc · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
