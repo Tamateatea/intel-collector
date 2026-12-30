@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-30 17:54 UTC. Items first seen in the last 72 hours, newest first: 67.
+Generated 2026-12-30 18:49 UTC. Items first seen in the last 72 hours, newest first: 67.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## How 6G technology could end privacy as we know it
+- id: 39bbf44992c0 · source: POLITICO Europe health care · layer: News · published: 2026-12-24 · first seen: 2026-12-30T18:49 UTC
+- url: https://www.politico.eu/article/how-6g-technology-could-end-privacy-as-we-know-it
+- excerpt: The next generation of mobile communications, 6G, could turn powerful enough to detect a person’s breathing and heartbeat. While such capabilities could be vital in rescue operations, experts are now warning it risks violating privacy in a whole new way. The technology set to succeed 5G in the coming decade will be the world’s next wave in connectivity. Telecom operators in Europe are gearing up for it, ramping up research and development. 6G promises to bring autonomous driving, holographic communication, and connected robots closer to everyday reality. But there’s one striking new capability
 
 ## WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak:...
 - id: 412de111a8f6 · source: WHO news · layer: Government · published: 2026-12-24 · first seen: 2026-12-30T17:54 UTC
@@ -331,8 +336,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: f06999b130b5 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T18:57 UTC
 - url: https://forum.effectivealtruism.org/posts/eps45KGFt4ZWf8pfr/animal-advocacy-africa-s-2025-26-review-and-strategy-for
 - excerpt: Published on December 27, 2026 6:53 PM GMT This review covers our 2025/26 fiscal year, October 2025 to September 2026. It's our first full year on the new model we described in last year's review , so a lot of what follows is about what we learned from testing new programmes. At the end, we summarise our plans for 2026/27. Our full strategy for 2026/27 is now public as well. As always, the main point of this review is accountability and learning. We're trying to be honest about what worked and what didn't, and we'd really appreciate your feedback (see the end of this post ). We used Claude to 
-
-## Unilateral Pause/Slowdown Is Fine, Actually
-- id: 23a5fa0e82cb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T17:59 UTC
-- url: https://forum.effectivealtruism.org/posts/9aDM8GAZbzCSHruyG/unilateral-pause-slowdown-is-fine-actually
-- excerpt: Published on December 27, 2026 4:24 PM GMT A billion years ago in March of this year, Scott Alexander wrote a post called Every Debate On Pausing AI : SUPPORTER: America needs to start talking to China to come up with a bilateral agreement to pause AI. The agreement would need to be transparent, mutually enforceable, and… OPPONENT: We can’t unilaterally pause AI! China would destroy us! SUPPORTER: As I said, we need to start negotiating a bilateral agreement so that both sides will… OPPONENT: You fool! Don’t you know that while we unilaterally pause AI, China will be racing ahead and using the
