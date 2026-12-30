@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-30 02:56 UTC. Items first seen in the last 72 hours, newest first: 61.
+Generated 2026-12-30 03:51 UTC. Items first seen in the last 72 hours, newest first: 62.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Weight-Space Programming as Compilation
+- id: 765c63d68d85 · source: arXiv biosecurity papers · layer: Paper feed · published: 2026-12-29 · first seen: 2026-12-30T03:51 UTC
+- url: https://arxiv.org/abs/2612.46094v1
+- excerpt: Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM-written floats. From a compilation perspective, the main WSP tasks reduce to simple deterministic o
 
 ## Anyone at Emory? I'm helping start an EA group there Jan 11–15
 - id: 015efc058d9c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-30T01:59 UTC
