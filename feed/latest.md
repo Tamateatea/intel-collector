@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-30 18:49 UTC. Items first seen in the last 72 hours, newest first: 67.
+Generated 2026-12-30 19:45 UTC. Items first seen in the last 72 hours, newest first: 66.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## How 6G technology could end privacy as we know it
@@ -331,8 +331,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 2b472b69a4c6 · source: POLITICO Europe health care · layer: News · published: 2026-12-15 · first seen: 2026-12-28T04:26 UTC
 - url: https://www.politico.eu/article/europes-china-hawks-soften-just-as-brussels-gets-tough
 - excerpt: BRUSSELS — Two of Europe’s most outspoken China hawks are trying to mend fences with Beijing just as the European Union is preparing to get tougher on the Asian economic powerhouse. New governments in Lithuania and the Czech Republic are seeking to reset relations after years of diplomatic friction over their close ties with Taiwan. That shift is particularly awkward for Lithuania, which takes over the rotating presidency of the Council of the EU in January and will be tasked with steering negotiations on a package of legislation designed to reduce Europe’s economic dependence on China.
-
-## Animal Advocacy Africa's 2025/26 Review and Strategy for 2026/27
-- id: f06999b130b5 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T18:57 UTC
-- url: https://forum.effectivealtruism.org/posts/eps45KGFt4ZWf8pfr/animal-advocacy-africa-s-2025-26-review-and-strategy-for
-- excerpt: Published on December 27, 2026 6:53 PM GMT This review covers our 2025/26 fiscal year, October 2025 to September 2026. It's our first full year on the new model we described in last year's review , so a lot of what follows is about what we learned from testing new programmes. At the end, we summarise our plans for 2026/27. Our full strategy for 2026/27 is now public as well. As always, the main point of this review is accountability and learning. We're trying to be honest about what worked and what didn't, and we'd really appreciate your feedback (see the end of this post ). We used Claude to 
