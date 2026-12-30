@@ -669,16 +669,5 @@
   "first_seen": "2026-12-27T14:14:36.128925+00:00",
   "summary": "",
   "text_chars": 1132
- },
- {
-  "id": "06589affdcfb",
-  "source": "EA Forum all posts (RSS)",
-  "layer": "Opportunity board",
-  "url": "https://forum.effectivealtruism.org/posts/Cr4hJKSdW92ZLv9c2/p-doom-is-silly",
-  "title": "p(Doom) Is Silly",
-  "published": "2026-12-27",
-  "first_seen": "2026-12-27T09:31:04.745539+00:00",
-  "summary": "Published on December 27, 2026 8:56 AM GMT [Subtitle.] Separating AI Safety from Science Fiction This is a crosspost for p(Doom) Is Stupid by Ted Nordhaus and Alex Trembath, which was published in The Ecomodernist on 18 November 2026. The development of broadly applicable large language models by frontier artificial intelligence companies has sparked a recursive debate about safety and existential risk that does not appear to be making us any smarter. Recent months have brought breathless new reports of agents behaving in unexpected and frightening ways, followed in short order by “debunkings”",
-  "text_chars": 25000
  }
 ]

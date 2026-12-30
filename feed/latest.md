@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-30 09:26 UTC. Items first seen in the last 72 hours, newest first: 62.
+Generated 2026-12-30 10:22 UTC. Items first seen in the last 72 hours, newest first: 61.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Shorter timelines don’t justify myopic planning
@@ -306,8 +306,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: e3a8fee020e0 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-27T14:14 UTC
 - url: https://chicagoalignment.com/
 - excerpt: Alignment researchers spread across graduate programs, faculty appointments, AI labs, nonprofits, and independent work need a venue to find collaborators and accelerate their research. We need more researchers working on alignment today as a counterbalance to the race for capabilities. Our hosts, the Siebel School of Computing and Data Science and UChicago XLab, draw on complementary strengths in computer science, engineering, mathematics, physics and economics. By connecting that base with independent researchers, nonprofits, and labs, the symposium aims to catalyze alignment research ideas i
-
-## p(Doom) Is Silly
-- id: 06589affdcfb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T09:31 UTC
-- url: https://forum.effectivealtruism.org/posts/Cr4hJKSdW92ZLv9c2/p-doom-is-silly
-- excerpt: Published on December 27, 2026 8:56 AM GMT [Subtitle.] Separating AI Safety from Science Fiction This is a crosspost for p(Doom) Is Stupid by Ted Nordhaus and Alex Trembath, which was published in The Ecomodernist on 18 November 2026. The development of broadly applicable large language models by frontier artificial intelligence companies has sparked a recursive debate about safety and existential risk that does not appear to be making us any smarter. Recent months have brought breathless new reports of agents behaving in unexpected and frightening ways, followed in short order by “debunkings”
