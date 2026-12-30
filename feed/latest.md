@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-30 07:34 UTC. Items first seen in the last 72 hours, newest first: 62.
+Generated 2026-12-30 08:30 UTC. Items first seen in the last 72 hours, newest first: 62.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## 🔮 What to watch in the AI economy in 2027
+- id: 466ff60f987e · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-30 · first seen: 2026-12-30T08:30 UTC
+- url: https://www.exponentialview.co/p/ai-economy-2027
+- excerpt: 🔮 What to watch in the AI economy in 2027 $200 billion of AI spend and the signals that matter for the year ahead Subscribe for free to continue reading Enter your email and get every post from Exponential View. Enter your email and get every post from Exponential View.
 
 ## Weight-Space Programming as Compilation
 - id: 765c63d68d85 · source: arXiv biosecurity papers · layer: Paper feed · published: 2026-12-29 · first seen: 2026-12-30T03:51 UTC
@@ -306,8 +311,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 3624252bc80d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-27T08:34 UTC
 - url: https://forum.effectivealtruism.org/posts/GKjGAepLjvWMv8TfK/i-do-not-consent
 - excerpt: Published on December 27, 2026 8:33 AM GMT Crossposted from LessWrong Suppose a patient in a hospital is diagnosed with a severe form of cancer. The doctors estimate the odds of them dying within a year as 20%. There's a somewhat risky operation to remove the cancer completely that has a 10% chance of going wrong, killing the patient in the process. The doctors decide that this is worth the risk, especially since the 10% are more of a theoretical value; no patient so far has died in a similiar operation. Since the patient has expressed fear of surgery before, the doctors expect them to decline
-
-## 🔮 The reads that shaped our 2026
-- id: 22646ee67d9d · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-27 · first seen: 2026-12-27T07:37 UTC
-- url: https://www.exponentialview.co/p/key-reads-2026
-- excerpt: The team and I have picked our key reads from the 160 we have covered in our Sunday wondermissives this year. Three themes emerge from our choices. The first is the nature of superintelligence. The second is the adolescence of the technology and of the labs themselves. And the third is the cost of having such abundant intelligence to us as individuals and as a society. Here they are, plus ten other essays we loved but couldn’t categorize. Many are by people who write on Substack (thanks, , Sethi and !). Subscribe now Three ways to unlock science Before we get into our three themes, here’s my l
