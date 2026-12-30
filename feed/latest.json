@@ -1,5 +1,16 @@
 [
  {
+  "id": "412de111a8f6",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/publications/i/item/B10003",
+  "title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak:...",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-30T17:54:00.808096+00:00",
+  "summary": "",
+  "text_chars": 1165
+ },
+ {
   "id": "2953a2d9aed8",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",

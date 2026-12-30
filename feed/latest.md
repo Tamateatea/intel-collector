@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-30 16:57 UTC. Items first seen in the last 72 hours, newest first: 66.
+Generated 2026-12-30 17:54 UTC. Items first seen in the last 72 hours, newest first: 67.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak:...
+- id: 412de111a8f6 · source: WHO news · layer: Government · published: 2026-12-24 · first seen: 2026-12-30T17:54 UTC
+- url: https://www.who.int/publications/i/item/B10003
+- excerpt: WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak: interim guidance, 29 December 2026 Overview This interim guidance updates WHO recommendations on the use of the licensed Ebola vaccine Ervebo® during Bundibugyo virus disease (BVD) outbreaks, following the review of additional evidence by the Strategic Advisory Group of Experts (SAGE) on Immunization on 15 December 2026. The guidance assesses emerging evidence from animal challenge studies, human immunological studies and observational vaccine effectiveness studies, alongside benefit–risk, eth
 
 ## The extreme poverty line is $3 a day (up from $2.15)
 - id: 2953a2d9aed8 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-30T16:57 UTC
