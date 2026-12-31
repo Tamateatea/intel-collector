@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-31 03:11 UTC. Items first seen in the last 72 hours, newest first: 73.
+Generated 2026-12-31 04:06 UTC. Items first seen in the last 72 hours, newest first: 73.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models
