@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-31 16:11 UTC. Items first seen in the last 72 hours, newest first: 89.
+Generated 2026-12-31 17:07 UTC. Items first seen in the last 72 hours, newest first: 87.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Sorry, Dickens: The Overlooked Health Benefits of Moving to the City
@@ -436,13 +436,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: c2e8ee40b98f · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T17:50 UTC
 - url: https://forum.effectivealtruism.org/posts/LnPMoMy9TdRDoGhBQ/the-best-ai-safety-plan-might-be-civilizational-resilience
 - excerpt: Published on December 28, 2026 5:20 PM GMT TL;DR The main paths I see (racing, or an international moratorium) each have a very low chance of avoiding extinction and reaching good values. Some of the steps they need are especially unlikely. Time seems valuable for improving those values, but a pause forces a governance solution that I doubt governments will agree on. So I think a more robust, neglected and tractable intervention is civilizational resilience: preparing to resist, recover from, and rebuild after civilizational collapses. Benefits of a pause My biggest crux with some EAs I've bee
-
-## A research community under pressure: the Bletchley Park parallel
-- id: 4fb1f7853c9d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T16:54 UTC
-- url: https://forum.effectivealtruism.org/posts/fTT2b7ifkRnddezbu/a-research-community-under-pressure-the-bletchley-park
-- excerpt: Published on December 28, 2026 4:45 PM GMT Written in a personal capacity, cross-posted from Otherwise . I’ve been thinking about what can help the AI safety field do their best work during intense and stressful times. I dug into a research community that seems parallel to me: the UK’s codebreaking effort at Bletchley Park during WWII. It’s best known as the place where Alan Turing and others developed early computers, in order to crack German codes. I found some motivation and comfort in looking to these people who worked hard during a dangerous and frightening time. Unless otherwise cited, m
-
-## 52 Fun Facts We Learned Making ChinaTalk in 2026
-- id: cc917f43904e · source: ChinaTalk · layer: Substack · published: 2026-12-28 · first seen: 2026-12-28T16:54 UTC
-- url: https://www.chinatalk.media/p/52-fun-facts-we-learned-making-chinatalk
-- excerpt: Every ChinaTalk interview begins with an introduction of our guest, usually someone with a fairly intimidating set of credentials. In keeping with tradition: To wrap up 2026, we have ChinaTalk editor Phoebe Chow, a mom who works on transcripts whenever she’s not doing laundry or pestering her children to practice piano. She has a PhD in International His…
