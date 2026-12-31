@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-31 20:51 UTC. Items first seen in the last 72 hours, newest first: 86.
+Generated 2026-12-31 21:46 UTC. Items first seen in the last 72 hours, newest first: 85.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Report of the nineteenth meeting of the Strategic and Technical Advisory Group for Neglected Tropical...
@@ -426,8 +426,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: dbe9149b04d0 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-28 · first seen: 2026-12-29T00:31 UTC
 - url: https://europepmc.org/article/MED/43245378
 - excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43245378' For more information check: https://de]
-
-## Spreading AI safety debates to the public: Announcing my SPAR project results
-- id: 81a7f9034d8d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-28T21:34 UTC
-- url: https://forum.effectivealtruism.org/posts/c6pR2kt7sSoa6SpKw/spreading-ai-safety-debates-to-the-public-announcing-my-spar
-- excerpt: Published on December 27, 2026 11:52 PM GMT I curated what I believed to be the most important pieces of evidence in AI safety, which support affirmative and negative arguments for two of the most important questions in AI safety. I synthesized this information into two packets, both of which are linked below. I posted this on LessWrong and my Substack but I have not recieved much feedback from EAs on these sites just yet. I am now turning to the Forum for any advice toward publicizing these packets! I believe everyone has answers to these questions if they have been involved in AI safety for 
