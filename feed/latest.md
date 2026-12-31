@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-31 14:20 UTC. Items first seen in the last 72 hours, newest first: 87.
+Generated 2026-12-31 15:16 UTC. Items first seen in the last 72 hours, newest first: 89.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Sorry, Dickens: The Overlooked Health Benefits of Moving to the City
+- id: 234d5111321a · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-31 · first seen: 2026-12-31T15:16 UTC
+- url: https://forum.effectivealtruism.org/posts/L267qgdn6AmeT78xr/sorry-dickens-the-overlooked-health-benefits-of-moving-to
+- excerpt: Published on December 31, 2026 3:15 PM GMT Crossposted from my Substack as part of a series on rural-to-urban migration programs in Africa. In my last post , I found that a cheap program nudging Kenyans to move to Nairobi needed to produce ~20% income gains to clear GiveWell's bar. This one considers what happens when you add potential health benefits. Picture people moving to African cities, and you might imagine Dickens: crowded slums, foul water, and disease. Sometimes that really is the case. But in many of these cities, malaria is rare and a clinic is never far away. So who wins in the ba
+
+## Global Risk Article Blog Pentagon Report Says Chinese Warhead Production Continues At Slower Pace The Pentagon’s annual report on Chinese military developments says China’s nuclear warhead stockpile g
+- id: d6b3e6394d32 · source: Federation of American Scientists · layer: Organisation · published: 2026-12-31 · first seen: 2026-12-31T15:16 UTC
+- url: https://fas.org/publication/pentagon-report-says-chinese-warhead-production-continues-at-slower-pace
+- excerpt: Pentagon Report Says Chinese Warhead Production Continues At Slower Pace The Pentagon’s annual report on Chinese military developments says China’s nuclear warhead stockpile grew only “slightly” in 2025, “remained in the 600s,” and that the warhead production rate “remained lower in 2025 than in previous years, a trend that began in 2024.” The Pentagon has previously projected that China could have up to 700 deliverable warheads by 2027, at least 1,000 warheads by 2030, and potentially 1,500 warheads by 2035. Officials have since stopped using the 1,500-warhead projection and the 1,000-warhead
 
 ## The Time You Didn’t Hear
 - id: 9310acbbfe52 · source: Hyperdimensional (Dean Ball) · layer: Substack · published: 2026-12-31 · first seen: 2026-12-31T14:20 UTC
