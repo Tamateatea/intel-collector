@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-31 18:04 UTC. Items first seen in the last 72 hours, newest first: 87.
+Generated 2026-12-31 19:00 UTC. Items first seen in the last 72 hours, newest first: 86.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Report of the nineteenth meeting of the Strategic and Technical Advisory Group for Neglected Tropical...
@@ -431,8 +431,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 81a7f9034d8d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-27 · first seen: 2026-12-28T21:34 UTC
 - url: https://forum.effectivealtruism.org/posts/c6pR2kt7sSoa6SpKw/spreading-ai-safety-debates-to-the-public-announcing-my-spar
 - excerpt: Published on December 27, 2026 11:52 PM GMT I curated what I believed to be the most important pieces of evidence in AI safety, which support affirmative and negative arguments for two of the most important questions in AI safety. I synthesized this information into two packets, both of which are linked below. I posted this on LessWrong and my Substack but I have not recieved much feedback from EAs on these sites just yet. I am now turning to the Forum for any advice toward publicizing these packets! I believe everyone has answers to these questions if they have been involved in AI safety for 
-
-## I used 8.8B tokens and 1,700 agents to aggregate 208 million public records about Congress’s position on pacing AI
-- id: e144c3f8848c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T18:47 UTC
-- url: https://forum.effectivealtruism.org/posts/vLZM5rkofY6uRx5wv/i-used-8-8b-tokens-and-1-700-agents-to-aggregate-208-million
-- excerpt: Published on December 28, 2026 5:56 PM GMT Summary Over the last ~week, I used a lot of agents to scrape a huge amount of public information that provides signal about each member of Congress’s position on pacing AI & independent evaluators. The website has a lot of nice graphics and also mapped external players (e.g. PACs, lobbying groups). My goal was primarily to aggregate a mountain public information about members of Congress’ positions to help advocacy efforts be better informed and targeted; doing this seems like a potentially useful public good, even if it has many limitations. The res
