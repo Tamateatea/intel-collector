@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-31 12:27 UTC. Items first seen in the last 72 hours, newest first: 88.
+Generated 2026-12-31 13:24 UTC. Items first seen in the last 72 hours, newest first: 87.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Chemical/biological warfare preparedness of the Armed Forces Capital Hospital of the Republic of Korea.
@@ -436,8 +436,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 1e61f5b1574b · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T14:03 UTC
 - url: https://forum.effectivealtruism.org/posts/yFfcGdBZhXePqYPYq/ea-dublin-is-launching-and-looking-for-volunteers
 - excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/yFfcGdBZhXePqYPYq/ea-dublin-is-l]
-
-## Their Recovery, His Greatest Victory 28 December 2026 | Impact Story, Stories of Impact
-- id: 4875849e0069 · source: Africa CDC news · layer: Government · published: 2026-12-28 · first seen: 2026-12-28T13:05 UTC
-- url: https://africacdc.org/news-item/their-recovery-his-greatest-victory
-- excerpt: From Mongbwalu to Beni, Ebola case management expert Bonheur Ndoko shares his daily fight for his patients, his personal sacrifices, moments of sorrow and the immense joy of seeing a life saved. There are smiles Bonheur Ndoko will never forget. They belong to patients who, after days of battling Ebola, gradually regain their strength, begin eating again and finally receive confirmation of their recovery. For this Ebola case management expert, these moments give meaning to the long working days, personal sacrifices and risks he faces daily. After serving in Mongbwalu, in Ituri Province, Bonheur
