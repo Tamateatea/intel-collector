@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-31 04:06 UTC. Items first seen in the last 72 hours, newest first: 73.
+Generated 2026-12-31 05:01 UTC. Items first seen in the last 72 hours, newest first: 73.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## I no longer recommend Alexandre Kids brand eggs
+- id: 1600def59a44 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-31 · first seen: 2026-12-31T05:01 UTC
+- url: https://forum.effectivealtruism.org/posts/qyXtKheibasTRzTqq/i-no-longer-recommend-alexandre-kids-brand-eggs
+- excerpt: Published on December 31, 2026 4:40 AM GMT In a previous post , I recommended "Alexandre Kids" brand eggs from Alexandre Family Farm based on the welfare of their laying hens. I no longer recommend this brand: while I have no direct evidence that Alexandre mistreats their chickens, the farm has substantiated allegations of mistreatment of dairy cows, and has lost two welfare-related certifications for both their dairy and eggs. Alexandre Family Farm has substantiated claims of abuse of their dairy cows In April 2024, three months after I wrote my egg recommendations post, an advocacy group cal
 
 ## Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models
 - id: d04a05b2fb25 · source: arXiv biosecurity papers · layer: Paper feed · published: 2026-12-30 · first seen: 2026-12-31T03:11 UTC
@@ -361,8 +366,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: c94030c88ada · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T07:25 UTC
 - url: https://forum.effectivealtruism.org/posts/8B7ZhFNnWMZkPprfu/ai-safety-needs-a-political-advocacy-pipeline
 - excerpt: Published on December 28, 2026 7:16 AM GMT Government action is a priority for AI safety, we need more people who are good at getting governments to do things (good at advocacy) and we therefore need to develop the talent infrastructure to upskill and get more people working on political advocacy as well as draw in experienced professionals. Government action on AI safety is important & there’s work to be done The AI safety community is increasingly worried about short timelines and how close we may be to recursive self improvement. We can’t rely on the labs to slow themselves down - either no
-
-## Europe’s China hawks soften just as Brussels gets tough
-- id: 2b472b69a4c6 · source: POLITICO Europe health care · layer: News · published: 2026-12-15 · first seen: 2026-12-28T04:26 UTC
-- url: https://www.politico.eu/article/europes-china-hawks-soften-just-as-brussels-gets-tough
-- excerpt: BRUSSELS — Two of Europe’s most outspoken China hawks are trying to mend fences with Beijing just as the European Union is preparing to get tougher on the Asian economic powerhouse. New governments in Lithuania and the Czech Republic are seeking to reset relations after years of diplomatic friction over their close ties with Taiwan. That shift is particularly awkward for Lithuania, which takes over the rotating presidency of the Council of the EU in January and will be tasked with steering negotiations on a package of legislation designed to reduce Europe’s economic dependence on China.
