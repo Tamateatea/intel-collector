@@ -1,5 +1,16 @@
 [
  {
+  "id": "005bdae2a4a5",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/b39r8gYrgyuusXcGS/my-2027-bingo-card",
+  "title": "My 2027 Bingo Card",
+  "published": "2026-12-31",
+  "first_seen": "2026-12-31T11:32:36.600493+00:00",
+  "summary": "Published on December 31, 2026 11:12 AM GMT In 2027, I think it’s reasonably likely that: AI makes Science ’s discovery of the year, outside mathematics (60%). A frontier lab says AI is doing essentially all its AI research (60%). OpenAI and Anthropic combined will reach over $1 trillion in annualised revenue run-rate (25%). Self-spreading AI is found in the wild (60%). An AI is caught trying to exfiltrate its own weights (32%). The US government restricts access to a leading lab’s best model for at least three months (50%). The President declares a national emergency over AI (50%). But I’d gi",
+  "text_chars": 12989
+ },
+ {
   "id": "864615e21cb1",
   "source": "aisafety.com events",
   "layer": "Opportunity board",
@@ -944,38 +955,5 @@
   "first_seen": "2026-12-28T12:07:38.724874+00:00",
   "summary": "This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. Earlier this year, we published an essay and an accompanying model explaining how solar’s learning curve creates a self-reinforcing loop, where every cost reduction opens a new market, and every new market funds the next",
   "text_chars": 17890
- },
- {
-  "id": "7cdf201d3305",
-  "source": "WHO news",
-  "layer": "Government",
-  "url": "https://www.who.int/news/item/17-12-2026-who-launches-new-playbook-on-using-behavioural-insights-to-enhance-social-media-health-campaigns",
-  "title": "17 December 2026 Departmental update WHO launches new playbook on using behavioural insights to enhance social media health campaigns",
-  "published": "2026-12-17",
-  "first_seen": "2026-12-28T11:10:48.736856+00:00",
-  "summary": "",
-  "text_chars": 2342
- },
- {
-  "id": "c10e64c49698",
-  "source": "WHO news",
-  "layer": "Government",
-  "url": "https://www.who.int/news/item/15-12-2026-new-publication--from-commitments-to-action-on-behavioural-sciences-in-public-health",
-  "title": "15 December 2026 Departmental update From commitments to action on behavioural sciences in public health",
-  "published": "2026-12-15",
-  "first_seen": "2026-12-28T11:10:48.736856+00:00",
-  "summary": "",
-  "text_chars": 1041
- },
- {
-  "id": "9741b55129a2",
-  "source": "Bulletin of the Atomic Scientists biosecurity",
-  "layer": "News",
-  "url": "https://thebulletin.org/2026/12/outbreaks-ai-slop-and-budget-cuts-a-year-of-biosecurity-setbacks",
-  "title": "Outbreaks, AI slop, and budget cuts: A year of biosecurity setbacks",
-  "published": "2026-12-28",
-  "first_seen": "2026-12-28T11:10:48.736856+00:00",
-  "summary": "",
-  "text_chars": 4449
  }
 ]

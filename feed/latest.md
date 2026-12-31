@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-31 10:36 UTC. Items first seen in the last 72 hours, newest first: 89.
+Generated 2026-12-31 11:32 UTC. Items first seen in the last 72 hours, newest first: 87.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## My 2027 Bingo Card
+- id: 005bdae2a4a5 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-31 · first seen: 2026-12-31T11:32 UTC
+- url: https://forum.effectivealtruism.org/posts/b39r8gYrgyuusXcGS/my-2027-bingo-card
+- excerpt: Published on December 31, 2026 11:12 AM GMT In 2027, I think it’s reasonably likely that: AI makes Science ’s discovery of the year, outside mathematics (60%). A frontier lab says AI is doing essentially all its AI research (60%). OpenAI and Anthropic combined will reach over $1 trillion in annualised revenue run-rate (25%). Self-spreading AI is found in the wild (60%). An AI is caught trying to exfiltrate its own weights (32%). The US government restricts access to a leading lab’s best model for at least three months (50%). The President declares a national emergency over AI (50%). But I’d gi
 
 ## AI Reality Check: Watch Party & Discussion (opens in new tab)
 - id: 864615e21cb1 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T10:36 UTC
@@ -431,18 +436,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 648a7f832020 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-28 · first seen: 2026-12-28T12:07 UTC
 - url: https://www.exponentialview.co/p/solar-after-sunset
 - excerpt: This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. Earlier this year, we published an essay and an accompanying model explaining how solar’s learning curve creates a self-reinforcing loop, where every cost reduction opens a new market, and every new market funds the next
-
-## 17 December 2026 Departmental update WHO launches new playbook on using behavioural insights to enhance social media health campaigns
-- id: 7cdf201d3305 · source: WHO news · layer: Government · published: 2026-12-17 · first seen: 2026-12-28T11:10 UTC
-- url: https://www.who.int/news/item/17-12-2026-who-launches-new-playbook-on-using-behavioural-insights-to-enhance-social-media-health-campaigns
-- excerpt: The World Health Organization (WHO) has published a new tool, "Using behavioural insights to enhance social media health campaigns: a playbook", providing practical guidance on how behavioural sciences can inform the design and evaluation of social media health campaigns. Social media has become an important channel for reaching people with health information and informing about health risks. However, communicating health risks effectively requires more than providing accurate information. Understanding how people perceive risks, interpret messages and make decisions is essential to developing
-
-## 15 December 2026 Departmental update From commitments to action on behavioural sciences in public health
-- id: c10e64c49698 · source: WHO news · layer: Government · published: 2026-12-15 · first seen: 2026-12-28T11:10 UTC
-- url: https://www.who.int/news/item/15-12-2026-new-publication--from-commitments-to-action-on-behavioural-sciences-in-public-health
-- excerpt: A new commentary, "Integrating behavioral science into public health systems: from commitments to actions, authored by members of the WHO Behavioural Insights Technical Advisory Group (TAG) and published in the American Journal of Tropical Medicine and Hygiene, highlights the importance of systematically integrating behavioural sciences into public health systems. Building on World Health Assembly resolution WHA76.7 on behavioural sciences for better health, the article discusses how countries can translate global commitments into measurable action. It highlights WHO's monitoring framework and
-
-## Outbreaks, AI slop, and budget cuts: A year of biosecurity setbacks
-- id: 9741b55129a2 · source: Bulletin of the Atomic Scientists biosecurity · layer: News · published: 2026-12-28 · first seen: 2026-12-28T11:10 UTC
-- url: https://thebulletin.org/2026/12/outbreaks-ai-slop-and-budget-cuts-a-year-of-biosecurity-setbacks
-- excerpt: By Matt Field | Analysis | December 28, 2026 AI slop in science. Cuts to global health aid. And a mysterious death at a plague research center in Siberia. This past year included setbacks in the collective endeavor to maintain a sane information ecosystem, common decency, and international transparency and cooperation on biological risk. Throughout 2026, the Bulletin ought to make sense of it all. Here’s a look back at some of the stories we published in the biosecurity vertical. Overlooked clues in a 2020 Chinese study suggest the COVID virus was discovered earlier than said Questions about t
