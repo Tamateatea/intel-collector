@@ -1,5 +1,27 @@
 [
  {
+  "id": "e4929b80bf3f",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/MED/43259196",
+  "title": "Chemical/biological warfare preparedness of the Armed Forces Capital Hospital of the Republic of Korea.",
+  "published": "2026-12-31",
+  "first_seen": "2026-12-31T12:27:55.252456+00:00",
+  "summary": "{\"journalTitle\": \"J Trauma Inj\", \"pubType\": \"journal article\", \"authorString\": \"Kim YJ, Hwang K, Park CY.\"}",
+  "text_chars": 156
+ },
+ {
+  "id": "bd8442d24f88",
+  "source": "ChinaTalk",
+  "layer": "Substack",
+  "url": "https://www.chinatalk.media/p/chinatalk-in-2026-and-2027",
+  "title": "ChinaTalk in 2026 and 2027",
+  "published": "2026-12-31",
+  "first_seen": "2026-12-31T12:27:55.252456+00:00",
+  "summary": "In Ezra Klein’s interview with Obama , the first ten minutes featured discussion of a US-China AI dialogue, pacing, and open vs closed weight models. What were topics it felt like only ChinaTalk covered five years ago are now the first things America’s sharpest living president and leading political podcaster discuss. This year of Jensen, Mythos, Huggingf… Read more",
+  "text_chars": 357
+ },
+ {
   "id": "005bdae2a4a5",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
@@ -944,16 +966,5 @@
   "first_seen": "2026-12-28T13:05:16.643348+00:00",
   "summary": "",
   "text_chars": 4831
- },
- {
-  "id": "648a7f832020",
-  "source": "Exponential View (Azeem Azhar)",
-  "layer": "Substack",
-  "url": "https://www.exponentialview.co/p/solar-after-sunset",
-  "title": "🔮 Solar after sunset",
-  "published": "2026-12-28",
-  "first_seen": "2026-12-28T12:07:38.724874+00:00",
-  "summary": "This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. Earlier this year, we published an essay and an accompanying model explaining how solar’s learning curve creates a self-reinforcing loop, where every cost reduction opens a new market, and every new market funds the next",
-  "text_chars": 17890
  }
 ]

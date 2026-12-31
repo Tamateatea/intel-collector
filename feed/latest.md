@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2026-12-31 11:32 UTC. Items first seen in the last 72 hours, newest first: 87.
+Generated 2026-12-31 12:27 UTC. Items first seen in the last 72 hours, newest first: 88.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Chemical/biological warfare preparedness of the Armed Forces Capital Hospital of the Republic of Korea.
+- id: e4929b80bf3f · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-31 · first seen: 2026-12-31T12:27 UTC
+- url: https://europepmc.org/article/MED/43259196
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43259196' For more information check: https://de]
+
+## ChinaTalk in 2026 and 2027
+- id: bd8442d24f88 · source: ChinaTalk · layer: Substack · published: 2026-12-31 · first seen: 2026-12-31T12:27 UTC
+- url: https://www.chinatalk.media/p/chinatalk-in-2026-and-2027
+- excerpt: In Ezra Klein’s interview with Obama, the first ten minutes featured discussion of a US-China AI dialogue, pacing, and open vs closed weight models. What were topics it felt like only ChinaTalk covered five years ago are now the first things America’s sharpest living president and leading political podcaster discuss. This year of Jensen, Mythos, Huggingf…
 
 ## My 2027 Bingo Card
 - id: 005bdae2a4a5 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-31 · first seen: 2026-12-31T11:32 UTC
@@ -431,8 +441,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 4875849e0069 · source: Africa CDC news · layer: Government · published: 2026-12-28 · first seen: 2026-12-28T13:05 UTC
 - url: https://africacdc.org/news-item/their-recovery-his-greatest-victory
 - excerpt: From Mongbwalu to Beni, Ebola case management expert Bonheur Ndoko shares his daily fight for his patients, his personal sacrifices, moments of sorrow and the immense joy of seeing a life saved. There are smiles Bonheur Ndoko will never forget. They belong to patients who, after days of battling Ebola, gradually regain their strength, begin eating again and finally receive confirmation of their recovery. For this Ebola case management expert, these moments give meaning to the long working days, personal sacrifices and risks he faces daily. After serving in Mongbwalu, in Ituri Province, Bonheur
-
-## 🔮 Solar after sunset
-- id: 648a7f832020 · source: Exponential View (Azeem Azhar) · layer: Substack · published: 2026-12-28 · first seen: 2026-12-28T12:07 UTC
-- url: https://www.exponentialview.co/p/solar-after-sunset
-- excerpt: This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s researchers are creating and using frontier AI models to explore big questions. Throughout the series, we’ll show how we used Gemini models to explore some of our own. Exponential View retains full editorial control over the research and analysis. Earlier this year, we published an essay and an accompanying model explaining how solar’s learning curve creates a self-reinforcing loop, where every cost reduction opens a new market, and every new market funds the next
