@@ -1,6 +1,26 @@
 # Intel collector feed
-Generated 2026-12-31 07:49 UTC. Items first seen in the last 72 hours, newest first: 73.
+Generated 2026-12-31 08:45 UTC. Items first seen in the last 72 hours, newest first: 77.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Demonstration in Gothenburg to pause AI (opens in new tab)
+- id: e878ca2a97b1 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T08:45 UTC
+- url: https://luma.com/wrrmvxgv
+- excerpt: Manifestation i Göteborg för att pausa AI Hosted by Tilde Registration About Event Välkomna till manifestation med PauseAI Göteborg! Vi står med banderoll, delar ut flygblad och pratar med förbipasserande om riskerna med AI och vikten av en paus i utvecklingen av de mest avancerade AI-systemen. Vi ses vid bron i Brunnsparken (mittemot Palace) kl. 11.00 lördagen den 2 januari.
+
+## Sacramento Day of Action: Demonstration & Vigil (opens in new tab)
+- id: e9d2dabe3f5d · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T08:45 UTC
+- url: https://luma.com/day-of-action
+- excerpt: Sacramento Day of Action: Demonstration at the Governor Inauguration & Vigil outside the Governor's Mansion On January 4, Governor Becerra will take office and the California Legislature will reconvene. Let us gather for a peaceful vigil on the sidewalk near the Governor's Mansion to remember the people who have already been harmed by AI, and let us recommit to protecting people with strong regulation. We will sing, chant, and hold candles as we urge Governor Becerra to call a special legislative session to pass a statewide pause on frontier AI development and other strong AI safety regulation
+
+## EA Netherlands UnConference Winter 2027 (opens in new tab)
+- id: f239cab48e45 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T08:45 UTC
+- url: https://luma.com/n0utmzyo
+- excerpt: EA Netherlands UnConference Winter 2027 The EA UnConference is back in Amsterdam on Saturday 16 January! Join us for a day of talks, workshops and discussions, all hosted by attendees. You can host one of the sessions too. Whether you work in an EA-related field or just finished an intro fellowship, you're welcome. There's plenty of room to get to know people one-on-one, explore ways to increase your impact, and take action. What to expect Sessions run by attendees: talks, workshops, discussions, Masterminds and more, across cause areas (AI safety, animal welfare, global health, x-risk, effect
+
+## Residency Poster Evening (opens in new tab)
+- id: b2d354164e3c · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T08:45 UTC
+- url: https://luma.com/impact-f05f
+- excerpt: Residency Poster Evening The Residency is Arcadia Impact's programme for students and graduates in London to begin their careers in AI safety. Residents work in teams on projects in three tracks: technical AI safety, AI governance and strategy, and AI ecosystem building. This is an informal evening for residents to share their work and answer your questions. Come by, look around and talk through the work with the people who did it. Drinks and snacks will be provided :) For those wondering whether the research will be relevant to their interests, I have included a list of short summaries for ea
 
 ## ControlAI Seattle Citizen Group Meeting (opens in new tab)
 - id: 6250399943b3 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T07:49 UTC
