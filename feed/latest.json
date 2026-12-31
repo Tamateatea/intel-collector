@@ -1,5 +1,16 @@
 [
  {
+  "id": "e9a09081401d",
+  "source": "WHO news",
+  "layer": "Government",
+  "url": "https://www.who.int/publications/i/item/9789240126701",
+  "title": "Report of the nineteenth meeting of the Strategic and Technical Advisory Group for Neglected Tropical...",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-31T18:04:01.108164+00:00",
+  "summary": "",
+  "text_chars": 1376
+ },
+ {
   "id": "234d5111321a",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
@@ -944,16 +955,5 @@
   "first_seen": "2026-12-28T18:47:33.693321+00:00",
   "summary": "Published on December 28, 2026 5:56 PM GMT Summary Over the last ~week, I used a lot of agents to scrape a huge amount of public information that provides signal about each member of Congress’s position on pacing AI & independent evaluators. The website has a lot of nice graphics and also mapped external players (e.g. PACs, lobbying groups). My goal was primarily to aggregate a mountain public information about members of Congress’ positions to help advocacy efforts be better informed and targeted; doing this seems like a potentially useful public good, even if it has many limitations. The res",
   "text_chars": 4493
- },
- {
-  "id": "c2e8ee40b98f",
-  "source": "EA Forum all posts (RSS)",
-  "layer": "Opportunity board",
-  "url": "https://forum.effectivealtruism.org/posts/LnPMoMy9TdRDoGhBQ/the-best-ai-safety-plan-might-be-civilizational-resilience",
-  "title": "The Best AI Safety Plan Might Be Civilizational Resilience",
-  "published": "2026-12-28",
-  "first_seen": "2026-12-28T17:50:56.324084+00:00",
-  "summary": "Published on December 28, 2026 5:20 PM GMT TL;DR The main paths I see (racing, or an international moratorium) each have a very low chance of avoiding extinction and reaching good values. Some of the steps they need are especially unlikely. Time seems valuable for improving those values, but a pause forces a governance solution that I doubt governments will agree on. So I think a more robust, neglected and tractable intervention is civilizational resilience: preparing to resist, recover from, and rebuild after civilizational collapses. Benefits of a pause My biggest crux with some EAs I've bee",
-  "text_chars": 10707
  }
 ]

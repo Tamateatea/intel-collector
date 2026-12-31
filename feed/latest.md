@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-31 17:07 UTC. Items first seen in the last 72 hours, newest first: 87.
+Generated 2026-12-31 18:04 UTC. Items first seen in the last 72 hours, newest first: 87.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Report of the nineteenth meeting of the Strategic and Technical Advisory Group for Neglected Tropical...
+- id: e9a09081401d · source: WHO news · layer: Government · published: 2026-12-21 · first seen: 2026-12-31T18:04 UTC
+- url: https://www.who.int/publications/i/item/9789240126701
+- excerpt: Report of the nineteenth meeting of the Strategic and Technical Advisory Group for Neglected Tropical Diseases, Geneva, Switzerland, 8−9 April 2026 Overview The 19th meeting of the Strategic and Technical Advisory Group for Neglected Tropical Diseases (STAG-NTD) was held at the headquarters of the World Health Organization (WHO) in Geneva, Switzerland, on 8–9 April 2026. The meeting reviewed the strategic priorities of the WHO Department of Malaria and Neglected Tropical Diseases, the impact of global funding cuts, progress in implementing previous STAG-NTD recommendations, preparations for th
 
 ## Sorry, Dickens: The Overlooked Health Benefits of Moving to the City
 - id: 234d5111321a · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-31 · first seen: 2026-12-31T15:16 UTC
@@ -431,8 +436,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: e144c3f8848c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T18:47 UTC
 - url: https://forum.effectivealtruism.org/posts/vLZM5rkofY6uRx5wv/i-used-8-8b-tokens-and-1-700-agents-to-aggregate-208-million
 - excerpt: Published on December 28, 2026 5:56 PM GMT Summary Over the last ~week, I used a lot of agents to scrape a huge amount of public information that provides signal about each member of Congress’s position on pacing AI & independent evaluators. The website has a lot of nice graphics and also mapped external players (e.g. PACs, lobbying groups). My goal was primarily to aggregate a mountain public information about members of Congress’ positions to help advocacy efforts be better informed and targeted; doing this seems like a potentially useful public good, even if it has many limitations. The res
-
-## The Best AI Safety Plan Might Be Civilizational Resilience
-- id: c2e8ee40b98f · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T17:50 UTC
-- url: https://forum.effectivealtruism.org/posts/LnPMoMy9TdRDoGhBQ/the-best-ai-safety-plan-might-be-civilizational-resilience
-- excerpt: Published on December 28, 2026 5:20 PM GMT TL;DR The main paths I see (racing, or an international moratorium) each have a very low chance of avoiding extinction and reaching good values. Some of the steps they need are especially unlikely. Time seems valuable for improving those values, but a pause forces a governance solution that I doubt governments will agree on. So I think a more robust, neglected and tractable intervention is civilizational resilience: preparing to resist, recover from, and rebuild after civilizational collapses. Benefits of a pause My biggest crux with some EAs I've bee
