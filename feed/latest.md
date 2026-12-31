@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-31 02:15 UTC. Items first seen in the last 72 hours, newest first: 72.
+Generated 2026-12-31 03:11 UTC. Items first seen in the last 72 hours, newest first: 73.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models
+- id: d04a05b2fb25 · source: arXiv biosecurity papers · layer: Paper feed · published: 2026-12-30 · first seen: 2026-12-31T03:11 UTC
+- url: https://arxiv.org/abs/2612.48044v1
+- excerpt: Representation-level probes are a candidate complement to similarity-based biosecurity screening of protein sequences, for example as monitors in agentic protein-design workflows, and deploying such a monitor requires evidence that its flags track harm rather than ordinary functional or compositional signal. We test this requirement on ESM-2 (8M to 650M parameters) with three harm-related tasks (pore-forming toxins, virulence factors, and peptide toxicity) and six non-harm controls, including a signal-peptide task with the N-terminal shortcut removed. All tasks use cluster-bootstrap intervals 
 
 ## Lessons In Community Building: The Arete Fellowship at EA St Andrews
 - id: a5c248127da8 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-31T00:23 UTC
