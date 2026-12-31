@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2026-12-31 19:55 UTC. Items first seen in the last 72 hours, newest first: 86.
+Generated 2026-12-31 20:51 UTC. Items first seen in the last 72 hours, newest first: 86.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Report of the nineteenth meeting of the Strategic and Technical Advisory Group for Neglected Tropical...
