@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-31 06:54 UTC. Items first seen in the last 72 hours, newest first: 73.
+Generated 2026-12-31 07:49 UTC. Items first seen in the last 72 hours, newest first: 73.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## ControlAI Seattle Citizen Group Meeting (opens in new tab)
+- id: 6250399943b3 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T07:49 UTC
+- url: https://luma.com/jjg6fc1k
+- excerpt: ControlAI Seattle Citizen Group Meeting Come join the ControlAI Seattle Citizen Group! We're Seattle locals who are worried about where AI is headed and are doing something about it. New faces are very welcome, and no expertise is needed. What's on the agenda Discuss how our December flyering went, what we learned and what we can do better next time. Prepare for our January 6 meeting with Rep. Suzan DelBene's office. Go grab lunch together after the meeting! 🍜 What we do AI companies are racing to build runaway machine intelligence: AI that's smarter than us at basically everything, and that w
 
 ## I no longer recommend Alexandre Kids brand eggs
 - id: 1600def59a44 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-31 · first seen: 2026-12-31T05:01 UTC
@@ -361,8 +366,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 9741b55129a2 · source: Bulletin of the Atomic Scientists biosecurity · layer: News · published: 2026-12-28 · first seen: 2026-12-28T11:10 UTC
 - url: https://thebulletin.org/2026/12/outbreaks-ai-slop-and-budget-cuts-a-year-of-biosecurity-setbacks
 - excerpt: By Matt Field | Analysis | December 28, 2026 AI slop in science. Cuts to global health aid. And a mysterious death at a plague research center in Siberia. This past year included setbacks in the collective endeavor to maintain a sane information ecosystem, common decency, and international transparency and cooperation on biological risk. Throughout 2026, the Bulletin ought to make sense of it all. Here’s a look back at some of the stories we published in the biosecurity vertical. Overlooked clues in a 2020 Chinese study suggest the COVID virus was discovered earlier than said Questions about t
-
-## AI safety needs a political advocacy pipeline
-- id: c94030c88ada · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T07:25 UTC
-- url: https://forum.effectivealtruism.org/posts/8B7ZhFNnWMZkPprfu/ai-safety-needs-a-political-advocacy-pipeline
-- excerpt: Published on December 28, 2026 7:16 AM GMT Government action is a priority for AI safety, we need more people who are good at getting governments to do things (good at advocacy) and we therefore need to develop the talent infrastructure to upskill and get more people working on political advocacy as well as draw in experienced professionals. Government action on AI safety is important & there’s work to be done The AI safety community is increasingly worried about short timelines and how close we may be to recursive self improvement. We can’t rely on the labs to slow themselves down - either no
