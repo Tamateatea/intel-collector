@@ -1,6 +1,61 @@
 # Intel collector feed
-Generated 2026-12-31 09:41 UTC. Items first seen in the last 72 hours, newest first: 78.
+Generated 2026-12-31 10:36 UTC. Items first seen in the last 72 hours, newest first: 89.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## AI Reality Check: Watch Party & Discussion (opens in new tab)
+- id: 864615e21cb1 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T10:36 UTC
+- url: https://www.meetup.com/denver-controlai-action-group/events/318013903
+- excerpt: AI Reality Check: Watch Party & Discussion Details Seeing AI headlines everywhere lately and wondering what's actually going on? Join us to watch AI Reality Check, a 45-minute video created by the organization Humans in Control. It's about where AI is headed and why a lot of people (including the very people building it) are ringing the alarm bells. We'll save time for a brief discussion at the end. You don't need a tech background to come. In fact, this event is especially good for people who are relatively new to the topic. Friends are welcome, too!
+
+## PauseAI München Wednesday Meetup (opens in new tab)
+- id: 4430c355a559 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T10:36 UTC
+- url: https://luma.com/j73o347h
+- excerpt: PauseAI München Mittwochs-Stammtisch Wir unterhalten uns über KI, Risiken, was wir tun können und was uns sonst noch so einfällt ;-) Jeder ist herzlich willkommen, unabhängig von Vorwissen oder Einstellung. Über neue Teilnehmer freuen wir uns besonders! Das Event findet jeden ersten Mittwoch im Monat statt. Die Reservierung läuft unter "PauseAI". Übrigens: Es gibt noch einen weiteren Stammtisch jeden dritten Montag des Monats im Allianz Sportcasino. --- We chat about AI, the risks involved, what we can do about it, and whatever else comes to mind ;-) Everyone is welcome, regardless of prior kn
+
+## PauseAI Friesland: First Meetup (opens in new tab)
+- id: fecebfab7d72 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T10:36 UTC
+- url: https://luma.com/5tok36oq
+- excerpt: PauseAI Friesland: Erstes Treffen Registration About Event Das erste offizielle Treffen von PauseAI Friesland! Wir treffen uns und besprechen, was wir in Friesland für PauseAI machen können. Alle Interessierten sind herzlich eingeladen, Vorwissen ist nicht nötig. Aktuelle Infos gibt es in der WhatsApp-Gruppe: Join WhatsApp Group Ansprechpartner: Nils Oelfke Location
+
+## Superintelligent AI and Loss of Control (Boston) (opens in new tab)
+- id: 2f164e233098 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T10:36 UTC
+- url: https://www.meetup.com/ai-safety-awareness-group-boston/events/317660835
+- excerpt: Superintelligent AI and Loss of Control Details A free, public workshop—no technical background needed What would it actually mean for machines to become smarter than humans—not just at chess or writing, but at everything? For decades, scientists and researchers have debated the idea of Superintelligent AI: systems that could outperform humans across nearly all cognitive tasks. What once sounded like distant science fiction is now increasingly discussed as a real possibility within our lifetimes. This workshop is a guided, interactive introduction to the idea of superintelligence and the probl
+
+## PauseAI Portugal: First Lisbon Meetup (opens in new tab)
+- id: 0622479f345a · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T10:36 UTC
+- url: https://luma.com/2ycntdrm
+- excerpt: PauseAI Portugal: primeiro encontro em Lisboa / first Lisbon meetup Português (English below) Olá Portugal, Se te preocupam os riscos catastróficos da IA, o ritmo a que está a ser desenvolvida e a falta de supervisão, não és a única pessoa a sentir isso. Gostávamos de te convidar para o nosso primeiro encontro em Lisboa. A PauseAI Portugal é um grupo apartidário de voluntários que defende uma pausa internacional no desenvolvimento da inteligência artificial. Já fizemos duas chamadas online, e agora queremos conhecer-te ao vivo. Vai ser uma conversa informal e aberta, num café, para partilhares
+
+## ControlAI Philadelphia Citizens' Group – First Meeting (opens in new tab)
+- id: 23646c3ece48 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T10:36 UTC
+- url: https://luma.com/3khogvlm
+- excerpt: First meeting for the Philly Citizens Group. We'll meet, introduce ourselves, and discuss our next steps in AI safety advocacy.
+
+## ControlAI San Francisco Citizen Group Meeting (opens in new tab)
+- id: c3b00a465523 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T10:36 UTC
+- url: https://luma.com/xqlvg8sq
+- excerpt: ControlAI San Francisco Citizen Group Meeting Please join us for the first meeting of the ControlAI SF Citizen Group! This group consists of SF Bay Area locals who signed up for the SF Citizen Group at ControlAI SF Citizen Group - ControlAI and who want to take action regarding the threat posed by runaway machine intelligence. Why we care AI companies are racing to build runaway machine intelligence: AI that's smarter than us at basically everything and that we couldn't control. Top AI scientists, Nobel Prize winners and even the heads of the big AI companies have warned it could lead to human
+
+## STAR: Security Training for AI Resilience (opens in new tab)
+- id: 30b8233585b1 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T10:36 UTC
+- url: https://staraisec.space/
+- excerpt: LLM Foundations Understand how large language models are built and the components that let them use tools. Free in-person workshopSeats are limited for AI Resilience. Foundational training in frontier AI security. Explore how your skills can help shape a secure future with AI Melbourne Connect 700 Swanston Street, Carlton VIC Apply by STAR is a fully funded, one-day workshop for practitioners interested in learning the fundamentals of AI security. Through hands-on exercises and discussions with fellow practitioners, you’ll gain a practical understanding of AI security and explore ways to contr
+
+## March to Freeze AI (Oslo) (opens in new tab)
+- id: 8d905a5a9625 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T10:36 UTC
+- url: https://luma.com/j0wg1hj9
+- excerpt: Frys KI-Kappløpet! (March to Freeze AI) Det ukontrollerte KI-kappløpet som truer vår felles fremtid går altfor raskt! Skal vi ha håp om en fremtid for flere generasjoner i det hele tatt må kappløpet stanses nå! PauseAI i Norge og flere andre land -arrangerer i samarbeid med en rekke andre bevegelser og organisasjoner en felles marsj for å fryse KI-kappløpet (March to Freeze AI https://marchtofreeze.ai/ ). - Vi krever at den norske regjeringen og de folkevalgte tar situasjonen på alvor og at setter som øverste politiske prioritet å få fremforhandlet en internasjonal avtale om umiddelbar stans i
+
+## Rally to Freeze AI (opens in new tab)
+- id: d347cf890368 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T10:36 UTC
+- url: https://luma.com/qagd17bp
+- excerpt: Concentración para congelar la IA La rama española de PauseAI convoca una concentración contra la extinción por culpa de la inteligencia artificial. Es un acto estrictamente pacífico, legal y apto para toda la familia, comunicado a la Delegación del Gobierno. Qué pedimos Las grandes tecnológicas compiten por construir una inteligencia artificial superior al colectivo de la humanidad. Lo dicen abiertamente, y también reconocen que no saben cómo controlarla. Cientos de investigadores, entre ellos Bengio y Hinton, los pioneros de la inteligencia artificial; llevan años advirtiendo de que esta car
+
+## March to Freeze AI (Washington D.C.) (opens in new tab)
+- id: a596098a1bcb · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T10:36 UTC
+- url: https://luma.com/dc-q7vw
+- excerpt: Presented by DC AI Safety Collective (DASC) Collecting AI safety events in the DC area, from the many different organizations. Hosted By 2 Going March to Freeze AI Registration About Event Come march with us and make this the biggest AI safety march in DC EVER! Bring your friends and lets get to 500 people! Location TBD Presented by DC AI Safety Collective (DASC) Collecting AI safety events in the DC area, from the many different organizations. Hosted By 2 Going
 
 ## Visit Raskin's office and demand AI safety now! (opens in new tab)
 - id: c2cd28b4409e · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T09:41 UTC
