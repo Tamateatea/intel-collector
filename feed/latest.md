@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-31 13:24 UTC. Items first seen in the last 72 hours, newest first: 87.
+Generated 2026-12-31 14:20 UTC. Items first seen in the last 72 hours, newest first: 87.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## The Time You Didn’t Hear
+- id: 9310acbbfe52 · source: Hyperdimensional (Dean Ball) · layer: Substack · published: 2026-12-31 · first seen: 2026-12-31T14:20 UTC
+- url: https://www.hyperdimensional.co/p/the-time-you-didnt-hear
+- excerpt: Subscribe now “I dont suppose anybody ever deliberately listens to a watch or a clock. You dont have to. You can be oblivious to the sound for a long while, then in a second of ticking it can create in the mind unbroken the long diminishing parade of time you didn’t hear.” William Faulkner, The Sound and the Fury Close to the end of my 2025 year-end review essay , while reflecting on my stint in government and the various intellectual wagers I had made, I wrote: This year I was faced with a core challenge: should I become a political actor or should I remain a writer ? I chose the latter. Seve
 
 ## Chemical/biological warfare preparedness of the Armed Forces Capital Hospital of the Republic of Korea.
 - id: e4929b80bf3f · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-31 · first seen: 2026-12-31T12:27 UTC
@@ -431,8 +436,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: cc917f43904e · source: ChinaTalk · layer: Substack · published: 2026-12-28 · first seen: 2026-12-28T16:54 UTC
 - url: https://www.chinatalk.media/p/52-fun-facts-we-learned-making-chinatalk
 - excerpt: Every ChinaTalk interview begins with an introduction of our guest, usually someone with a fairly intimidating set of credentials. In keeping with tradition: To wrap up 2026, we have ChinaTalk editor Phoebe Chow, a mom who works on transcripts whenever she’s not doing laundry or pestering her children to practice piano. She has a PhD in International His…
-
-## EA Dublin is launching and looking for volunteers!
-- id: 1e61f5b1574b · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-28 · first seen: 2026-12-28T14:03 UTC
-- url: https://forum.effectivealtruism.org/posts/yFfcGdBZhXePqYPYq/ea-dublin-is-launching-and-looking-for-volunteers
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/yFfcGdBZhXePqYPYq/ea-dublin-is-l]
