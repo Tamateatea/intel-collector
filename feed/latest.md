@@ -1,6 +1,21 @@
 # Intel collector feed
-Generated 2026-12-30 23:27 UTC. Items first seen in the last 72 hours, newest first: 69.
+Generated 2026-12-31 00:23 UTC. Items first seen in the last 72 hours, newest first: 72.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Lessons In Community Building: The Arete Fellowship at EA St Andrews
+- id: a5c248127da8 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-31T00:23 UTC
+- url: https://forum.effectivealtruism.org/posts/dmh5vZhggnFpbrtFu/lessons-in-community-building-the-arete-fellowship-at-ea-st
+- excerpt: Published on December 30, 2026 11:44 PM GMT TLDR: This post is a retrospective on the Arete Fellowship at EA St Andrews I will cover three key areas of success and three key areas we are looking to improve upon regarding the fellowship, hopefully providing inspiration to other community builders, particularly at universities I have linked all resources used by EA St Andrews this semester, including our syllabus, application form, outreach emails and more! I will also cover my personal experience with the fellowship, including why I decided to step down as Arete Lead ahead of next semester Intr
+
+## Head of Government Relations
+- id: a4bae6d27329 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-30 · first seen: 2026-12-31T00:23 UTC
+- url: https://www.effectivealtruism.org/opportunities/rec93hkQdmgmTsHnN
+- excerpt: AI safety & policy Mid (5-9 years) Full-time Salary $194,000 and $223,000 USD/year Routes to impact Direct high impact on an important cause Description Lead government relations in Washington by connecting policymakers with AI research and translating evidence into practical, nonpartisan briefings. - Build bipartisan relationships across Congress, the executive branch, and national security stakeholders - Arrange and lead briefings with researchers, including on short notice during fast-moving policy debates - Turn research on AI, compute, data centers, and economic impact into memos and talk
+
+## Policy Advisors
+- id: b333dea8b5f0 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-30 · first seen: 2026-12-31T00:23 UTC
+- url: https://www.effectivealtruism.org/opportunities/recVYH1r5jpzyJOO0
+- excerpt: Policy Advisors The White HouseWashington, DC Biosecurity & pandemic preparedness AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Biosecurity & pandemic preparedness AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Routes to impact Direct high impact on an important cause Description Advise on White House science and technology policy in areas such as AI, biotechnology, or nuclear energy. - Develop and review executive actions, policy papers, briefing memos, and talking points - Coordinate with federal departments and agencies on policy development and implementa
 
 ## Policy Entrepreneur, Research and Innovation Policy
 - id: 9d8e8809e8c8 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-30 · first seen: 2026-12-30T23:27 UTC
