@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-31 08:45 UTC. Items first seen in the last 72 hours, newest first: 77.
+Generated 2026-12-31 09:41 UTC. Items first seen in the last 72 hours, newest first: 78.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Visit Raskin's office and demand AI safety now! (opens in new tab)
+- id: c2cd28b4409e · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T09:41 UTC
+- url: https://luma.com/x30v225v
+- excerpt: Visit Raskin's office and demand AI safety now! On Jan 4th, the first day of the new congress, we're working with Takoma Park Mobilization to talk to Raskin's staff about AI safety. Our demand: Frontier AI development MUST be paused ASAP before AI permanently escapes human control. AI development is getting faster and faster, and models are getting less understandable and controllable. This needs to be Raskin's top priority as the head of the Judiciary Committee. Show up if you are a Raskin constituent. For other ways for you to get involved, check out the DC AI Safety Collective Luma calendar
 
 ## Demonstration in Gothenburg to pause AI (opens in new tab)
 - id: e878ca2a97b1 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-31T08:45 UTC
