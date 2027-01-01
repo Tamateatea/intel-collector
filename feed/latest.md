@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-01 13:33 UTC. Items first seen in the last 72 hours, newest first: 74.
+Generated 2027-01-01 14:29 UTC. Items first seen in the last 72 hours, newest first: 73.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## How foods change the living time and welfare of farmed animals and soil life
@@ -366,8 +366,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: bfbc75d98b6e · source: Federation of American Scientists · layer: Organisation · published: 2026-12-29 · first seen: 2026-12-29T17:33 UTC
 - url: https://fas.org/publication/corruption-in-u-s-organ-donation-system
 - excerpt: Congressional Investigation Calls Out Corruption in U.S. Organ Donation System Urges Trump administration to Launch the Organ Donation Corruption Task Force Washington, D.C., December 29, 2026 —Today the House Ways & Means Committee issued an indictment of “failures and broken trust” in America’s organ donation system. The Committee’s report – titled “Following the Organ Money” – details findings and recommendations from an investigation it launched in 2025 into organ procurement organizations (OPOs), the federal contractors responsible for coordinating local organ donation services. The Commi
-
-## [VASH] Vancouver AI Safety Weekly Meetup & Coworking (opens in new tab)
-- id: 026676955859 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-29T13:47 UTC
-- url: https://luma.com/52ihhv9g
-- excerpt: [VASH] Vancouver AI Safety Weekly Meetup & Coworking Come join the Vancouver AI Safety Hub (VASH) for a casual weekly meetup over coffee! ☕ Whether you're working in AI safety research, governance, or policy, exploring the field, or simply looking to connect with the local AI safety community, we'd love to see you. There's no formal agenda or preparation needed, just a friendly space to meet people, exchange ideas, and catch up with the community. Krystal, VASH's Co-Founder and Executive Director, will be there from 5:30 to 7:30 PM. Feel free to drop in whenever works for you and stay for as l
