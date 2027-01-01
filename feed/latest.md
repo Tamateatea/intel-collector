@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-01 06:05 UTC. Items first seen in the last 72 hours, newest first: 76.
+Generated 2027-01-01 07:01 UTC. Items first seen in the last 72 hours, newest first: 76.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## 'when agi': What EAGx Berlin attendees asked an AI forecaster
