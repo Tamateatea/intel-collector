@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-01 07:01 UTC. Items first seen in the last 72 hours, newest first: 76.
+Generated 2027-01-01 07:58 UTC. Items first seen in the last 72 hours, newest first: 75.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## 'when agi': What EAGx Berlin attendees asked an AI forecaster
@@ -376,8 +376,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: e19f40582f73 · source: ChinaTalk · layer: Substack · published: 2026-12-29 · first seen: 2026-12-29T10:57 UTC
 - url: https://www.chinatalk.media/p/tibet-1976-present
 - excerpt: Our two-part Tibet series continues. Picking up in 1976, after Mao’s death, Robbie Barnett takes us from the false dawn of the 1980s to Beijing’s preparations for the death of the 14th Dalai Lama. Robbie founded the Modern Tibetan Studies Program at Columbia, is now at SOAS in London, and is the author of The Quiet State: Micro-Surveillance and Normalis… Tibet, 1976-Present A political history Subscribe for free to continue reading Enter your email and get every post from ChinaTalk.
-
-## What Lever Foundation achieved over the past year, and how we calculated it
-- id: 3301ccfa05a1 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T07:03 UTC
-- url: https://forum.effectivealtruism.org/posts/N5wcCg7EQPGsqgdk5/what-lever-foundation-achieved-over-the-past-year-and-how-we
-- excerpt: Published on December 29, 2026 5:27 AM GMT Over the past few weeks, some of the Lever Foundation’s team and I wrapped up a round of year-end meetings with supporters and others interested in learning more about the Foundation’s work. One common question many asked: how do you calculate impact? It’s a great question! Besides answering it in 1:1 conversation, the team thought it’s worth posting it here for any feedback others had or in case useful for other operating charities. The Numbers The numbers below were calculated for our recently published 2026 Yearly Review, which covers the period fr
