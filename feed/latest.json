@@ -1,5 +1,16 @@
 [
  {
+  "id": "9b6c4ec3912a",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/MED/43244298",
+  "title": "AI-Guided Bacteriophage Design and the Widening Gap Between Generative Capability and Biosecurity Governance.",
+  "published": "2027-01-01",
+  "first_seen": "2027-01-01T00:32:44.177132+00:00",
+  "summary": "{\"journalTitle\": \"Risk Anal\", \"pubType\": \"other; journal article\", \"authorString\": \"Narasimhan P, Vaman RS, Islam MS.\"}",
+  "text_chars": 156
+ },
+ {
   "id": "e9a09081401d",
   "source": "WHO news",
   "layer": "Government",
@@ -910,28 +921,6 @@
   "published": "2026-12-29",
   "first_seen": "2026-12-29T01:28:08.870293+00:00",
   "summary": "Published on December 28, 2026 9:36 AM GMT Discuss",
-  "text_chars": 156
- },
- {
-  "id": "5c3782f0d160",
-  "source": "CBW Events BWC daily reports (Richard Guthrie)",
-  "layer": "Policy",
-  "url": "https://cbw-events.org.uk/BWC26-21.pdf",
-  "title": "The closing of the MSP and reflections on the Working Group decision",
-  "published": null,
-  "first_seen": "2026-12-29T00:31:12.140489+00:00",
-  "summary": "",
-  "text_chars": 8199
- },
- {
-  "id": "dbe9149b04d0",
-  "source": "Europe PMC biosecurity papers",
-  "layer": "Paper feed",
-  "url": "https://europepmc.org/article/MED/43245378",
-  "title": "Inhibition of Virulence by Small-Molecule Activators of a Bacterial Two-Component System.",
-  "published": "2026-12-28",
-  "first_seen": "2026-12-29T00:31:12.140489+00:00",
-  "summary": "{\"journalTitle\": \"ACS Infect Dis\", \"pubType\": \"im; journal article\", \"authorString\": \"Mansour KE, Basu P, Smith MJ, Ahern CD, Qi Y, Dove SL, Yan M, Ramström O, Priebe GP, Schaefers MM.\"}",
   "text_chars": 156
  }
 ]

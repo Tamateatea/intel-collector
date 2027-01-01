@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2026-12-31 23:37 UTC. Items first seen in the last 72 hours, newest first: 85.
+Generated 2027-01-01 00:32 UTC. Items first seen in the last 72 hours, newest first: 84.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## AI-Guided Bacteriophage Design and the Widening Gap Between Generative Capability and Biosecurity Governance.
+- id: 9b6c4ec3912a · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2027-01-01 · first seen: 2027-01-01T00:32 UTC
+- url: https://europepmc.org/article/MED/43244298
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43244298' For more information check: https://de]
 
 ## Report of the nineteenth meeting of the Strategic and Technical Advisory Group for Neglected Tropical...
 - id: e9a09081401d · source: WHO news · layer: Government · published: 2026-12-21 · first seen: 2026-12-31T18:04 UTC
@@ -416,13 +421,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 70b274083f32 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T01:28 UTC
 - url: https://forum.effectivealtruism.org/posts/Ft4RLirTSy7rNyqyt/the-ai-girls-club-what-we-ve-learned-bringing-ai-risk-to
 - excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/Ft4RLirTSy7rNyqyt/the-ai-girls-c]
-
-## The closing of the MSP and reflections on the Working Group decision
-- id: 5c3782f0d160 · source: CBW Events BWC daily reports (Richard Guthrie) · layer: Policy · published: not shown · first seen: 2026-12-29T00:31 UTC
-- url: https://cbw-events.org.uk/BWC26-21.pdf
-- excerpt: report 2026-21 Monday 28th December 2026 The closing of the MSP and reflections on the Working Group decision Wednesday 16th December saw the conclusion of the annual Meeting of States Parties (MSP) for the 1972 Biological and Toxin Weapons Convention (BWC/BTWC). It was the first substantive meeting of an MSP since the Ninth Review Conference (2022). Preparations for the Tenth Review Conference The Chair of the MSP, Ambassador Kouadio Adjoumani (Côte d’Ivoire), noted that there were three sets of decisions that the MSP needed to take. The first was on dates and duration of the Review Conferenc
-
-## Inhibition of Virulence by Small-Molecule Activators of a Bacterial Two-Component System.
-- id: dbe9149b04d0 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-28 · first seen: 2026-12-29T00:31 UTC
-- url: https://europepmc.org/article/MED/43245378
-- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/MED/43245378' For more information check: https://de]
