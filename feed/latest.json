@@ -1,5 +1,16 @@
 [
  {
+  "id": "aa6a7bd141c8",
+  "source": "Europe PMC biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://europepmc.org/article/PPR/PPR1407265",
+  "title": "Assessing protein redesign by general-purpose language models to inform biosecurity",
+  "published": "2026-12-30",
+  "first_seen": "2027-01-01T03:19:28.978232+00:00",
+  "summary": "{\"pubType\": \"preprint\", \"authorString\": \"Anthony WE, Lin A, Baweja J, Grimes T.\"}",
+  "text_chars": 156
+ },
+ {
   "id": "82c102d7c497",
   "source": "arXiv biosecurity papers",
   "layer": "Paper feed",

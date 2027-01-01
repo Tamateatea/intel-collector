@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2027-01-01 02:23 UTC. Items first seen in the last 72 hours, newest first: 83.
+Generated 2027-01-01 03:19 UTC. Items first seen in the last 72 hours, newest first: 84.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Assessing protein redesign by general-purpose language models to inform biosecurity
+- id: aa6a7bd141c8 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-30 · first seen: 2027-01-01T03:19 UTC
+- url: https://europepmc.org/article/PPR/PPR1407265
+- excerpt: [could not fetch: HTTPStatusError: Client error '403 Forbidden' for url 'https://europepmc.org/article/PPR/PPR1407265' For more information check: https://]
 
 ## Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility
 - id: 82c102d7c497 · source: arXiv biosecurity papers · layer: Paper feed · published: 2026-12-31 · first seen: 2027-01-01T02:23 UTC
