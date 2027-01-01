@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-01 12:38 UTC. Items first seen in the last 72 hours, newest first: 75.
+Generated 2027-01-01 13:33 UTC. Items first seen in the last 72 hours, newest first: 74.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## How foods change the living time and welfare of farmed animals and soil life
@@ -371,8 +371,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 026676955859 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-29T13:47 UTC
 - url: https://luma.com/52ihhv9g
 - excerpt: [VASH] Vancouver AI Safety Weekly Meetup & Coworking Come join the Vancouver AI Safety Hub (VASH) for a casual weekly meetup over coffee! ☕ Whether you're working in AI safety research, governance, or policy, exploring the field, or simply looking to connect with the local AI safety community, we'd love to see you. There's no formal agenda or preparation needed, just a friendly space to meet people, exchange ideas, and catch up with the community. Krystal, VASH's Co-Founder and Executive Director, will be there from 5:30 to 7:30 PM. Feel free to drop in whenever works for you and stay for as l
-
-## ALTER Israel End-of-2026 Update
-- id: 5cb7c2ca9989 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T12:51 UTC
-- url: https://forum.effectivealtruism.org/posts/muBzkWRSvJPeCirTE/alter-israel-end-of-2026-update
-- excerpt: Published on December 29, 2026 12:18 PM GMT We are once again providing a public update about our organization and its work, as we have previously . If you'd like to know more generally, feel free to check out our web site . Funding Thanks to support from Coefficient Giving and Speculation Grantors with the Survival and Flourishing Fund, we are fully funded for our core operations. The funding supports our work and gives us some flexibility, but is not enough to hire someone additional to work on AI policy and/or standards, or for field building, both of which we would be excited to expand. We
