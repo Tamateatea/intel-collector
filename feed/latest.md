@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-01 20:58 UTC. Items first seen in the last 72 hours, newest first: 71.
+Generated 2027-01-01 21:54 UTC. Items first seen in the last 72 hours, newest first: 71.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Agentic hesitation as an indicator of alignment potential: a dendrite, stretching
