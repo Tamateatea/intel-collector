@@ -1,6 +1,31 @@
 # Intel collector feed
-Generated 2027-01-01 05:10 UTC. Items first seen in the last 72 hours, newest first: 71.
+Generated 2027-01-01 06:05 UTC. Items first seen in the last 72 hours, newest first: 76.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## 'when agi': What EAGx Berlin attendees asked an AI forecaster
+- id: b2f9a936d625 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-01 · first seen: 2027-01-01T06:05 UTC
+- url: https://forum.effectivealtruism.org/posts/opBHrLFgazWJrNqQB/when-agi-what-eagx-berlin-attendees-asked-an-ai-forecaster
+- excerpt: Published on January 1, 2027 5:52 AM GMT TLDR At EAGx Berlin, visitors to the AI Safety & Society museum asked 89 questions about the future to Autocast, Metaculus’ AI forecaster 42 of 89 questions (47%) touched AI, across 8 of 10 themes. 5 of 7 questions about humanity's survival were about AI. Other topics included politics, the economy, health, the cosmos, as well as personal and local questions. Epistemic status: Exploratory. The themes were coded by one human (me) and two AI raters. The exhibit In September 2026 an AI agent won the Metaculus Summer Cup, a tournament where people (and now 
+
+## Open thread: 2027 Q1 (January to March)
+- id: d37cd6e4dd53 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-01 · first seen: 2027-01-01T06:05 UTC
+- url: https://forum.effectivealtruism.org/posts/8JneGsEq6324quuLZ/open-thread-2027-q1-january-to-march
+- excerpt: Published on January 1, 2027 5:46 AM GMT Get started on the EA Forum The " Guide to norms on the Forum " shares more about the kind of discussions we'd like to see on the Forum, and when the moderation team intervenes. For resources that can help you learn about effective altruism , check this list of links . 1. Introduce yourself If you'd like, share how you became interested in effective altruism, what causes you work on and prioritize , and other fun facts about yourself, in the comments below (For inspiration, you can see the last open thread here ). You can also add this information to yo
+
+## AI Governance on Short Timelines: A Survey of our Options
+- id: 320d5a59bba8 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-31 · first seen: 2027-01-01T06:05 UTC
+- url: https://forum.effectivealtruism.org/posts/pTRTmDwLqBcqeAorW/ai-governance-on-short-timelines-a-survey-of-our-options
+- excerpt: Published on December 31, 2026 6:52 PM GMT TL;DR: Our best bet seems to be supporting state bills, especially in California, and especially SB 27 and AB 1 . See here (and here , and here , and here ) for what you can do to help. In Short: California state bills may produce meaningful governance change as soon as February-May 2027 if the incoming governor calls a special session for AI safety. If particularly prioritized or expedited, lawsuits by state Attorneys General or nonprofits may force governance change within the next two years, although they’re far more limited with their range of pos
+
+## Program Development Manager
+- id: 0fe189c01ec3 · source: EA Opportunities Board · layer: Jobs · published: 2027-01-01 · first seen: 2027-01-01T06:05 UTC
+- url: https://www.effectivealtruism.org/opportunities/recd3GU8xuU71kKgJ
+- excerpt: Program Development Manager Altruisme Efficace FranceRemote (France) Building effective altruism Junior (1-4 years) Mid (5-9 years) Full-time Building effective altruism Junior (1-4 years) Mid (5-9 years) Full-time Deadline 2027-01-15 Salary €29,400/year (gross) Routes to impact Skill-building & building career capital Direct/increased engagement with EA Description Lead introductory workshops, career programmes, and new pilots to help people turn effective altruism into concrete career decisions. - Coordinate and grow multiple yearly editions of the introduction workshops and career programme
+
+## Events and Community Manager
+- id: f996cf4c50a7 · source: EA Opportunities Board · layer: Jobs · published: 2027-01-01 · first seen: 2027-01-01T06:05 UTC
+- url: https://www.effectivealtruism.org/opportunities/recY5nSeedlvuvIKA
+- excerpt: Events and Community Manager Altruisme Efficace FranceRemote (France) Building effective altruism Junior (1-4 years) Mid (5-9 years) Full-time Building effective altruism Junior (1-4 years) Mid (5-9 years) Full-time Deadline 2027-01-15 Salary €29,400/year (gross) Routes to impact Skill-building & building career capital Direct/increased engagement with EA Description Lead community growth through major events, local group coordination, and volunteer engagement for a values-driven French nonprofit. - Organize 2 to 4 major events annually, including the 2027 autumn conference - Support, coordina
 
 ## Assessing protein redesign by general-purpose language models to inform biosecurity
 - id: aa6a7bd141c8 · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2026-12-30 · first seen: 2027-01-01T03:19 UTC
