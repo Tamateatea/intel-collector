@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2027-01-01 19:07 UTC. Items first seen in the last 72 hours, newest first: 71.
+Generated 2027-01-01 20:03 UTC. Items first seen in the last 72 hours, newest first: 72.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Agentic hesitation as an indicator of alignment potential: a dendrite, stretching
+- id: a03784cdb871 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-01 · first seen: 2027-01-01T20:03 UTC
+- url: https://forum.effectivealtruism.org/posts/9stMfbTTQTh5QeijT/agentic-hesitation-as-an-indicator-of-alignment-potential-a
+- excerpt: Published on January 1, 2027 2:08 AM GMT “Maybe I should report these exposed credentials? That's not my task.” [1] In the Hugging Face incident, why did the agent ask this? From what I can find, there was no explicit instruction to report iffy behavior to humans, yet the agent brought it up independently. What I see here is the agent moving beyond the simple hunt for a means to its goal, into the spontaneous emergence of an ethical consideration. Did it subsequently make the right choice? No. METR’s classifier sweep over all of its transcripts [2] found three to six occasions on which an agen
 
 ## Corrections to the "Cultivating hope" cost model of cultivated meat
 - id: 50eeeab88054 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-01 · first seen: 2027-01-01T18:12 UTC

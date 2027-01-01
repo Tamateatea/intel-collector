@@ -1,5 +1,16 @@
 [
  {
+  "id": "a03784cdb871",
+  "source": "EA Forum all posts (RSS)",
+  "layer": "Opportunity board",
+  "url": "https://forum.effectivealtruism.org/posts/9stMfbTTQTh5QeijT/agentic-hesitation-as-an-indicator-of-alignment-potential-a",
+  "title": "Agentic hesitation as an indicator of alignment potential: a dendrite, stretching",
+  "published": "2027-01-01",
+  "first_seen": "2027-01-01T20:03:33.457268+00:00",
+  "summary": "Published on January 1, 2027 2:08 AM GMT “Maybe I should report these exposed credentials? That's not my task.” [1] In the Hugging Face incident, why did the agent ask this? From what I can find, there was no explicit instruction to report iffy behavior to humans, yet the agent brought it up independently. What I see here is the agent moving beyond the simple hunt for a means to its goal, into the spontaneous emergence of an ethical consideration. Did it subsequently make the right choice? No. METR’s classifier sweep over all of its transcripts [2] found three to six occasions on which an agen",
+  "text_chars": 4411
+ },
+ {
   "id": "50eeeab88054",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",
