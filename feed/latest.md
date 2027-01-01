@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-01 11:42 UTC. Items first seen in the last 72 hours, newest first: 77.
+Generated 2027-01-01 12:38 UTC. Items first seen in the last 72 hours, newest first: 75.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## How foods change the living time and welfare of farmed animals and soil life
@@ -376,13 +376,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 5cb7c2ca9989 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T12:51 UTC
 - url: https://forum.effectivealtruism.org/posts/muBzkWRSvJPeCirTE/alter-israel-end-of-2026-update
 - excerpt: Published on December 29, 2026 12:18 PM GMT We are once again providing a public update about our organization and its work, as we have previously . If you'd like to know more generally, feel free to check out our web site . Funding Thanks to support from Coefficient Giving and Speculation Grantors with the Survival and Flourishing Fund, we are fully funded for our core operations. The funding supports our work and gives us some flexibility, but is not enough to hire someone additional to work on AI policy and/or standards, or for field building, both of which we would be excited to expand. We
-
-## Eight of our favorite Bulletin magazine articles of 2026
-- id: 89d081f74449 · source: Bulletin of the Atomic Scientists biosecurity · layer: News · published: 2026-12-29 · first seen: 2026-12-29T11:53 UTC
-- url: https://thebulletin.org/2026/12/eight-of-our-favorite-bulletin-magazine-articles-of-2026
-- excerpt: By Dan Drollette Jr | Article | December 29, 2026 What do the movies, health disinformation, data centers, the Ig Nobel Prizes, climate change research, and arms control all have in common? Give up? Each one was the subject of an article in the behind-a-paywall, six-times-per-year magazine of the Bulletin of the Atomic Scientists in 2026. And each made the short-list of the Bulletin’s favorite magazine articles of the year. So that non-subscribers can get a sense of why these pieces were chosen, the Bulletin made the articles below completely free, in their entirety, for the next few weeks. Of
-
-## Expression of Interest, CAISSI
-- id: 5633e4a922b3 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T11:53 UTC
-- url: https://www.effectivealtruism.org/opportunities/recymX58kBbRISDJV
-- excerpt: Expression of Interest, CAISSI National Institute of Standards and Technology (NIST)Washington, DC / San Francisco, CA AI safety & policy Information security Multiple experience levels Full-time AI safety & policy Information security Multiple experience levels Full-time Routes to impact Direct high impact on an important cause Description Explore expression-of-interest openings in superintelligence security, evaluation, standards, and partnerships work for U.S. citizens. - Agent Security: test and improve SI security, including red-teaming and risks like jailbreaking and data poisoning - App
