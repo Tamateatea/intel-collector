@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-01 00:32 UTC. Items first seen in the last 72 hours, newest first: 84.
+Generated 2027-01-01 01:28 UTC. Items first seen in the last 72 hours, newest first: 82.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## AI-Guided Bacteriophage Design and the Widening Gap Between Generative Capability and Biosecurity Governance.
@@ -411,13 +411,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: e60ff6a28193 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T03:23 UTC
 - url: https://www.effectivealtruism.org/opportunities/recbFPvWG15zaK36R
 - excerpt: AI safety & policy Mid (5-9 years) Full-time Salary $95,000–$114,500 per year Routes to impact Direct high impact on an important cause Description Own hiring and people operations for a fast-growing team, from recruitment and onboarding to benefits, policies, and annual reviews. - Run hiring searches end to end, from job posts and sourcing to offers - Build structured interviews and scoring rubrics used across teams - Own onboarding so each new hire has a clear first 90 days - Administer benefits, leave, HR policies, and keep the employee handbook current - Run annual reviews and compensation
-
-## Liv Boeree Interview—AI safety, EA & Video Games for Change.
-- id: ca6156afee3e · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T01:28 UTC
-- url: https://forum.effectivealtruism.org/posts/JxaBGvetG4yeN6Mzr/liv-boeree-interview-ai-safety-ea-and-video-games-for-change
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/JxaBGvetG4yeN6Mzr/liv-boeree-int]
-
-## The AI Girls Club: what we've learned bringing AI risk to women outside tech
-- id: 70b274083f32 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T01:28 UTC
-- url: https://forum.effectivealtruism.org/posts/Ft4RLirTSy7rNyqyt/the-ai-girls-club-what-we-ve-learned-bringing-ai-risk-to
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/Ft4RLirTSy7rNyqyt/the-ai-girls-c]
