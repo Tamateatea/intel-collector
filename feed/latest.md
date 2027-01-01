@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-01 03:19 UTC. Items first seen in the last 72 hours, newest first: 84.
+Generated 2027-01-01 04:14 UTC. Items first seen in the last 72 hours, newest first: 79.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Assessing protein redesign by general-purpose language models to inform biosecurity
@@ -396,28 +396,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 03fb9e877989 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T04:20 UTC
 - url: https://www.effectivealtruism.org/opportunities/reclZAOrwhtJ1S9fS
 - excerpt: Operations Specialist SteadRiseRemote / London, UK or San Francisco, CA preferred AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Part-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Part-time Deadline 2027-01-10 Salary GBP 55,000–70,000/year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Operations generalist owning onboarding, hiring coordination, and process improvement for a fast-growing team. - Run day-to-day people operations, including onboarding, offboarding, employment admin, and tool 
-
-## Threat Modeling Lead, Harmful Manipulation
-- id: da7d0c0ddd3a · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T03:23 UTC
-- url: https://www.effectivealtruism.org/opportunities/recMZHVUZE9oHoUeL
-- excerpt: Threat Modeling Lead, Harmful Manipulation Google DeepMindNew York, NY / Mountain View, CA / London, UK AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $207000 - $300000 (USD) Routes to impact Direct high impact on an important cause Description Lead threat modeling and risk analysis for harmful manipulation, shaping evaluations, safeguards, and deployment thresholds for advanced AI models. - Refine threat modeling frameworks and integrate them into frontier safety risk determination processes - Design evalu
-
-## Associate Program Officer, Transformative AI Fund
-- id: 460080515589 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T03:23 UTC
-- url: https://www.effectivealtruism.org/opportunities/recw9rdyITiRURWgp
-- excerpt: Associate Program Officer, Transformative AI Fund AI safety & policy Junior (1-4 years) Full-time AI safety & policy Junior (1-4 years) Full-time Deadline 2027-01-18 Salary $138,242 Routes to impact Direct high impact on an important cause Description Evaluate and source early-stage AI safety and governance grants, helping decide which projects the fund backs and improving grantmaking systems. - Investigate applications, assess impact and team strength, and recommend grants - Source promising opportunities through networks, active grantmaking, and referrals - Turn around time-sensitive grants 
-
-## Special Projects Lead (Two Positions)
-- id: 9e5a24adef4d · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T03:23 UTC
-- url: https://www.effectivealtruism.org/opportunities/recn5lsx2BWdt52l6
-- excerpt: Special Projects Lead (Two Positions) Humans in ControlRemote (US) AI safety & policy Mid (5-9 years) Full-time AI safety & policy Mid (5-9 years) Full-time Salary $105,000–$124,500 per year Routes to impact Direct high impact on an important cause Description Lead time-bound, high-stakes projects from approval to finish line, owning the plan, budget, timeline, and delivery. - Build project plans with goals, milestones, budgets, and clear owners - Manage vendors, contractors, logistics, production, travel, and project budgets - Lead cross-team working groups and keep staff across functions on 
-
-## Digital Director
-- id: cf39cc650ab6 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T03:23 UTC
-- url: https://www.effectivealtruism.org/opportunities/rec6u0TcJOriIJJmO
-- excerpt: Digital Director Humans in ControlRemote (US) AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time AI safety & policy Mid (5-9 years) Senior (10+ years) Full-time Salary $140,000–$165,000 per year Routes to impact Direct high impact on an important cause Description Lead a digital department to grow audiences across email, text, video, and social, and turn supporters into volunteers and local leaders. - Build and manage the digital team, starting with the Digital Campaigns Manager - Own digital strategy and budget, and recommend future hires as the work grows - Set and test list gro
-
-## People and Talent Manager
-- id: e60ff6a28193 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T03:23 UTC
-- url: https://www.effectivealtruism.org/opportunities/recbFPvWG15zaK36R
-- excerpt: AI safety & policy Mid (5-9 years) Full-time Salary $95,000–$114,500 per year Routes to impact Direct high impact on an important cause Description Own hiring and people operations for a fast-growing team, from recruitment and onboarding to benefits, policies, and annual reviews. - Run hiring searches end to end, from job posts and sourcing to offers - Build structured interviews and scoring rubrics used across teams - Own onboarding so each new hire has a clear first 90 days - Administer benefits, leave, HR policies, and keep the employee handbook current - Run annual reviews and compensation
