@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-01 10:46 UTC. Items first seen in the last 72 hours, newest first: 78.
+Generated 2027-01-01 11:42 UTC. Items first seen in the last 72 hours, newest first: 77.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## How foods change the living time and welfare of farmed animals and soil life
@@ -386,8 +386,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 5633e4a922b3 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T11:53 UTC
 - url: https://www.effectivealtruism.org/opportunities/recymX58kBbRISDJV
 - excerpt: Expression of Interest, CAISSI National Institute of Standards and Technology (NIST)Washington, DC / San Francisco, CA AI safety & policy Information security Multiple experience levels Full-time AI safety & policy Information security Multiple experience levels Full-time Routes to impact Direct high impact on an important cause Description Explore expression-of-interest openings in superintelligence security, evaluation, standards, and partnerships work for U.S. citizens. - Agent Security: test and improve SI security, including red-teaming and risks like jailbreaking and data poisoning - App
-
-## Tibet, 1976-Present
-- id: e19f40582f73 · source: ChinaTalk · layer: Substack · published: 2026-12-29 · first seen: 2026-12-29T10:57 UTC
-- url: https://www.chinatalk.media/p/tibet-1976-present
-- excerpt: Our two-part Tibet series continues. Picking up in 1976, after Mao’s death, Robbie Barnett takes us from the false dawn of the 1980s to Beijing’s preparations for the death of the 14th Dalai Lama. Robbie founded the Modern Tibetan Studies Program at Columbia, is now at SOAS in London, and is the author of The Quiet State: Micro-Surveillance and Normalis… Tibet, 1976-Present A political history Subscribe for free to continue reading Enter your email and get every post from ChinaTalk.
