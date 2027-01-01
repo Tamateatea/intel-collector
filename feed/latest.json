@@ -1,5 +1,27 @@
 [
  {
+  "id": "2ee02e129b37",
+  "source": "POLITICO Europe health care",
+  "layer": "News",
+  "url": "https://www.politico.eu/article/the-7-top-power-brokers-on-capitol-hill-that-europe-needs-to-know",
+  "title": "The 7 top power brokers on Capitol Hill that Europe needs to know",
+  "published": "2027-01-01",
+  "first_seen": "2027-01-01T08:54:30.220145+00:00",
+  "summary": "",
+  "text_chars": 641
+ },
+ {
+  "id": "3fb5867c6547",
+  "source": "POLITICO Europe health care",
+  "layer": "News",
+  "url": "https://www.politico.eu/article/europes-manufacturers-take-their-fight-over-patent-sales-bans-to-brussels",
+  "title": "Europe’s manufacturers take their patent fight to Brussels",
+  "published": "2026-12-29",
+  "first_seen": "2027-01-01T08:54:30.220145+00:00",
+  "summary": "",
+  "text_chars": 739
+ },
+ {
   "id": "b2f9a936d625",
   "source": "EA Forum all posts (RSS)",
   "layer": "Opportunity board",

@@ -1,6 +1,16 @@
 # Intel collector feed
-Generated 2027-01-01 07:58 UTC. Items first seen in the last 72 hours, newest first: 75.
+Generated 2027-01-01 08:54 UTC. Items first seen in the last 72 hours, newest first: 77.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## The 7 top power brokers on Capitol Hill that Europe needs to know
+- id: 2ee02e129b37 · source: POLITICO Europe health care · layer: News · published: 2027-01-01 · first seen: 2027-01-01T08:54 UTC
+- url: https://www.politico.eu/article/the-7-top-power-brokers-on-capitol-hill-that-europe-needs-to-know
+- excerpt: Since U.S. President Donald Trump sat down in the Oval Office almost two years ago, Europe’s gaze has been firmly fixed on the White House. But Washington’s center of gravity is about to shift. On Jan. 3, the 120th Congress will take office, with solid Democratic majorities in both chambers. The new balance of power will not only create a strong counterweight to the Trump administration, reshaping domestic politics and policymaking, but could also significantly alter relations with Europe. While China, Ukraine and trade remain at the heart of the transatlantic agenda, a new cast of lawmakers w
+
+## Europe’s manufacturers take their patent fight to Brussels
+- id: 3fb5867c6547 · source: POLITICO Europe health care · layer: News · published: 2026-12-29 · first seen: 2027-01-01T08:54 UTC
+- url: https://www.politico.eu/article/europes-manufacturers-take-their-fight-over-patent-sales-bans-to-brussels
+- excerpt: BRUSSELS — Lawmakers and lobbyists calling for reform of EU patent law like to point out that an intellectual property dispute over a single LED headlight bulb can pull an entire car model off the market. Current law sets in motion a national sales ban when an EU patent owner — even of a single, small component of a product — files a legal injunction request. Manufacturers say the consequences are disproportionate, and reveal a fundamental flaw in Europe's current patent regulation. Now German center-right lawmaker Marion Walsmann is leading a push in Brussels for a targeted update of the 2004
 
 ## 'when agi': What EAGx Berlin attendees asked an AI forecaster
 - id: b2f9a936d625 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-01 · first seen: 2027-01-01T06:05 UTC
