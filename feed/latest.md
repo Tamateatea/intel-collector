@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2027-01-01 08:54 UTC. Items first seen in the last 72 hours, newest first: 77.
+Generated 2027-01-01 09:50 UTC. Items first seen in the last 72 hours, newest first: 78.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## How foods change the living time and welfare of farmed animals and soil life
+- id: 1e5356cd2e64 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-01 · first seen: 2027-01-01T09:50 UTC
+- url: https://forum.effectivealtruism.org/posts/XjmRusjacS8RNRkdT/how-foods-change-the-living-time-and-welfare-of-farmed
+- excerpt: Published on January 1, 2027 9:23 AM GMT This is a linkpost for this artifact I built with Claude Opus 5.6. The summary is below. Eating 1 more kg of a food changes how many animals are farmed, and how much land is farmed, which changes soil life. If moral weight rises slowly with neurons or metabolic rate, soil life matters most. The size of the effect then follows the change in farmland, and guesses about the lives of soil organisms decide its sign. If moral weight rises fast, farmed animals matter most. Eating more of any of the foods then decreases expected welfare. However, this is close 
 
 ## The 7 top power brokers on Capitol Hill that Europe needs to know
 - id: 2ee02e129b37 · source: POLITICO Europe health care · layer: News · published: 2027-01-01 · first seen: 2027-01-01T08:54 UTC
