@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-01 09:50 UTC. Items first seen in the last 72 hours, newest first: 78.
+Generated 2027-01-01 10:46 UTC. Items first seen in the last 72 hours, newest first: 78.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## How foods change the living time and welfare of farmed animals and soil life
