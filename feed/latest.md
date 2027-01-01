@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-01 21:54 UTC. Items first seen in the last 72 hours, newest first: 71.
+Generated 2027-01-01 22:50 UTC. Items first seen in the last 72 hours, newest first: 69.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Agentic hesitation as an indicator of alignment potential: a dendrite, stretching
@@ -346,13 +346,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 12cdc0904532 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-30T00:05 UTC
 - url: https://www.effectivealtruism.org/opportunities/rec8iBw8txVBd1KW3
 - excerpt: AI safety & policy Entry-level Internship Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Run operations for an AI robotics R&D facility, from assembling robots and setting up sensors to tracking inventory and keeping the space running smoothly. - Take on new projects such as setting up sensors or building package-tracking systems - Maintain and improve facility systems, including cleanliness, stocking, and security - Support day-to-day operations so the team is well fed and flourishing - Flexible internship length of one to six 
-
-## The best and the worst time to be alive?
-- id: 47418cf1d857 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T22:12 UTC
-- url: https://forum.effectivealtruism.org/posts/5KGoog53runWGHSwv/the-best-and-the-worst-time-to-be-alive
-- excerpt: Published on December 29, 2026 9:31 PM GMT TLDR: We're at a juncture where things might be the best they've ever been, yet there are dangerous signs. This could present good opportunities to do good. "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair. We had everything before us, we had nothing before us, we were all going direct to Heaven, we were all going dir
-
-## EA Monopoly
-- id: 126a6c5807bb · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T22:12 UTC
-- url: https://forum.effectivealtruism.org/posts/6TkeZc6XtLnjHhXsY/ea-monopoly
-- excerpt: Published on December 29, 2026 7:12 PM GMT Summary: Using Monopoly as a metaphor, I illustrate why it’s best to stay flexible and well-rounded in times of high uncertainty. For EA, this means community building should be a higher priority. Imagine you’re playing Monopoly. There are a lot of strategies you can use. You can optimize: Money in your hand Number of properties owned Number of properties owned in a particular area Number of properties owned in diverse areas Number of property sets owned Number of railroads owned Number of houses built Number of hotels built Smart mortgages Outbidding
