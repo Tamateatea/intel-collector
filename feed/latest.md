@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-01 04:14 UTC. Items first seen in the last 72 hours, newest first: 79.
+Generated 2027-01-01 05:10 UTC. Items first seen in the last 72 hours, newest first: 71.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Assessing protein redesign by general-purpose language models to inform biosecurity
@@ -356,43 +356,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 3301ccfa05a1 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T07:03 UTC
 - url: https://forum.effectivealtruism.org/posts/N5wcCg7EQPGsqgdk5/what-lever-foundation-achieved-over-the-past-year-and-how-we
 - excerpt: Published on December 29, 2026 5:27 AM GMT Over the past few weeks, some of the Lever Foundation’s team and I wrapped up a round of year-end meetings with supporters and others interested in learning more about the Foundation’s work. One common question many asked: how do you calculate impact? It’s a great question! Besides answering it in 1:1 conversation, the team thought it’s worth posting it here for any feedback others had or in case useful for other operating charities. The Numbers The numbers below were calculated for our recently published 2026 Yearly Review, which covers the period fr
-
-## Expression of Interest
-- id: cbc9ba66b993 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T04:20 UTC
-- url: https://www.effectivealtruism.org/opportunities/rec9Vyl3vxlCUYeSw
-- excerpt: Expression of Interest Mieux DonnerRemote Building effective altruism Global priorities research Multiple experience levels Full-time Part-time Building effective altruism Global priorities research Multiple experience levels Full-time Part-time Salary €2,200/month (net) Routes to impact Direct high impact on an important cause Direct/increased engagement with EA Description Send a spontaneous application for roles across philanthropy, growth, operations, communications, partnerships, internships, or apprenticeships. - Philanthropy and donor relations with foundations, donors, and intermediari
-
-## Executive Assistant to the Chief Scientist
-- id: 6418352ef5c3 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T04:20 UTC
-- url: https://www.effectivealtruism.org/opportunities/recd58xfNtEYTi6yf
-- excerpt: Executive Assistant to the Chief Scientist ResolutionOakland, CA AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Salary $198,000 per year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Support the Chief Scientist’s day-to-day operations by managing time, inbox, meetings, travel, and executive logistics. - Keep the calendar aligned with priorities and protect time for deep work - Triage requests, draft replies, and maintain inbox zero each day - Prepare
-
-## Senior Manager Philanthropy & Partnerships
-- id: 0a5a48b1bd1f · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T04:20 UTC
-- url: https://www.effectivealtruism.org/opportunities/rechA3FFqzYQeiLZ3
-- excerpt: Senior Manager Philanthropy & Partnerships Power for DemocraciesRemote (Europe) / Berlin, Germany preferred International security & cooperation Mid (5-9 years) Full-time International security & cooperation Mid (5-9 years) Full-time Salary €58,000-70,000 gross per year Routes to impact Direct high impact on an important cause Description Build and lead a new philanthropy function focused on growing donor partnerships and securing funding for democracy research. - Build a Donation Partner Network of foundations, advisers, and effective giving organisations - Secure funding for research from pa
-
-## Assistant Laboratory Technician
-- id: 1faae9d19551 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T04:20 UTC
-- url: https://www.effectivealtruism.org/opportunities/recTlzAyjbfW0Qh8l
-- excerpt: Assistant Laboratory Technician HadrianEmeryville, CA Biosecurity & pandemic preparedness Entry-level Junior (1-4 years) Full-time Biosecurity & pandemic preparedness Entry-level Junior (1-4 years) Full-time Salary $28 to $34 per hour Routes to impact Skill-building & building career capital Testing your fit for a certain career path Description Operate lab and testing equipment, keep workstations clean and stocked, maintain records, and support day-to-day lab operations for protective equipment testing. - Set up, clean, and reset workstations and equipment each shift - Receive deliveries, sto
-
-## Senior People Operations Specialist
-- id: f309801aae91 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T04:20 UTC
-- url: https://www.effectivealtruism.org/opportunities/recJfPTSumzpPuHSV
-- excerpt: Senior People Operations Specialist HadrianEmeryville, CA Biosecurity & pandemic preparedness Mid (5-9 years) Full-time Biosecurity & pandemic preparedness Mid (5-9 years) Full-time Salary $120,000 to $150,000 per year Routes to impact Direct high impact on an important cause Description Own core people operations at a growing organization, including employee lifecycle, compliance, benefits, payroll coordination, and HR systems. - Lead onboarding, offboarding, I-9 verification, and employee change processes - Maintain policies, employee handbook, and multi-state employment compliance - Support
-
-## IT Lead
-- id: 266dff51f32d · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T04:20 UTC
-- url: https://www.effectivealtruism.org/opportunities/reczM9OTwaul590Bo
-- excerpt: Biosecurity & pandemic preparedness Mid (5-9 years) Full-time Salary $145,000 to $175,000 per year Routes to impact Direct high impact on an important cause Description Lead hands-on IT across multiple sites, owning employee support, systems administration, networks, and facility technology build-outs. - Run the IT help desk, onboarding, offboarding, and hardware lifecycle - Administer identity, device management, SaaS integrations, and security controls - Design and support office, lab, and operational site networks and connectivity - Lead IT for new and expanding facilities, including workst
-
-## Senior Recruiter
-- id: fd9bcbb75fba · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T04:20 UTC
-- url: https://www.effectivealtruism.org/opportunities/recYvadYYcOasQOjB
-- excerpt: Biosecurity & pandemic preparedness Mid (5-9 years) Full-time Salary $135,000 to $160,000 per year Routes to impact Direct high impact on an important cause Description Own full-cycle recruiting across a growing organization, from intake and sourcing to offers, onboarding, and recruiting operations. - Manage concurrent searches and coordinate external recruiting agencies when needed - Partner with hiring managers on role requirements, interview plans, and job descriptions - Source candidates through networks, technical communities, referrals, and passive outreach - Build structured interview p
-
-## Operations Specialist
-- id: 03fb9e877989 · source: EA Opportunities Board · layer: Jobs · published: 2026-12-29 · first seen: 2026-12-29T04:20 UTC
-- url: https://www.effectivealtruism.org/opportunities/reclZAOrwhtJ1S9fS
-- excerpt: Operations Specialist SteadRiseRemote / London, UK or San Francisco, CA preferred AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Part-time AI safety & policy Junior (1-4 years) Mid (5-9 years) Full-time Part-time Deadline 2027-01-10 Salary GBP 55,000–70,000/year Routes to impact Skill-building & building career capital Direct high impact on an important cause Description Operations generalist owning onboarding, hiring coordination, and process improvement for a fast-growing team. - Run day-to-day people operations, including onboarding, offboarding, employment admin, and tool 
