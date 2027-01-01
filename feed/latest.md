@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2027-01-01 17:16 UTC. Items first seen in the last 72 hours, newest first: 73.
+Generated 2027-01-01 18:12 UTC. Items first seen in the last 72 hours, newest first: 72.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Corrections to the "Cultivating hope" cost model of cultivated meat
+- id: 50eeeab88054 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-01 · first seen: 2027-01-01T18:12 UTC
+- url: https://forum.effectivealtruism.org/posts/xveQBFwRGG9tu7sfo/corrections-to-the-cultivating-hope-cost-model-of-cultivated
+- excerpt: Published on January 1, 2027 5:19 PM GMT This is a brief post updating the cost model for cultivated meat that I published in Cultivating hope: calibrating the expectations for cultivated meat to end factory farming . Since I published this, I have revisited the model and found a few inaccuracies. In short, the most significant are: Possible error in Pasitka et al. The cell weights implied by Pasitka et al. do not seem consistent: Fig. 4b seems to suggest cells were 10 µm across, which would put each cell at 0.55 ng (assuming 1.05 g/mL density). The 130 million cells/mL = 43% w/v mentioned in 
 
 ## How foods change the living time and welfare of farmed animals and soil life
 - id: 1e5356cd2e64 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-01 · first seen: 2027-01-01T09:50 UTC
@@ -356,13 +361,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 93f9f2ba13a3 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T18:28 UTC
 - url: https://forum.effectivealtruism.org/posts/pfxNTgcA6ADcqYJEr/why-do-people-say-there-s-10-quintillion-insects
 - excerpt: Published on December 29, 2026 5:41 PM GMT Though perhaps less topical than many topics, I’ve gotten curious how insect populations are estimated. One of my first Google searches was: “how many insects are there?” The search results have a facade of tame certainty, but the underlying story is surprising and a little sad. When I perform this Google search in November 2026, Google’s AI overview says there’s “roughly 10 quintillion individual insects alive on Earth at any given time.” I’ve googled what 10 quintillion is a lot of times. (It’s 10 19 . I googled it again.) I found this number, or si
-
-## Want more great grantmakers in your field? Offer donation matching as a staff benefit!
-- id: 7f24013948a9 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-29 · first seen: 2026-12-29T17:33 UTC
-- url: https://forum.effectivealtruism.org/posts/ptjYwqp6sP3ivexYL/want-more-great-grantmakers-in-your-field-offer-donation
-- excerpt: Published on December 29, 2026 5:15 PM GMT My reasoning We need more good grantmakers: Fieldshapers was started in large part to train up more grantmakers, as many foundations, research organizations and HNWIs would be keen to deploy more money if they had the support of someone who can vet and prioritize grantmaking opportunities. We got both a huge amount of talent applying (7,000+) and funders interested (10+) in this program, and the demand for good grantmakers will be far from filled by the 16 people we are training up. Grantmaking makes you better at grantmaking: One of the central mantr
-
-## FAS Press release Congressional Investigation Calls Out Corruption in U.S. Organ Donation System Today the House Ways & Means Committee issued an indictment of “failures and broken trust” in America’s
-- id: bfbc75d98b6e · source: Federation of American Scientists · layer: Organisation · published: 2026-12-29 · first seen: 2026-12-29T17:33 UTC
-- url: https://fas.org/publication/corruption-in-u-s-organ-donation-system
-- excerpt: Congressional Investigation Calls Out Corruption in U.S. Organ Donation System Urges Trump administration to Launch the Organ Donation Corruption Task Force Washington, D.C., December 29, 2026 —Today the House Ways & Means Committee issued an indictment of “failures and broken trust” in America’s organ donation system. The Committee’s report – titled “Following the Organ Money” – details findings and recommendations from an investigation it launched in 2025 into organ procurement organizations (OPOs), the federal contractors responsible for coordinating local organ donation services. The Commi
