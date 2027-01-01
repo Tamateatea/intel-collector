@@ -1,5 +1,16 @@
 [
  {
+  "id": "82c102d7c497",
+  "source": "arXiv biosecurity papers",
+  "layer": "Paper feed",
+  "url": "https://arxiv.org/abs/2612.49577v1",
+  "title": "Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",
+  "published": "2026-12-31",
+  "first_seen": "2027-01-01T02:23:44.114797+00:00",
+  "summary": "Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time. For this work, we define a target policy categorizing input queries by their risk levels and their corresponding ideal responses: direct answers for benign requests, qualified assistance (permitted help with warnings) for dual-use requests, and refusal for harmful ones. For monitoring, a covar",
+  "text_chars": 1678
+ },
+ {
   "id": "9b6c4ec3912a",
   "source": "Europe PMC biosecurity papers",
   "layer": "Paper feed",

@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2027-01-01 01:28 UTC. Items first seen in the last 72 hours, newest first: 82.
+Generated 2027-01-01 02:23 UTC. Items first seen in the last 72 hours, newest first: 83.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility
+- id: 82c102d7c497 · source: arXiv biosecurity papers · layer: Paper feed · published: 2026-12-31 · first seen: 2027-01-01T02:23 UTC
+- url: https://arxiv.org/abs/2612.49577v1
+- excerpt: Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time. For this work, we define a target policy categorizing input queries by their risk levels and their corresponding ideal responses: direct answers for benign requests, qualified assistance (permitted help with warnings) for dual-use requests, and refusal for harmful ones. For monitoring, a covar
 
 ## AI-Guided Bacteriophage Design and the Widening Gap Between Generative Capability and Biosecurity Governance.
 - id: 9b6c4ec3912a · source: Europe PMC biosecurity papers · layer: Paper feed · published: 2027-01-01 · first seen: 2027-01-01T00:32 UTC
