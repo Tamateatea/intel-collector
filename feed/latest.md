@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2027-01-02 01:37 UTC. Items first seen in the last 72 hours, newest first: 58.
+Generated 2027-01-02 02:33 UTC. Items first seen in the last 72 hours, newest first: 57.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## How Good is the Average Insect Life?
+- id: 69a4387534be · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-02 · first seen: 2027-01-02T02:33 UTC
+- url: https://forum.effectivealtruism.org/posts/RdyFkXyFMC78avegD/how-good-is-the-average-insect-life
+- excerpt: Published on January 2, 2027 1:51 AM GMT The simplest and most powerful argument for nature having more suffering than well-being is that the vast majority of animals have many offspring most of whom die quickly. Almost all animals who will ever live die shortly after birth, often painfully. A few weeks of life does not contain enough welfare to outweigh the badness of starving to death, being eaten alive, or being devoured by parasites. The most numerous plausibly conscious animals, by far, are arthropods: insects, shrimp, mites, spiders, etc. Next most numerous is fish, then reptiles and amp
 
 ## Agentic hesitation as an indicator of alignment potential: a dendrite, stretching
 - id: a03784cdb871 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-01 · first seen: 2027-01-01T20:03 UTC
@@ -281,13 +286,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: 765c63d68d85 · source: arXiv biosecurity papers · layer: Paper feed · published: 2026-12-29 · first seen: 2026-12-30T03:51 UTC
 - url: https://arxiv.org/abs/2612.46094v1
 - excerpt: Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM-written floats. From a compilation perspective, the main WSP tasks reduce to simple deterministic o
-
-## Anyone at Emory? I'm helping start an EA group there Jan 11–15
-- id: 015efc058d9c · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-30T01:59 UTC
-- url: https://forum.effectivealtruism.org/posts/Xsz9d2Qp3aNKdqDo9/anyone-at-emory-i-m-helping-start-an-ea-group-there-jan-11
-- excerpt: [could not fetch: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://forum.effectivealtruism.org/posts/Xsz9d2Qp3aNKdqDo9/anyone-at-emor]
-
-## Should you be vegan? Scrutinizing the four strongest arguments
-- id: f4ede45f70b8 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-30T01:59 UTC
-- url: https://forum.effectivealtruism.org/posts/qmdweMZcQ2ycu8Mp6/should-you-be-vegan-scrutinizing-the-four-strongest
-- excerpt: Published on December 30, 2026 1:10 AM GMT This is an adapted version of a post from my Substack . I used Claude minimally to make it appropriate for the EA forum - the original post is entirely human-written. Summary EAs are largely split as to whether they think it’s important to be vegan. Here I assess what I take to be the four strongest arguments for veganism: To decrease consumer demand for animal products. To influence others to become vegan, multiplying the consumer-demand effect. Internalizing the value of animal lives , to ensure that you have the right motivations and emotional reac
