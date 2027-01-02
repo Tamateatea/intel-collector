@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2027-01-02 02:33 UTC. Items first seen in the last 72 hours, newest first: 57.
+Generated 2027-01-02 03:29 UTC. Items first seen in the last 72 hours, newest first: 58.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## The Turtle Problem-Why Wild Animal Welfare Is More Likely to be Positive than Often Claimed
+- id: 9de853d7d1fd · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-02 · first seen: 2027-01-02T03:29 UTC
+- url: https://forum.effectivealtruism.org/posts/odqBpeGsnSv7T2kdA/the-turtle-problem-why-wild-animal-welfare-is-more-likely-to
+- excerpt: Published on January 1, 2027 11:09 PM GMT A number of writers on wild animal welfare and suffering focused ethics have discussed how the high numbers of animals that die in infancy suggest that wild animal welfare is probably negative. An example is sea turtles, which experience very high rates of predation immediately after hatching. In the stable-population model below, the median loggerhead hatchling lives only about five days. Such deaths in infancy are often violent and likely to be painful. However, focusing on deaths in infancy is misleading, because most days of turtle life are lived b
 
 ## How Good is the Average Insect Life?
 - id: 69a4387534be · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-02 · first seen: 2027-01-02T02:33 UTC
