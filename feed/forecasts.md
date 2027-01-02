@@ -1,5 +1,5 @@
 # Forecast watchlist
-Generated 2027-01-01 23:46 UTC. Change = points since the last value 7 or more days ago (blank until a week of data exists).
+Generated 2027-01-02 00:42 UTC. Change = points since the last value 7 or more days ago (blank until a week of data exists).
 
 | Platform | Question | Now | Change 7 days | Note |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Generated 2027-01-01 23:46 UTC. Change = points since the last value 7 or more d
 | Manifold | [Will there be reports of an AI playing a significant role in biological gain-of-function research before 2030?](https://manifold.markets/CodeandSolder/will-there-be-reports-of-an-ai-play) | 79% | -0 |  |
 | Manifold | [Will viral gain-of-function research be significantly more restricted in the US on 01/01/2030?](https://manifold.markets/Harlan/will-viral-gainoffunction-research) | 73% | -0 |  |
 | Manifold | [Will anyone sucessfully redteam creation of smallpox before 2028?](https://manifold.markets/TonyGao/will-anyone-sucessfully-redteam-cre) | 15% | +0 |  |
-| Manifold | [Will there be a massive catastrophe caused by AI before 2030?](https://manifold.markets/ersatz/will-there-be-a-massive-catastrophe) | 39% | -0 |  |
+| Manifold | [Will there be a massive catastrophe caused by AI before 2030?](https://manifold.markets/ersatz/will-there-be-a-massive-catastrophe) | 39% | +0 |  |
 | Metaculus | [Will synthetic biological weapons infect 100 people by 2030?](https://www.metaculus.com/questions/2611/) |  |  | no community value returned (type binary; recency_weighted: latest=no history=0, metaculus_prediction: latest=no history=0) |
 | Metaculus | [Ragnarök Question Series: If a global catastrophe occurs, will it be due to biotechnology or bioengineered organisms?](https://www.metaculus.com/questions/1502/) |  |  | no community value returned (type binary; recency_weighted: latest=no history=0, metaculus_prediction: latest=no history=0) |
 | Metaculus | [Ragnarök Question Series: if a global biological catastrophe occurs, will it reduce the human population by 95% or more?](https://www.metaculus.com/questions/2514/) |  |  | no community value returned (type binary; recency_weighted: latest=no history=0, metaculus_prediction: latest=no history=0) |
