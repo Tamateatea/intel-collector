@@ -1,6 +1,11 @@
 # Intel collector feed
-Generated 2027-01-02 04:28 UTC. Items first seen in the last 72 hours, newest first: 57.
+Generated 2027-01-02 05:24 UTC. Items first seen in the last 72 hours, newest first: 58.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
+
+## Middlebury College Stays Winning: An End-of-Year Recap
+- id: d2856ca4fa34 · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-02 · first seen: 2027-01-02T05:24 UTC
+- url: https://forum.effectivealtruism.org/posts/K7tMBuQ7wh6h6ESih/middlebury-college-stays-winning-an-end-of-year-recap
+- excerpt: Published on January 2, 2027 2:47 AM GMT TL;DR. Not impossible to run an EA group at a small college; continued tabling for Giving What We Can; outreach through class presentations; weekly casual discussions were popular; focus on career planning; piloting new introductory workshops; separately, creating a new AI governance organization for liberal arts students. This fall was a period of growth for Middlebury College Effective Altruism. I’m writing this post to document what we’ve been up to and discuss our upcoming projects in the hopes of eliciting feedback. For the exciting bit, skip to th
 
 ## The Turtle Problem-Why Wild Animal Welfare Is More Likely to be Positive than Often Claimed
 - id: 9de853d7d1fd · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2027-01-02 · first seen: 2027-01-02T03:29 UTC
