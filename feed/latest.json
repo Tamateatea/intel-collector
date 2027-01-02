@@ -625,16 +625,5 @@
   "first_seen": "2026-12-30T08:30:35.323359+00:00",
   "summary": "Read more",
   "text_chars": 270
- },
- {
-  "id": "765c63d68d85",
-  "source": "arXiv biosecurity papers",
-  "layer": "Paper feed",
-  "url": "https://arxiv.org/abs/2612.46094v1",
-  "title": "Weight-Space Programming as Compilation",
-  "published": "2026-12-29",
-  "first_seen": "2026-12-30T03:51:51.806816+00:00",
-  "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM-written floats. From a compilation perspective, the main WSP tasks reduce to simple deterministic o",
-  "text_chars": 1646
  }
 ]
