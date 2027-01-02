@@ -1,5 +1,5 @@
 # Intel collector feed
-Generated 2027-01-02 09:08 UTC. Items first seen in the last 72 hours, newest first: 57.
+Generated 2027-01-02 10:03 UTC. Items first seen in the last 72 hours, newest first: 56.
 Full text of each item: feed/items/<id>.md in this repository (raw URL: https://raw.githubusercontent.com/Tamateatea/intel-collector/main/feed/items/<id>.md).
 
 ## Middlebury College Stays Winning: An End-of-Year Recap
@@ -281,8 +281,3 @@ Full text of each item: feed/items/<id>.md in this repository (raw URL: https://
 - id: edceb9125ae7 · source: aisafety.com events · layer: Opportunity board · published: not shown · first seen: 2026-12-30T14:08 UTC
 - url: https://luma.com/lfkyhavs
 - excerpt: PauseAI UCL: Declaration of AI Emergency Registration Approval Required Your registration is subject to host approval. About Event Students across the UK are waking up to a hard truth: the companies racing to build superintelligent AI have no reliable way to control it. PauseAI is partnering with UCL students to call on the UCL Students' Union to declare an AI Emergency! This workshop gives students a chance to learn about AI safety, emerging threats, and what can be done about them. Students will learn how to make their voices heard on AI Safety to British politicians. The event shall begin w
-
-## Shorter timelines don’t justify myopic planning
-- id: 7e08c65e7b4d · source: EA Forum all posts (RSS) · layer: Opportunity board · published: 2026-12-30 · first seen: 2026-12-30T09:26 UTC
-- url: https://forum.effectivealtruism.org/posts/SPpfy6cLGJq5bFv23/shorter-timelines-don-t-justify-myopic-planning
-- excerpt: Published on December 30, 2026 9:23 AM GMT I’ll start with a brief story about a conversation I had with a grantmaker about funding work on AI alignment. They said that the project sounded interesting, but it was likely to take a year or more to bear fruit, and timelines are short so they want to focus on things that can help deal with that. I’ve been thinking about that a lot, because I think it’s not necessarily wrong, but it is emblematic of types of mistakes I’m seeing quite a lot. I agree timelines are plausibly short, and I still think the reactions I've seen make some strategic or conce
